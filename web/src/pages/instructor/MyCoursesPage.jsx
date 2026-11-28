@@ -1,9 +1,10 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { Link } from 'react-router';
 import Alert from '../../components/Alert.jsx';
 import Button from '../../components/Button.jsx';
 import ConfirmDialog from '../../components/ConfirmDialog.jsx';
 import CourseCover from '../../components/CourseCover.jsx';
+import CoursePagination from '../../components/CoursePagination.jsx';
 import { useFetch } from '../../hooks/useFetch.js';
 import {
   archivarCurso,
@@ -12,6 +13,7 @@ import {
   obtenerMetricasPanel,
   publicarCurso,
 } from '../../services/curso.service.js';
+import { paginarCursos } from '../../utils/coursePagination.js';
 import { accionesCurso, estados, niveles } from './courseForm.js';
 import { ResumenMetricas } from './InstructorMetrics.jsx';
 
@@ -60,6 +62,8 @@ export default function MyCoursesPage() {
   const [pending, setPending] = useState(null);
   const [notice, setNotice] = useState(null);
   const [filtro, setFiltro] = useState('todos');
+  const [page, setPage] = useState(1);
+  const headingRef = useRef(null);
   const [confirmacion, setConfirmacion] = useState(null);
   const [confirmBusy, setConfirmBusy] = useState(false);
 
@@ -67,6 +71,7 @@ export default function MyCoursesPage() {
   const publicados = cursos.filter((curso) => curso.estado === 'publicado').length;
   const borradores = cursos.filter((curso) => curso.estado === 'borrador').length;
   const visibles = filtro === 'todos' ? cursos : cursos.filter((curso) => curso.estado === filtro);
+  const pagina = paginarCursos(visibles, page);
 
   function contar(valor) {
     if (valor === 'todos') return cursos.length;
@@ -176,7 +181,9 @@ export default function MyCoursesPage() {
         <div className="space-y-4">
           <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
             <div>
-              <h2 className="text-headline-sm text-secondary">Mis cursos administrados</h2>
+              <h2 ref={headingRef} tabIndex={-1} className="text-headline-sm text-secondary">
+                Mis cursos administrados
+              </h2>
               <p className="text-body-sm text-on-surface-variant">
                 Gestiona los estados de tus cursos y revisa su información pública.
               </p>
@@ -189,7 +196,11 @@ export default function MyCoursesPage() {
                   <button
                     key={item.value}
                     type="button"
-                    onClick={() => setFiltro(item.value)}
+                    onClick={() => {
+                      if (active) return;
+                      setFiltro(item.value);
+                      setPage(1);
+                    }}
                     aria-pressed={active}
                     className={`rounded-full px-3 py-1.5 text-label-sm transition-colors ${
                       active
@@ -210,7 +221,7 @@ export default function MyCoursesPage() {
             </p>
           ) : (
             <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-              {visibles.map((curso) => {
+              {pagina.items.map((curso) => {
                 const actions = accionesCurso(curso);
                 const disabled = pending !== null;
                 const busy = (action) => pending?.id === curso.id && pending.action === action;
@@ -327,6 +338,15 @@ export default function MyCoursesPage() {
               })}
             </ul>
           )}
+          <CoursePagination
+            page={pagina.page}
+            totalPages={pagina.totalPages}
+            onPageChange={(nextPage) => {
+              if (nextPage === pagina.page) return;
+              setPage(nextPage);
+              headingRef.current?.focus();
+            }}
+          />
         </div>
       )}
 

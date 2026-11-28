@@ -104,8 +104,9 @@ export function QuizResultado({
   const aprobada = intento?.aprobada === true;
   const tieneNota = intento?.nota !== null && intento?.nota !== undefined;
   const notaMinima = intento?.notaMinima;
+  const intentoAprobado = tieneNota ? intento.nota >= notaMinima : aprobada;
   const total = totalIntentos(intento);
-  const mensaje = aprobada
+  const mensaje = intentoAprobado
     ? tieneNota
       ? `Superaste la nota mínima de ${notaMinima} puntos.`
       : `Tu mejor nota guardada alcanza la nota mínima de ${notaMinima} puntos.`
@@ -115,20 +116,20 @@ export function QuizResultado({
     <section
       aria-label="Resultado del cuestionario"
       className={`overflow-hidden rounded-panel border bg-surface p-6 shadow-card md:p-8 ${
-        aprobada ? 'border-success/40' : 'border-warning/40'
+        intentoAprobado ? 'border-success/40' : 'border-warning/40'
       }`}
     >
       <div className="flex flex-col gap-4 border-b border-outline pb-6 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-4">
           <div
             className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-full ${
-              aprobada
+              intentoAprobado
                 ? 'bg-success-light text-success'
                 : 'bg-warning-light text-warning'
             }`}
           >
             <Icon
-              name={aprobada ? 'verified' : 'error'}
+              name={intentoAprobado ? 'verified' : 'error'}
               filled
               className="text-[30px]"
             />
@@ -136,12 +137,12 @@ export function QuizResultado({
           <div>
             <span
               className={`inline-flex rounded-full px-2.5 py-0.5 text-label-sm font-semibold ${
-                aprobada
+                intentoAprobado
                   ? 'bg-success-light text-success'
                   : 'bg-warning-light text-warning'
               }`}
             >
-              {aprobada ? 'Aprobado' : 'Reprobado'}
+              {intentoAprobado ? 'Aprobado' : 'Reprobado'}
             </span>
             <h2 className="mt-1 text-headline-sm text-secondary">
               {tieneNota ? 'Resultado del intento' : 'Estado del cuestionario'}
@@ -157,7 +158,7 @@ export function QuizResultado({
             </span>
             <p
               className={`text-display-lg font-bold tabular-nums ${
-                aprobada ? 'text-success' : 'text-warning'
+                intentoAprobado ? 'text-success' : 'text-warning'
               }`}
             >
               {intento.nota}
@@ -170,7 +171,7 @@ export function QuizResultado({
       <dl className="mt-6 grid gap-4 sm:grid-cols-3">
         <div className="rounded-control border border-outline bg-surface-variant/40 p-4">
           <dt className="text-label-sm text-on-surface-variant">
-            Estado de aprobación
+            Estado del cuestionario
           </dt>
           <dd
             className={`mt-1 text-label-lg font-bold ${
@@ -206,8 +207,9 @@ export function QuizResultado({
             className="mt-0.5 text-[20px] text-success"
           />
           <p className="text-body-md text-secondary">
-            ¡Felicitaciones! Superaste la nota mínima requerida. La siguiente
-            lección del curso fue desbloqueada automáticamente en tu cuenta.
+            {intentoAprobado
+              ? '¡Felicitaciones! La siguiente lección fue desbloqueada automáticamente.'
+              : 'Tu aprobación anterior mantiene desbloqueada la siguiente lección.'}
           </p>
         </div>
       )}

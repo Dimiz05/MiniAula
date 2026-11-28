@@ -124,7 +124,7 @@ demostración usan la contraseña `Miniaula123!`.
 | `tomas.estudiante@miniaula.test` | estudiante |
 | `valeria.estudiante@miniaula.test` | estudiante |
 
-El mismo seed crea tres cursos publicados con cinco lecciones cada uno, portada
+El seed inicial crea tres cursos publicados con cinco lecciones cada uno, portada
 y al menos un cuestionario calificado por curso. Cada lección de contenido tiene
 un video reproducible dentro de la página:
 
@@ -136,6 +136,11 @@ un video reproducible dentro de la página:
 
 El cuestionario de «Diseño de interfaces accesibles» está en medio del curso para
 poder demostrar la regla «hay que aprobar el cuestionario para continuar».
+
+El seed adicional publica siete cursos más, tres de Lucía y cuatro de Mateo.
+Cada uno incluye portada, cuatro lecciones de contenido con un tutorial en
+video como apoyo y un cuestionario final de tres preguntas. Los tutoriales y
+las miniaturas dependen de YouTube.
 
 ## Formato de respuesta de la API
 
@@ -151,9 +156,13 @@ paginación:
 ```json
 {
   "cursos": [{ "id": 1, "titulo": "React desde cero" }],
-  "paginacion": { "pagina": 1, "limite": 6, "total": 23, "totalPaginas": 4 }
+  "paginacion": { "pagina": 1, "limite": 9, "total": 23, "totalPaginas": 3 }
 }
 ```
+
+El catálogo `GET /api/cursos` admite los filtros opcionales `q`, `categoria`
+y `nivel` (`basico`, `intermedio` o `avanzado`), combinables con `page` y
+`limit`. El autocompletado usa los mismos filtros de categoría y nivel.
 
 Usa `201` con el recurso creado, `200` con el recurso o la colección, `204` con
 cuerpo vacío para una eliminación exitosa y `409` para duplicados o estados en
@@ -471,6 +480,8 @@ de contenido cuentan cuando su fila de progreso tiene `completada: true`; los
 cuestionarios cuentan cuando su mejor nota almacenada alcanza `nota_minima`,
 igual que la regla de desbloqueo de lecciones. El resultado se redondea a un
 número entero. Un curso sin lecciones devuelve `0` en lugar de dividir entre cero.
+En `GET /api/inscripciones/mias`, `completado` se calcula con el temario actual.
+Es verdadero cuando el curso tiene lecciones y el estudiante completó todas.
 La pantalla «Mis cursos» muestra el porcentaje y la barra de progreso de cada
 inscripción.
 
@@ -515,8 +526,8 @@ registran en logs.
 ## Colección de Postman
 
 [`docs/postman/MiniAula.postman_collection.json`](docs/postman/MiniAula.postman_collection.json)
-prueba la API implementada: health, registro, inicio de sesión, perfil,
-validación, cursos propios, lecciones y preguntas del instructor. Captura
+documenta todos los endpoints mínimos, incluidos catálogo, avance del
+estudiante y cuestionarios. Captura
 automáticamente tokens e IDs de cursos/lecciones y comprueba el código de estado
 y el código de error de cada caso. Las variables usan las cuentas del seed nuevo.
 
@@ -533,8 +544,18 @@ límites de tasa (registro: 5 por hora; inicio de sesión: 10 por 15 minutos);
 lecciones usa los instructores del seed, crea una lección temporal, restaura el
 orden del curso y elimina esa lección al final. La carpeta 07 cubre los alias
 de compatibilidad: cursos del instructor, resumen por curso, inscripción,
-progreso y cambio de estado. El panel agregado y el avance completo se
-demuestran desde la aplicación.
+progreso y cambio de estado. También edita el curso temporal antes de publicarlo.
+
+La carpeta 08 consulta el catálogo y el temario público, lista las
+inscripciones y abre y completa la primera lección del curso inscrito. Para
+probar un cuestionario, completa primero las lecciones anteriores y verifica
+`quizLeccionId`. Pon `consultarCuestionario` en `true` y ejecuta la consulta
+de preguntas. Después define `respuestasCuestionario` como un arreglo JSON con
+un objeto por pregunta, por ejemplo `[{"preguntaId":41,"opcion":0}]`, usando
+los IDs reales y los índices de opción desde cero. Envía el intento de forma
+individual y deja la variable vacía al terminar. Con los valores por defecto,
+el Runner omite las dos solicitudes de cuestionario para evitar intentos
+accidentales.
 
 ## Pila completa con Docker
 
@@ -575,19 +596,25 @@ Comandos útiles:
 | `docker compose run --rm api npm run db:migrate` | Ejecutar las migraciones manualmente. |
 | `docker compose run --rm api npm run db:seed` | Ejecutar manualmente los seeders pendientes (ya cubiertos por el arranque). |
 
-Compose tiene valores por defecto solo locales para que el inicio con un comando
-funcione sin un `.env`. Para cambiar puertos, credenciales, el secreto JWT o la
-URL de la API:
+En una instalación nueva, Compose genera las contraseñas de MySQL y las
+conserva en el volumen `mysql_credentials`. Si `JWT_SECRET` queda vacío, la API
+genera su clave al arrancar. En ese caso, reiniciar la API requiere volver a
+iniciar sesión. Para configurar una clave JWT estable, puertos o credenciales
+propias, copia la plantilla a un `.env` local:
 
 ```sh
 cp .env.example .env
 ```
 
+`MYSQL_PASSWORD` debe coincidir con la contraseña actual si reutilizas un
+volumen inicializado antes de la generación automática. Usa también los mismos
+`MYSQL_USER` y `MYSQL_DATABASE` que tenía ese volumen. Editar el `.env` no
+cambia las cuentas guardadas por MySQL. Conserva `mysql_data` y
+`mysql_credentials` juntos si haces una copia de respaldo.
+
 `VITE_API_URL` se incrusta en el frontend en tiempo de compilación. Si cambias
 `API_PORT`, ajusta `VITE_API_URL` para que coincida y recompila el frontend
-(`docker compose build web`). Los valores por defecto y secretos de
-`docker-compose.yml` son solo para desarrollo local; sobreescríbelos en `.env`
-para cualquier entorno compartido.
+(`docker compose build web`).
 
 ### Desarrollo local del frontend
 

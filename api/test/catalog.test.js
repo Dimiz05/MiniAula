@@ -25,7 +25,7 @@ test('catalog query applies pagination defaults and trims empty filters', () => 
     q: 'react',
     categoria: undefined,
     page: 1,
-    limit: 6,
+    limit: 9,
   });
 });
 
@@ -57,6 +57,13 @@ test('catalog query rejects invalid pagination and unexpected filters', () => {
     formatZodIssues(result.error).map((detail) => detail.campo).sort(),
     ['estado', 'limit', 'page'],
   );
+});
+
+test('catalog validates the three supported levels', () => {
+  for (const nivel of ['basico', 'intermedio', 'avanzado']) {
+    assert.equal(catalogoQuerySchema.parse({ nivel }).nivel, nivel);
+  }
+  assert.equal(catalogoQuerySchema.safeParse({ nivel: 'experto' }).success, false);
 });
 
 test('catalog filter only exposes published courses', () => {
@@ -117,11 +124,12 @@ test('published catalog filters and paginates in the database query', async (t) 
     limit: 6,
     q: 'react',
     categoria: 'Programación',
+    nivel: 'basico',
   });
 
   assert.deepEqual(
     opciones.where,
-    construirFiltroCatalogo({ q: 'react', categoria: 'Programación' }),
+    { estado: 'publicado', categoria: 'Programación', nivel: 'basico', titulo: { [Op.like]: '%react%' } },
   );
   assert.deepEqual(opciones.order, [['creadoEn', 'DESC'], ['id', 'DESC']]);
   assert.equal(opciones.limit, 6);

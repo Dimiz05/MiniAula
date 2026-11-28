@@ -1,4 +1,4 @@
-import { Link, NavLink, Outlet, useNavigate } from 'react-router';
+import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router';
 import Button from './Button.jsx';
 import Icon from './Icon.jsx';
 import Logo from './Logo.jsx';
@@ -16,6 +16,8 @@ function navClass({ isActive }) {
 export default function SiteLayout() {
   const { isAuthenticated, usuario, logout } = useAuth();
   const navigate = useNavigate();
+  const { pathname } = useLocation();
+  const isHome = pathname === '/';
   const isInstructor = isAuthenticated && usuario?.rol === 'instructor';
 
   const links = [];
@@ -56,34 +58,18 @@ export default function SiteLayout() {
         Saltar al contenido
       </a>
 
-      <header className="sticky top-0 z-30 border-b border-paper-line bg-paper shadow-nav">
+      <header className={isHome
+        ? 'fixed inset-x-0 top-0 z-30 border-b border-paper-line/75 bg-paper/80 backdrop-blur-lg'
+        : 'sticky top-0 z-30 border-b border-paper-line bg-paper shadow-nav'}
+      >
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="relative flex h-16 items-center justify-between gap-3 lg:h-20">
             <div className="flex min-w-0 items-center gap-4 lg:gap-8">
-              {isInstructor ? (
-                <Link
-                  to="/instructor/cursos"
-                  aria-label="MiniAula para instructores"
-                  className="flex shrink-0 items-center gap-2.5"
-                >
-                  <span className="flex h-9 w-9 items-center justify-center rounded-control bg-primary text-on-primary">
-                    <Icon name="co_present" className="text-[22px]" />
-                  </span>
-                  <span className="leading-tight">
-                    <span className="block text-[18px] leading-6 font-mono tracking-tight text-secondary">
-                      MiniAula
-                    </span>
-                    <span className="block text-[11px] font-semibold uppercase tracking-[0.18em] text-primary">
-                      Instructor
-                    </span>
-                  </span>
-                </Link>
-              ) : (
-                <Logo
-                  size="sm"
-                  to={isAuthenticated && !isInstructor ? '/panel' : '/'}
-                />
-              )}
+              <Logo
+                size="sm"
+                instructor={isInstructor}
+                to={isInstructor ? '/instructor/cursos' : isAuthenticated ? '/panel' : '/'}
+              />
 
               {isInstructor && (
                 <nav
@@ -197,7 +183,9 @@ export default function SiteLayout() {
 
       <main
         id="main-content"
-        className="mx-auto w-full max-w-7xl flex-1 space-y-6 px-4 py-6 sm:px-6 sm:py-8 lg:px-8"
+        className={isHome
+          ? 'w-full flex-1'
+          : 'mx-auto w-full max-w-7xl flex-1 space-y-6 px-4 py-6 sm:px-6 sm:py-8 lg:px-8'}
       >
         <Outlet />
       </main>

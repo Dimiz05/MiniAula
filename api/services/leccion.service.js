@@ -1,12 +1,12 @@
 import {
   Curso,
-  Inscripcion,
   Leccion,
   Pregunta,
   Progreso,
   sequelize,
 } from '../models/index.js';
 import { AppError } from '../utils/errors.js';
+import { ACCESO_CUESTIONARIO, ACCESO_LECCION, obtenerAccesoLeccion } from './acceso-leccion.service.js';
 import {
   asegurarPropiedadCurso,
   obtenerCursoBloqueado,
@@ -95,26 +95,9 @@ export async function listarLeccionesPropias(instructorId, cursoId) {
 }
 
 export async function obtenerLeccionEstudiante(estudianteId, leccionId) {
-  const leccion = await Leccion.findByPk(leccionId);
-
-  if (!leccion) {
-    throw new AppError(404, 'LECCION_NO_ENCONTRADA', 'La lección no existe.');
-  }
-
-  const inscripcion = await Inscripcion.findOne({
-    where: {
-      estudianteId,
-      cursoId: leccion.cursoId,
-    },
-  });
-
-  if (!inscripcion) {
-    throw new AppError(
-      403,
-      'NO_INSCRITO',
-      'Debes estar inscrito en el curso para acceder a sus lecciones.',
-    );
-  }
+  const { leccion, inscripcion } = await obtenerAccesoLeccion(
+    estudianteId, leccionId, ACCESO_LECCION,
+  );
 
   // RN-01: the previous lesson must be complete (or its quiz passed).
   await asegurarLeccionDesbloqueada(leccion, inscripcion.id);
@@ -123,26 +106,9 @@ export async function obtenerLeccionEstudiante(estudianteId, leccionId) {
 }
 
 export async function obtenerCuestionarioEstudiante(estudianteId, leccionId) {
-  const leccion = await Leccion.findByPk(leccionId);
-
-  if (!leccion) {
-    throw new AppError(404, 'LECCION_NO_ENCONTRADA', 'La lección no existe.');
-  }
-
-  const inscripcion = await Inscripcion.findOne({
-    where: {
-      estudianteId,
-      cursoId: leccion.cursoId,
-    },
-  });
-
-  if (!inscripcion) {
-    throw new AppError(
-      403,
-      'NO_INSCRITO',
-      'Debes estar inscrito en el curso para rendir este cuestionario.',
-    );
-  }
+  const { leccion, inscripcion } = await obtenerAccesoLeccion(
+    estudianteId, leccionId, ACCESO_CUESTIONARIO,
+  );
 
   if (leccion.tipo !== 'cuestionario') {
     throw new AppError(

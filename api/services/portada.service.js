@@ -45,12 +45,7 @@ export function detectarFormatoImagen(buffer) {
   return esWebp ? 'webp' : null;
 }
 
-export async function guardarPortadaPropia(
-  instructorId,
-  cursoId,
-  buffer,
-  { directorio = PORTADAS_DIR } = {},
-) {
+export function validarFormatoPortada(buffer) {
   const formato = detectarFormatoImagen(buffer);
 
   if (!formato) {
@@ -60,6 +55,16 @@ export async function guardarPortadaPropia(
       'La portada debe ser una imagen PNG, JPG o WebP válida.',
     );
   }
+  return formato;
+}
+
+export async function guardarPortadaPropia(
+  instructorId,
+  cursoId,
+  buffer,
+  { directorio = PORTADAS_DIR } = {},
+) {
+  const formato = validarFormatoPortada(buffer);
 
   const curso = await Curso.findByPk(cursoId);
   asegurarPropiedadCurso(curso, instructorId);

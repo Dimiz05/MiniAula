@@ -260,13 +260,15 @@ test('the route returns only the authenticated student enrollments with their pr
     consultaInscripciones = opciones;
     return [inscripcionFalsa()];
   });
-  t.mock.method(Leccion, 'findAll', async () => [
+  const lecciones = [
     leccionFalsa({ id: 1 }),
-    leccionFalsa({ id: 2 }),
-  ]);
-  t.mock.method(Progreso, 'findAll', async () => [
+    leccionFalsa({ id: 2, tipo: 'cuestionario', notaMinima: 70 }),
+  ];
+  const progresos = [
     { inscripcionId: 11, leccionId: 1, completada: true, mejorNota: null },
-  ]);
+  ];
+  t.mock.method(Leccion, 'findAll', async () => lecciones);
+  t.mock.method(Progreso, 'findAll', async () => progresos);
 
   const response = await fetch(`${baseUrl}/api/inscripciones/mias?estudianteId=99`, {
     headers: { Authorization: tokenDe(7, 'estudiante') },
@@ -280,7 +282,26 @@ test('the route returns only the authenticated student enrollments with their pr
   assert.equal(body.inscripciones[0].id, 11);
   assert.equal(body.inscripciones[0].cursoId, 5);
   assert.equal(body.inscripciones[0].porcentajeAvance, 50);
+  assert.equal(body.inscripciones[0].completado, false);
   assert.equal(body.inscripciones[0].leccionesCompletadas, 1);
   assert.equal(body.inscripciones[0].totalLecciones, 2);
   assert.equal(body.inscripciones[0].curso.titulo, 'Fundamentos de JavaScript');
+
+  progresos.push({ inscripcionId: 11, leccionId: 2, completada: false, mejorNota: 70 });
+  const completado = await fetch(`${baseUrl}/api/inscripciones/mias`, {
+    headers: { Authorization: tokenDe(7, 'estudiante') },
+  });
+  assert.equal(completado.status, 200);
+  const [inscripcionCompleta] = (await completado.json()).inscripciones;
+  assert.equal(inscripcionCompleta.porcentajeAvance, 100);
+  assert.equal(inscripcionCompleta.completado, true);
+
+  lecciones.push(leccionFalsa({ id: 3 }));
+  const actualizado = await fetch(`${baseUrl}/api/inscripciones/mias`, {
+    headers: { Authorization: tokenDe(7, 'estudiante') },
+  });
+  assert.equal(actualizado.status, 200);
+  const [inscripcionActualizada] = (await actualizado.json()).inscripciones;
+  assert.equal(inscripcionActualizada.porcentajeAvance, 67);
+  assert.equal(inscripcionActualizada.completado, false);
 });

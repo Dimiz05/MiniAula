@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link, useNavigate } from 'react-router';
+import { Link, useNavigate, useSearchParams } from 'react-router';
 import Alert from '../../components/Alert.jsx';
 import AuthShell from '../../components/AuthShell.jsx';
 import Button from '../../components/Button.jsx';
@@ -33,13 +33,14 @@ const roles = [
 export default function RegisterPage() {
   const { register } = useAuth();
   const navigate = useNavigate();
-  const [form, setForm] = useState({
-    rol: 'estudiante',
+  const [searchParams] = useSearchParams();
+  const [form, setForm] = useState(() => ({
+    rol: searchParams.get('rol') === 'instructor' ? 'instructor' : 'estudiante',
     nombre: '',
     email: '',
     password: '',
     confirmPassword: '',
-  });
+  }));
   const [errors, setErrors] = useState({});
   const [formError, setFormError] = useState(null);
   const [submitting, setSubmitting] = useState(false);

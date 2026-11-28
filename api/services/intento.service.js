@@ -1,11 +1,10 @@
 import {
-  Inscripcion,
-  Leccion,
   Pregunta,
   Progreso,
   sequelize,
 } from '../models/index.js';
 import { AppError } from '../utils/errors.js';
+import { ACCESO_CUESTIONARIO, obtenerAccesoLeccion } from './acceso-leccion.service.js';
 import {
   asegurarLeccionDesbloqueada,
   leccionAprobada,
@@ -130,30 +129,9 @@ export function toIntentoResultado(progreso, leccion, nota) {
 }
 
 export async function registrarIntento(estudianteId, leccionId, respuestas) {
-  const leccion = await Leccion.findByPk(leccionId);
-
-  if (!leccion) {
-    throw new AppError(
-      404,
-      'LECCION_NO_ENCONTRADA',
-      'La lección no existe.',
-    );
-  }
-
-  const inscripcion = await Inscripcion.findOne({
-    where: {
-      estudianteId,
-      cursoId: leccion.cursoId,
-    },
-  });
-
-  if (!inscripcion) {
-    throw new AppError(
-      403,
-      'NO_INSCRITO',
-      'Debes estar inscrito en el curso para rendir este cuestionario.',
-    );
-  }
+  const { leccion, inscripcion } = await obtenerAccesoLeccion(
+    estudianteId, leccionId, ACCESO_CUESTIONARIO,
+  );
 
   if (leccion.tipo !== 'cuestionario') {
     throw new AppError(

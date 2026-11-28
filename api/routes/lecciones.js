@@ -10,6 +10,7 @@ import {
 import { crear as crearPregunta } from '../controllers/pregunta.js';
 import { completar } from '../controllers/progreso.js';
 import { authenticate, authorize } from '../middlewares/auth.js';
+import { exigirInscripcionEnLeccion, exigirLeccionPropia } from '../middlewares/recurso.js';
 import { validate } from '../middlewares/validate.js';
 import { crearIntentoBodySchema } from '../schemas/intento.js';
 import {
@@ -21,6 +22,8 @@ import {
   crearPreguntaSchema,
 } from '../schemas/pregunta.js';
 
+import { ACCESO_CUESTIONARIO, ACCESO_LECCION, ACCESO_PROGRESO } from '../services/acceso-leccion.service.js';
+
 const router = Router();
 
 router.get(
@@ -28,6 +31,7 @@ router.get(
   authenticate,
   authorize('estudiante'),
   validate({ params: leccionIdParamsSchema }),
+  exigirInscripcionEnLeccion(ACCESO_LECCION),
   obtener,
 );
 router.get(
@@ -35,6 +39,7 @@ router.get(
   authenticate,
   authorize('estudiante'),
   validate({ params: leccionIdParamsSchema }),
+  exigirInscripcionEnLeccion(ACCESO_CUESTIONARIO),
   obtenerCuestionario,
 );
 router.post(
@@ -42,6 +47,7 @@ router.post(
   authenticate,
   authorize('estudiante'),
   validate({ params: leccionIdParamsSchema }),
+  exigirInscripcionEnLeccion(ACCESO_PROGRESO),
   completar,
 );
 router.post(
@@ -52,6 +58,7 @@ router.post(
     params: leccionIdParamsSchema,
     body: crearIntentoBodySchema,
   }),
+  exigirInscripcionEnLeccion(ACCESO_CUESTIONARIO),
   registrarIntento,
 );
 router.post(
@@ -59,6 +66,7 @@ router.post(
   authenticate,
   authorize('instructor'),
   validate({ params: leccionIdParamsSchema, body: crearPreguntaSchema }),
+  exigirLeccionPropia,
   crearPregunta,
 );
 router.patch(
@@ -66,6 +74,7 @@ router.patch(
   authenticate,
   authorize('instructor'),
   validate({ params: leccionIdParamsSchema, body: actualizarCuestionarioSchema }),
+  exigirLeccionPropia,
   actualizarCuestionario,
 );
 router.put(
@@ -73,6 +82,7 @@ router.put(
   authenticate,
   authorize('instructor'),
   validate({ params: leccionIdParamsSchema, body: actualizarLeccionSchema }),
+  exigirLeccionPropia,
   actualizar,
 );
 router.delete(
@@ -80,6 +90,7 @@ router.delete(
   authenticate,
   authorize('instructor'),
   validate({ params: leccionIdParamsSchema }),
+  exigirLeccionPropia,
   eliminar,
 );
 

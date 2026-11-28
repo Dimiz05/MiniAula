@@ -69,15 +69,17 @@ export function toInscripcionConAvance(inscripcion, lecciones, progresos) {
     id,
     cursoId,
     fechaInscripcion,
-    completado,
   } = inscripcion.get({ plain: true });
+  const avance = calcularAvanceCurso(lecciones, progresos);
+  const completado = avance.totalLecciones > 0
+    && avance.leccionesCompletadas === avance.totalLecciones;
 
   return {
     id,
     cursoId,
     fechaInscripcion,
     completado,
-    ...calcularAvanceCurso(lecciones, progresos),
+    ...avance,
     curso: inscripcion.curso ? toPublicCurso(inscripcion.curso) : null,
   };
 }

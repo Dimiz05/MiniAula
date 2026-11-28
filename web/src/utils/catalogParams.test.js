@@ -5,15 +5,17 @@ import {
   paginaDentroDeRango,
 } from './catalogParams.js';
 
-test('catalog params keep the active search, category and page', () => {
+test('catalog params keep the active search, category, level and page', () => {
   const params = construirParamsCatalogo({
     q: 'react',
     categoria: 'Programación',
+    nivel: 'intermedio',
     page: 2,
   });
 
   assert.equal(params.get('q'), 'react');
   assert.equal(params.get('categoria'), 'Programación');
+  assert.equal(params.get('nivel'), 'intermedio');
   assert.equal(params.get('page'), '2');
 });
 

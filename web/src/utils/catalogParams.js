@@ -1,4 +1,4 @@
-export function construirParamsCatalogo({ q, categoria, page } = {}) {
+export function construirParamsCatalogo({ q, categoria, nivel, page } = {}) {
   const params = new URLSearchParams();
 
   if (q) {
@@ -6,6 +6,9 @@ export function construirParamsCatalogo({ q, categoria, page } = {}) {
   }
   if (categoria) {
     params.set('categoria', categoria);
+  }
+  if (nivel) {
+    params.set('nivel', nivel);
   }
   if (page && page > 1) {
     params.set('page', String(page));

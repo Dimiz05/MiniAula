@@ -1,10 +1,10 @@
 import {
-  Inscripcion,
   Leccion,
   Progreso,
   sequelize,
 } from '../models/index.js';
 import { AppError } from '../utils/errors.js';
+import { ACCESO_PROGRESO, obtenerAccesoLeccion } from './acceso-leccion.service.js';
 
 export function toProgreso(progreso) {
   const {
@@ -107,31 +107,9 @@ export async function asegurarLeccionDesbloqueada(leccion, inscripcionId, transa
 
 export async function marcarLeccionContenidoCompletada(estudianteId, leccionId) {
   return sequelize.transaction(async (transaction) => {
-    const leccion = await Leccion.findByPk(leccionId, { transaction });
-
-    if (!leccion) {
-      throw new AppError(
-        404,
-        'LECCION_NO_ENCONTRADA',
-        'La lección no existe.',
-      );
-    }
-
-    const inscripcion = await Inscripcion.findOne({
-      where: {
-        estudianteId,
-        cursoId: leccion.cursoId,
-      },
-      transaction,
-    });
-
-    if (!inscripcion) {
-      throw new AppError(
-        403,
-        'NO_INSCRITO',
-        'Debes estar inscrito en el curso para registrar tu progreso.',
-      );
-    }
+    const { leccion, inscripcion } = await obtenerAccesoLeccion(
+      estudianteId, leccionId, ACCESO_PROGRESO, transaction,
+    );
 
     if (leccion.tipo !== 'contenido') {
       throw new AppError(

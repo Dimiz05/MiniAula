@@ -337,3 +337,28 @@ test('only an approved result offers the next unlocked lesson', () => {
   assert.equal(reprobado.includes('Continuar al siguiente tema'), false);
   assert.equal(reprobado.includes('/cursos/5/lecciones/13'), false);
 });
+
+test('a failed retry displays its own result and preserves the previously unlocked lesson', () => {
+  const resultado = renderResultado({
+    intento: {
+      nota: 50,
+      aprobada: true,
+      mejorNota: 85,
+      notaMinima: 70,
+      intentos: 2,
+      intentosDisponibles: 1,
+    },
+    onReintentar: () => {},
+    puedeReintentar: true,
+    siguiente: { id: 13, titulo: 'Siguiente lección' },
+    cursoId: 5,
+  });
+
+  assert.match(resultado, /Reprobado/);
+  assert.match(resultado, /Estado del cuestionario<\/dt><dd[^>]*>Aprobado/);
+  assert.match(resultado, /50<span/);
+  assert.match(resultado, /85 \/ 100/);
+  assert.doesNotMatch(resultado, /Superaste la nota mínima/);
+  assert.match(resultado, /href="\/cursos\/5\/lecciones\/13"/);
+  assert.match(resultado, /Reintentar para mejorar nota/);
+});

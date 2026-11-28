@@ -1,3 +1,5 @@
+import { randomBytes } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import dotenv from 'dotenv';
 import { z } from 'zod';
@@ -30,7 +32,13 @@ const envSchema = z.object({
   REGISTER_RATE_MAX: z.coerce.number().int().min(1).default(5),
 });
 
-const parsed = envSchema.safeParse(process.env);
+const environment = { ...process.env };
+if (environment.MYSQL_PASSWORD_FILE) {
+  environment.MYSQL_PASSWORD ||= readFileSync(environment.MYSQL_PASSWORD_FILE, 'utf8').trim();
+  environment.JWT_SECRET ||= randomBytes(32).toString('hex');
+}
+
+const parsed = envSchema.safeParse(environment);
 
 if (!parsed.success) {
   const problems = parsed.error.issues

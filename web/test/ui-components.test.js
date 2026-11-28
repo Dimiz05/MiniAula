@@ -3,6 +3,7 @@ import { after, test } from 'node:test';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { createServer } from 'vite';
+import { paginarCursos } from '../src/utils/coursePagination.js';
 
 const vite = await createServer({
   configFile: false,
@@ -15,6 +16,32 @@ const { default: Button } = await vite.ssrLoadModule('/src/components/Button.jsx
 const { default: ConfirmDialog } = await vite.ssrLoadModule('/src/components/ConfirmDialog.jsx');
 const { default: FormActions } = await vite.ssrLoadModule('/src/components/FormActions.jsx');
 const { default: CourseCard } = await vite.ssrLoadModule('/src/components/CourseCard.jsx');
+const { default: CoursePagination } = await vite.ssrLoadModule('/src/components/CoursePagination.jsx');
+
+test('course lists show nine items per page and clamp a page after removal', () => {
+  const courses = Array.from({ length: 19 }, (_, index) => index + 1);
+  assert.deepEqual(paginarCursos(courses, 1).items, courses.slice(0, 9));
+  assert.deepEqual(paginarCursos(courses, 2).items, courses.slice(9, 18));
+  assert.deepEqual(paginarCursos(courses, 3), { items: [19], page: 3, totalPages: 3 });
+  assert.deepEqual(paginarCursos(courses.slice(0, 18), 3), {
+    items: courses.slice(9, 18),
+    page: 2,
+    totalPages: 2,
+  });
+  assert.deepEqual(paginarCursos([], 3), { items: [], page: 1, totalPages: 0 });
+});
+
+test('course navigation displays the current page only when the list spans multiple pages', () => {
+  const render = (page, totalPages) => renderToStaticMarkup(
+    createElement(CoursePagination, { page, totalPages }),
+  );
+  assert.equal(render(1, 1), '');
+  const markup = render(2, 3);
+  assert.match(markup, /aria-current="page" aria-label="Página 2"/);
+  assert.match(markup, /aria-label="Página anterior"[^>]*rounded-full/);
+  assert.match(markup, /aria-label="Página siguiente"[^>]*rounded-full/);
+  assert.doesNotMatch(markup, />\s*(Anterior|Siguiente)\s*</);
+});
 
 test('el botón compartido puede renderizar un enlace y conserva su altura táctil', () => {
   const html = renderToStaticMarkup(
