@@ -1,7 +1,7 @@
 {
   "info": {
     "name": "MiniAula API",
-    "description": "Colección para probar la API de MiniAula. Cubre salud, autenticación, perfil, cursos propios, lecciones y preguntas. Ejecútala en orden con el Collection Runner. Requiere la API en http://localhost:3000/api con el seed aplicado (`docker compose up --build`). Las variables viven en la colección; no hace falta importar un environment. El registro usa {{$timestamp}} para generar emails únicos. Límites: registro 5 por hora y login 10 cada 15 minutos por IP; si agotas el límite, `docker compose restart api` reinicia los contadores. La prueba de email ocupado depende del usuario del seed. La carpeta 05 usa al instructor del seed para probar la gestión de lecciones: crea una lección temporal, la actualiza, reordena el curso y restaura el orden original antes de eliminarla. Requiere el seed aplicado. La carpeta 07 cubre los alias de compatibilidad; el panel agregado y el avance completo se demuestran desde la app.",
+    "description": "Colección para probar la API de MiniAula. Cubre salud, autenticación, perfil, cursos propios, lecciones y preguntas. Ejecútala en orden con el Collection Runner. Requiere la API en http://localhost:3000/api con el seed aplicado (`docker compose up --build`). Las variables viven en la colección; no hace falta importar un environment. El registro usa {{$timestamp}} para generar emails únicos. Límites: registro 5 por hora y login 10 cada 15 minutos por IP; si agotas el límite, `docker compose restart api` reinicia los contadores. La prueba de email ocupado depende del usuario del seed. La carpeta 05 usa al instructor del seed para probar la gestión de lecciones: crea una lección temporal, la actualiza, reordena el curso y restaura el orden original antes de eliminarla. Requiere el seed aplicado. La carpeta 07 cubre los alias de compatibilidad; la carpeta 08 cubre el catálogo, las inscripciones, las lecciones y los intentos. Los ejemplos de cuestionarios se habilitan mediante variables de la colección.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [
@@ -23,6 +23,9 @@
     { "key": "cursoTitulo", "value": "" },
     { "key": "leccionId", "value": "" },
     { "key": "quizLeccionId", "value": "" },
+    { "key": "contenidoLeccionId", "value": "" },
+    { "key": "consultarCuestionario", "value": "false" },
+    { "key": "respuestasCuestionario", "value": "" },
     { "key": "leccionIds", "value": "[]" },
     { "key": "ordenPrueba", "value": "[]" },
     { "key": "brunoCursoId", "value": "" }
@@ -1282,6 +1285,51 @@
           ]
         },
         {
+          "name": "Editar el curso temporal",
+          "request": {
+            "method": "PUT",
+            "description": "Actualiza un borrador del instructor autenticado antes de publicarlo. Usa el ID obtenido al crear el curso temporal.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{seedInstructorToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"titulo\":\"Curso temporal actualizado\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/cursos/{{tempCursoId}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('200 OK', function () { pm.response.to.have.status(200); });",
+                  "pm.test('devuelve el titulo actualizado', function () { pm.expect(pm.response.json().curso.titulo).to.eql('Curso temporal actualizado'); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
           "name": "Agregar lección al curso temporal",
           "request": {
             "method": "POST",
@@ -1437,6 +1485,240 @@
                 "exec": [
                   "pm.test('204 No Content', function () { pm.response.to.have.status(204); });",
                   "pm.collectionVariables.unset('tempCursoId');"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "08 - Catalogo, lecciones y cuestionarios",
+      "item": [
+        {
+          "name": "Buscar cursos publicados",
+          "request": {
+            "method": "GET",
+            "description": "Lista pública de cursos. Parámetros opcionales: q (título), categoria, nivel (basico, intermedio o avanzado), page y limit.",
+            "header": [],
+            "url": "{{baseUrl}}/cursos?q=React&categoria=Programaci%C3%B3n&nivel=intermedio&page=1&limit=9"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('200 OK', function () { pm.response.to.have.status(200); });",
+                  "pm.test('devuelve cursos y paginacion', function () { const body = pm.response.json(); pm.expect(body.cursos).to.be.an('array'); pm.expect(body.paginacion.pagina).to.eql(1); pm.expect(body.paginacion.limite).to.eql(9); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Consultar el temario publico",
+          "request": {
+            "method": "GET",
+            "description": "Usa el curso publicado guardado en la carpeta 05. El temario publico incluye los titulos y el orden, sin texto ni enlaces de video.",
+            "header": [],
+            "url": "{{baseUrl}}/cursos/{{cursoId}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('200 OK', function () { pm.response.to.have.status(200); });",
+                  "pm.test('el temario no expone contenido ni video', function () { const temario = pm.response.json().temario; pm.expect(temario).to.be.an('array').that.is.not.empty; temario.forEach(function (leccion) { pm.expect(leccion).to.not.have.property('contenido'); pm.expect(leccion).to.not.have.property('videoUrl'); }); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Listar mis inscripciones",
+          "request": {
+            "method": "GET",
+            "description": "Usa el token del estudiante inscrito en la carpeta 07. Devuelve sus inscripciones con el avance de cada curso.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [],
+            "url": "{{baseUrl}}/inscripciones/mias"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('200 OK', function () { pm.response.to.have.status(200); });",
+                  "pm.test('la inscripcion incluye el avance', function () { const inscripcion = pm.response.json().inscripciones.find(function (fila) { return String(fila.cursoId) === pm.collectionVariables.get('cursoId'); }); pm.expect(inscripcion).to.be.an('object'); pm.expect(inscripcion.porcentajeAvance).to.be.a('number'); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Abrir la primera leccion de contenido",
+          "request": {
+            "method": "GET",
+            "description": "Requiere una inscripcion activa y una leccion desbloqueada. Una leccion bloqueada devuelve 403 LECCION_BLOQUEADA.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [],
+            "url": "{{baseUrl}}/lecciones/{{contenidoLeccionId}}"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('200 OK', function () { pm.response.to.have.status(200); });",
+                  "pm.test('entrega la leccion de contenido', function () { pm.expect(pm.response.json().leccion.contenido).to.be.a('string'); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Completar una leccion de contenido",
+          "request": {
+            "method": "POST",
+            "description": "Marca como completa una leccion de contenido desbloqueada. Para continuar manualmente, cambia contenidoLeccionId por el ID de la siguiente leccion de contenido.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [],
+            "url": "{{baseUrl}}/lecciones/{{contenidoLeccionId}}/completar"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('200 OK', function () { pm.response.to.have.status(200); });",
+                  "pm.test('la leccion queda completada', function () { pm.expect(pm.response.json().progreso.completada).to.eql(true); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Consultar preguntas de un cuestionario desbloqueado",
+          "request": {
+            "method": "GET",
+            "description": "Ejecuta esta solicitud manualmente tras completar todas las lecciones previas. Usa los IDs de preguntas devueltos para preparar respuestasCuestionario.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [],
+            "url": "{{baseUrl}}/lecciones/{{quizLeccionId}}/cuestionario"
+          },
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.variables.get('consultarCuestionario') !== 'true') pm.execution.skipRequest();"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('200 OK', function () { pm.response.to.have.status(200); });",
+                  "pm.test('las preguntas omiten el indice correcto', function () { pm.response.json().leccion.preguntas.forEach(function (pregunta) { pm.expect(pregunta).to.not.have.property('indiceCorrecto'); }); });"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Enviar un intento de cuestionario",
+          "request": {
+            "method": "POST",
+            "description": "Completa las lecciones previas y define respuestasCuestionario como un arreglo JSON, por ejemplo [{\"preguntaId\":41,\"opcion\":0}], reemplazando 41 por un ID real. Incluye todas las preguntas. opcion es un indice desde cero. Enviar la solicitud consume un intento. La solicitud se omite mientras la variable este vacia.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"respuestas\": {{respuestasCuestionario}}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": "{{baseUrl}}/lecciones/{{quizLeccionId}}/intentos"
+          },
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (!pm.variables.get('respuestasCuestionario')) pm.execution.skipRequest();"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('200 OK', function () { pm.response.to.have.status(200); });",
+                  "pm.test('devuelve nota, aprobacion e intentos disponibles', function () { const intento = pm.response.json().intento; pm.expect(intento.nota).to.be.a('number'); pm.expect(intento.aprobada).to.be.a('boolean'); pm.expect(intento.intentosDisponibles).to.be.a('number'); });"
                 ]
               }
             }

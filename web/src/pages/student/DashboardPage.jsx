@@ -1,7 +1,6 @@
 import { Link, useLocation } from 'react-router';
 import Alert from '../../components/Alert.jsx';
 import Button from '../../components/Button.jsx';
-import CourseCard from '../../components/CourseCard.jsx';
 import Icon from '../../components/Icon.jsx';
 import StatCard from '../../components/StatCard.jsx';
 import { useAuth } from '../../hooks/useAuth.jsx';
@@ -12,18 +11,13 @@ import {
   normalizarInscripciones,
 } from '../../services/inscripcion.service.js';
 import { calcularResumenAprendizaje } from './dashboardStats.js';
-
-const niveles = {
-  basico: 'Principiante',
-  intermedio: 'Intermedio',
-  avanzado: 'Avanzado',
-};
+import RecommendedCourses from './RecommendedCourses.jsx';
 
 export default function DashboardPage() {
   const { usuario } = useAuth();
   const location = useLocation();
   const { data, loading, error, refetch } = useFetch(() =>
-    listarCursos({ page: 1, limit: 3 }),
+    listarCursos({ page: 1, limit: 8 }),
   );
   const {
     data: inscripcionesData,
@@ -242,9 +236,11 @@ export default function DashboardPage() {
         )}
       </section>
 
-      <section>
-        <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
-          <h2 className="text-headline-sm text-secondary">Cursos recomendados para ti</h2>
+      <section aria-labelledby="recommended-courses-heading">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-3 border-b border-outline pb-3">
+          <h2 id="recommended-courses-heading" className="text-headline-md text-secondary">
+            Cursos recomendados para ti
+          </h2>
           <Link to="/catalog" className="text-label-md text-primary hover:underline">
             Ver catálogo completo
           </Link>
@@ -272,43 +268,7 @@ export default function DashboardPage() {
         )}
 
         {!loading && !error && recomendados.length > 0 && (
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3">
-            {recomendados.map((curso) => (
-              <CourseCard
-                key={curso.id}
-                portada={curso.portada}
-                alt={`Portada de ${curso.titulo}`}
-                cover={
-                  <span className="absolute left-3 top-3 rounded-full bg-white/95 px-2 py-0.5 text-label-sm font-semibold text-primary shadow-sm">
-                    {curso.categoria ?? 'Sin categoría'}
-                  </span>
-                }
-                title={curso.titulo}
-                description={curso.descripcion}
-                meta={
-                  <>
-                    <span className="truncate">
-                      {curso.instructor?.nombre ?? 'Sin instructor'}
-                    </span>
-                    <span className="shrink-0 rounded bg-surface-variant px-2 py-0.5 text-secondary">
-                      {niveles[curso.nivel] ?? curso.nivel ?? 'Sin nivel'}
-                    </span>
-                  </>
-                }
-                action={
-                  <Button
-                    as={Link}
-                    to={`/catalog/${curso.id}`}
-                    variant="soft"
-                    icon="arrow_forward"
-                    className="w-full"
-                  >
-                    Ver detalle
-                  </Button>
-                }
-              />
-            ))}
-          </div>
+          <RecommendedCourses cursos={recomendados} />
         )}
       </section>
     </div>

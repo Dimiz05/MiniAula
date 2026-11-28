@@ -16,11 +16,15 @@ export function escaparLike(value) {
   return value.replace(/[\\%_]/g, '\\$&');
 }
 
-export function construirFiltroCatalogo({ q, categoria }) {
+export function construirFiltroCatalogo({ q, categoria, nivel }) {
   const filtro = { estado: 'publicado' };
 
   if (categoria) {
     filtro.categoria = categoria;
+  }
+
+  if (nivel) {
+    filtro.nivel = nivel;
   }
 
   if (q) {
@@ -349,9 +353,9 @@ export async function eliminarCursoPropio(instructorId, cursoId) {
   await borrarArchivoPortada(portada);
 }
 
-export async function listarCursosPublicados({ page, limit, q, categoria }) {
+export async function listarCursosPublicados({ page, limit, q, categoria, nivel }) {
   const { rows, count } = await Curso.findAndCountAll({
-    where: construirFiltroCatalogo({ q, categoria }),
+    where: construirFiltroCatalogo({ q, categoria, nivel }),
     include: [{
       model: Usuario,
       as: 'instructor',

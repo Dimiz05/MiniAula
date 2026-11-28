@@ -2,16 +2,12 @@ import { Link } from 'react-router';
 import Icon from '../components/Icon.jsx';
 import { useAuth } from '../hooks/useAuth.jsx';
 import heroBanner from '../assets/hero-banner.jpg';
+import learningCta from '../assets/learning-cta.png';
 
 const primaryLink =
   'group inline-flex items-center justify-center gap-2 rounded-control bg-primary px-5 py-3 text-label-lg text-on-primary shadow-card transition-[background-color,box-shadow,transform] duration-200 ease-out-quint hover:bg-primary-dark hover:shadow-hover active:scale-[0.98] motion-reduce:active:scale-100';
 const secondaryLink =
   'group inline-flex items-center justify-center gap-2 rounded-control border border-outline bg-surface px-5 py-3 text-label-lg text-secondary shadow-xs transition-[background-color,border-color,transform] duration-200 ease-out-quint hover:border-primary/30 hover:bg-surface-variant active:scale-[0.98] motion-reduce:active:scale-100';
-const lightLink =
-  'group inline-flex items-center justify-center gap-2 rounded-control bg-surface px-5 py-3 text-label-lg text-primary shadow-card transition-[background-color,transform] duration-200 ease-out-quint hover:bg-white active:scale-[0.98] focus-visible:outline-white motion-reduce:active:scale-100';
-const outlineLightLink =
-  'group inline-flex items-center justify-center gap-2 rounded-control border border-white/30 bg-white/5 px-5 py-3 text-label-lg text-white transition-[background-color,border-color,transform] duration-200 ease-out-quint hover:border-white/50 hover:bg-white/10 active:scale-[0.98] focus-visible:outline-white motion-reduce:active:scale-100';
-
 const reassurances = [
   'Cursos estructurados',
   'Avance secuencial',
@@ -20,19 +16,61 @@ const reassurances = [
 
 const values = [
   {
-    icon: 'bolt',
     title: 'Lecciones cortas',
     description: 'Avanza en sesiones de pocos minutos, sin perder el hilo.',
+    visual: (
+      <div aria-hidden="true" className="grid h-32 place-items-center overflow-hidden rounded-control bg-success-light px-4">
+        <div className="flex w-full max-w-54 items-center gap-3 rounded-control border border-primary/10 bg-surface p-3 shadow-card">
+          <span className="grid h-11 w-12 shrink-0 place-items-center rounded-control bg-primary text-on-primary">
+            <Icon name="play_arrow" filled className="text-[23px]" />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block text-label-lg text-secondary">Lección en video</span>
+            <span className="mt-2 block h-1.5 rounded-full bg-success-light">
+              <span className="block h-full w-2/5 rounded-full bg-success" />
+            </span>
+          </span>
+        </div>
+      </div>
+    ),
   },
   {
-    icon: 'route',
     title: 'Ruta secuencial',
     description: 'Cada lección completada desbloquea la siguiente.',
+    visual: (
+      <div aria-hidden="true" className="grid h-32 place-items-center overflow-hidden rounded-control bg-primary px-4">
+        <div className="flex w-full max-w-54 items-center">
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-success-light text-primary">
+            <Icon name="check" className="text-[22px]" />
+          </span>
+          <span className="h-px flex-1 bg-white/65" />
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-white text-primary ring-4 ring-white/20">
+            <Icon name="play_arrow" filled className="text-[22px]" />
+          </span>
+          <span className="h-px flex-1 border-t border-dashed border-white/40" />
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-white/35 text-white">
+            <Icon name="lock" className="text-[18px]" />
+          </span>
+        </div>
+      </div>
+    ),
   },
   {
-    icon: 'verified',
     title: 'Resultados reales',
     description: 'El servidor califica tus cuestionarios y guarda tu avance.',
+    visual: (
+      <div aria-hidden="true" className="grid h-32 place-items-center overflow-hidden rounded-control bg-surface-variant px-4">
+        <div className="flex w-full max-w-54 items-center gap-3 rounded-control border border-outline bg-surface p-3 shadow-card">
+          <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-success-light text-success">
+            <Icon name="verified" filled className="text-[24px]" />
+          </span>
+          <span className="min-w-0">
+            <span className="block text-label-md text-on-surface-variant">Cuestionario final</span>
+            <span className="block text-label-lg text-success">Aprobado</span>
+          </span>
+        </div>
+      </div>
+    ),
   },
 ];
 
@@ -265,343 +303,278 @@ export default function HomePage() {
   const firstName = usuario?.nombre?.trim().split(/\s+/)[0];
 
   return (
-    <div className="space-y-14 sm:space-y-16 lg:space-y-20">
+    <>
       <section
-        aria-label={
+        id="home-hero"
+        aria-label={isAuthenticated ? 'Tu espacio de aprendizaje' : 'Presentación de MiniAula'}
+        className="relative isolate flex min-h-svh flex-col overflow-hidden bg-surface-variant lg:justify-center"
+      >
+        <div className={`hero-rise relative z-10 mx-auto grid w-full max-w-7xl items-center gap-7 px-4 pt-28 sm:px-6 sm:pt-32 lg:gap-12 lg:px-8 lg:py-28 ${
           isAuthenticated
-            ? 'Tu espacio de aprendizaje'
-            : 'Presentación de MiniAula'
-        }
-        className="hero-rise relative isolate -mt-2 overflow-hidden rounded-panel border border-outline bg-surface text-on-surface shadow-hover"
-      >
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0"
-        >
-          <span className="absolute -right-28 -top-32 h-[420px] w-[420px] rounded-full border border-primary/10" />
-          <span className="absolute -right-8 top-12 h-[300px] w-[300px] rounded-full border border-primary/10" />
-          <span className="absolute -bottom-44 -left-36 h-[460px] w-[460px] rounded-full bg-primary/[0.04]" />
-        </div>
-
-        <div className="relative grid items-center gap-8 px-5 py-8 sm:px-8 sm:py-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-12 lg:px-12 lg:py-12">
-          <HeroCopy
-            isAuthenticated={isAuthenticated}
-            firstName={firstName}
-          />
-
-          <div className="relative flex justify-center lg:justify-end">
-            {isAuthenticated ? (
+            ? 'pb-6 lg:grid-cols-2'
+            : 'grow grid-rows-[auto_1fr] lg:grow-0 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:grid-rows-1'
+        }`}>
+          <HeroCopy isAuthenticated={isAuthenticated} firstName={firstName} />
+          {isAuthenticated ? (
+            <div className="flex justify-center lg:justify-end">
               <RoutePanel />
-            ) : (
-              <div className="relative w-full max-w-[460px] overflow-hidden rounded-panel shadow-card">
-                <img
-                  src={heroBanner}
-                  alt="Mujer con lentes trabajando en su laptop durante una lección en línea"
-                  width="1416"
-                  height="1111"
-                  fetchPriority="high"
-                  className="block aspect-[14/11] w-full object-cover object-center"
-                />
-              </div>
-            )}
-          </div>
-        </div>
-      </section>
-
-      <section
-        aria-label="Ventajas de MiniAula"
-        className="border-t border-paper-line pt-10 sm:pt-12"
-      >
-        <div className="grid gap-px overflow-hidden rounded-panel border border-outline bg-outline shadow-card sm:grid-cols-3">
-          {values.map((value) => (
-            <div
-              key={value.title}
-              className="flex items-start gap-3 bg-surface p-4 sm:block sm:p-6"
-            >
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-control bg-primary/[0.08] text-primary">
-                <Icon name={value.icon} className="text-[20px]" />
-              </span>
-              <div className="min-w-0 sm:mt-3">
-                <p className="text-label-lg text-secondary">{value.title}</p>
-                <p className="mt-1 text-body-sm leading-5 text-on-surface-variant">
-                  {value.description}
-                </p>
-              </div>
             </div>
-          ))}
-        </div>
-      </section>
-
-      <section
-        aria-labelledby="how-heading"
-        className="border-t border-paper-line pt-10 sm:pt-12"
-      >
-        <SectionHeading
-          id="how-heading"
-          eyebrow="Cómo funciona"
-          title="Empezar es la parte fácil."
-          description="Elige un curso, inscríbete y avanza lección por lección. Sin configuraciones ni pasos extra."
-        />
-
-        <ol className="mt-8 grid gap-5 sm:grid-cols-3">
-          {steps.map((step, index) => (
-            <li
-              key={step.title}
-              className="group relative overflow-hidden rounded-card border border-outline bg-surface p-5 shadow-card transition-[border-color,box-shadow] duration-300 ease-out-quint hover:border-primary/30 hover:shadow-hover"
-            >
-              <span
-                aria-hidden="true"
-                className="absolute inset-x-0 top-0 h-1 origin-left bg-gradient-to-r from-primary to-primary/20 transition-transform duration-300 ease-out-quint group-hover:scale-x-105 motion-reduce:group-hover:scale-x-100"
+          ) : (
+            <div className="relative -mx-4 self-end sm:-mx-6 lg:mx-0 lg:self-stretch">
+              <img
+                src={heroBanner}
+                alt="Mujer con lentes trabajando en su laptop durante una lección en línea"
+                width="1416"
+                height="1111"
+                fetchPriority="high"
+                className="block h-[31svh] min-h-40 w-full object-cover object-[center_43%] [mask-image:linear-gradient(to_bottom,transparent,black_24%)] lg:absolute lg:right-0 lg:bottom-0 lg:h-[110%] lg:min-h-0 lg:w-auto lg:max-w-none lg:[mask-image:linear-gradient(to_right,transparent,black_20%,black_90%,transparent),linear-gradient(to_bottom,transparent,black_8%,black_95%,transparent)] lg:[mask-composite:intersect]"
               />
-              <span className="text-label-sm font-semibold tabular-nums text-primary">
-                Paso {String(index + 1).padStart(2, '0')}
-              </span>
-              <h3 className="mt-2 text-headline-sm text-secondary">
-                {step.title}
-              </h3>
-              <p className="mt-1.5 max-w-[34ch] text-body-md leading-6 text-on-surface-variant text-pretty">
-                {step.description}
-              </p>
-            </li>
-          ))}
-        </ol>
-      </section>
-
-      <section
-        aria-labelledby="features-heading"
-        className="border-t border-paper-line pt-10 sm:pt-12"
-      >
-        <SectionHeading
-          id="features-heading"
-          eyebrow="Dentro de MiniAula"
-          title="Diseñado para que no pierdas el hilo."
-          description="Una estructura clara, progreso visible y evaluaciones que confirman lo que aprendiste."
-        />
-
-        <div className="mt-8 grid gap-4 lg:grid-cols-3">
-          <article className="flex flex-col rounded-panel border border-outline bg-surface p-6 shadow-card transition-shadow duration-300 ease-out-quint hover:shadow-hover">
-            <FeatureMark name="route" />
-            <h3 className="mt-4 text-headline-sm text-secondary">
-              Progreso secuencial
-            </h3>
-            <p className="mt-1.5 text-body-md leading-6 text-on-surface-variant text-pretty">
-              Cada lección completada desbloquea la siguiente y actualiza tu
-              avance del curso.
-            </p>
-
-            <div aria-hidden="true" className="mt-auto pt-5">
-              <div className="rounded-card border border-outline-light bg-background p-3">
-                <div className="flex items-center justify-between px-1 pb-2">
-                  <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-on-surface-variant">
-                    Tu avance
-                  </span>
-                  <span className="text-[11px] font-bold tabular-nums text-primary">
-                    40 %
-                  </span>
-                </div>
-                <div className="h-1 overflow-hidden rounded-full bg-surface-variant">
-                  <div className="h-full w-[40%] rounded-full bg-primary" />
-                </div>
-                <div className="mt-3 space-y-1">
-                  <LessonRow title="01 · Fundamentos" detail="Completada" />
-                  <LessonRow
-                    title="02 · Práctica guiada"
-                    detail="Video · 12 min"
-                    status="current"
-                  />
-                  <LessonRow
-                    title="03 · Evaluación"
-                    detail="Bloqueada"
-                    status="locked"
-                  />
-                </div>
-              </div>
             </div>
-          </article>
-
-          <article className="flex flex-col rounded-panel border border-outline bg-surface p-6 shadow-card transition-shadow duration-300 ease-out-quint hover:shadow-hover">
-            <FeatureMark name="quiz" />
-            <h3 className="mt-4 text-headline-sm text-secondary">
-              Evaluaciones prácticas
-            </h3>
-            <p className="mt-1.5 text-body-md leading-6 text-on-surface-variant text-pretty">
-              Responde cuestionarios al final de cada lección y recibe el
-              resultado que calcula el servidor.
-            </p>
-
-            <div aria-hidden="true" className="mt-auto pt-5">
-              <div className="rounded-card border border-outline-light bg-background p-3">
-                <p className="text-[10px] font-medium text-on-surface-variant">
-                  Pregunta 3 de 5
-                </p>
-                <p className="mt-0.5 text-[11px] font-semibold text-secondary">
-                  ¿Qué etiqueta define un título principal?
-                </p>
-                <div className="mt-2 space-y-1.5">
-                  <div className="flex items-center gap-2 rounded-lg border border-primary/30 bg-primary/[0.06] px-2.5 py-1.5">
-                    <span className="flex h-3.5 w-3.5 items-center justify-center rounded-full border-2 border-primary">
-                      <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-                    </span>
-                    <span className="text-[11px] font-medium text-secondary">
-                      &lt;h1&gt;
-                    </span>
-                  </div>
-                  <div className="flex items-center gap-2 rounded-lg border border-outline-light px-2.5 py-1.5">
-                    <span className="h-3.5 w-3.5 rounded-full border-2 border-outline" />
-                    <span className="text-[11px] text-on-surface-variant">
-                      &lt;p&gt;
-                    </span>
-                  </div>
-                </div>
-                <div className="mt-2.5 flex items-center justify-between border-t border-outline-light pt-2">
-                  <span className="text-[10px] text-on-surface-variant">
-                    Calificada por el servidor
-                  </span>
-                  <span className="rounded-full bg-success-light px-2 py-0.5 text-[10px] font-semibold text-primary">
-                    Aprobada
-                  </span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <article className="flex flex-col rounded-panel border border-outline bg-surface p-6 shadow-card transition-shadow duration-300 ease-out-quint hover:shadow-hover">
-            <FeatureMark name="play_lesson" />
-            <h3 className="mt-4 text-headline-sm text-secondary">
-              Aprendizaje guiado
-            </h3>
-            <p className="mt-1.5 text-body-md leading-6 text-on-surface-variant text-pretty">
-              Lecciones cortas con video y contenido ordenado para avanzar sin
-              perderte.
-            </p>
-
-            <div aria-hidden="true" className="mt-auto pt-5">
-              <div className="relative overflow-hidden rounded-card bg-gradient-to-br from-primary to-secondary p-3">
-                <Icon
-                  name="play_circle"
-                  filled
-                  className="absolute -right-2 -top-3 text-[56px] text-white/10"
-                />
-                <div className="relative flex items-center gap-2.5">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white/15 text-white">
-                    <Icon name="play_arrow" filled className="text-[18px]" />
-                  </span>
-                  <div>
-                    <p className="text-[11px] font-semibold text-white">
-                      Práctica guiada
-                    </p>
-                    <p className="text-[10px] text-white/70">
-                      Lección 02 · 12 min
-                    </p>
-                  </div>
-                </div>
-                <div className="relative mt-3 h-1 overflow-hidden rounded-full bg-white/20">
-                  <div className="h-full w-1/3 rounded-full bg-white" />
-                </div>
-                <div className="relative mt-3 flex items-center justify-between rounded-lg bg-white/10 px-2 py-1.5">
-                  <span className="text-[10px] text-white/80">
-                    Siguiente · Evaluación
-                  </span>
-                  <Icon name="lock" className="text-[13px] text-white/50" />
-                </div>
-              </div>
-            </div>
-          </article>
+          )}
         </div>
       </section>
 
-      <div className="border-t border-paper-line pt-10 sm:pt-12">
+      <div className="mx-auto w-full max-w-7xl space-y-14 px-4 py-12 sm:space-y-16 sm:px-6 sm:py-16 lg:space-y-20 lg:px-8">
         <section
-          aria-labelledby="instructors-heading"
-          className="relative overflow-hidden rounded-panel bg-secondary p-7 text-on-secondary shadow-modal sm:p-10"
+          id="ventajas"
+          aria-label="Ventajas de MiniAula"
+          className="scroll-mt-24 border-t border-paper-line pt-10 sm:pt-12"
         >
-          <Icon
-            name="co_present"
-            className="pointer-events-none absolute -right-6 -top-8 text-[150px] text-white/[0.05]"
+          <ul className="grid gap-4 md:grid-cols-3 lg:gap-6">
+            {values.map((value) => (
+              <li
+                key={value.title}
+                className="flex flex-col gap-5 rounded-panel border border-outline bg-surface p-5 lg:p-6"
+              >
+                <div className="grow">
+                  <h2 className="text-headline-sm text-secondary">{value.title}</h2>
+                  <p className="mt-1.5 text-body-md leading-6 text-on-surface-variant text-pretty">
+                    {value.description}
+                  </p>
+                </div>
+                {value.visual}
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section
+          aria-labelledby="how-heading"
+          className="border-t border-paper-line pt-10 sm:pt-12"
+        >
+          <SectionHeading
+            id="how-heading"
+            eyebrow="Cómo funciona"
+            title="Empezar es la parte fácil."
+            description="Elige un curso, inscríbete y avanza lección por lección. Sin configuraciones ni pasos extra."
           />
 
-          <div className="relative flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
-            <div className="max-w-2xl">
-              <span className="text-label-sm font-semibold uppercase tracking-[0.16em] text-white/60">
-                Para instructores
-              </span>
-              <h2
-                id="instructors-heading"
-                className="mt-2 text-headline-lg-mobile text-white text-balance sm:text-headline-lg"
+          <ol className="mt-8 grid gap-5 sm:grid-cols-3">
+            {steps.map((step, index) => (
+              <li
+                key={step.title}
+                className="group relative overflow-hidden rounded-card border border-outline bg-surface p-5 shadow-card transition-[border-color,box-shadow] duration-300 ease-out-quint hover:border-primary/30 hover:shadow-hover"
               >
-                Publica tu curso y sigue el avance de tu grupo.
-              </h2>
-              <p className="mt-2 max-w-[58ch] text-body-md leading-6 text-white/75 text-pretty">
-                Crea cursos, organiza lecciones y revisa las métricas de tus
-                estudiantes desde un solo panel.
-              </p>
-            </div>
+                <span
+                  aria-hidden="true"
+                  className="absolute inset-x-0 top-0 h-1 origin-left bg-gradient-to-r from-primary to-primary/20 transition-transform duration-300 ease-out-quint group-hover:scale-x-105 motion-reduce:group-hover:scale-x-100"
+                />
+                <span className="text-label-sm font-semibold tabular-nums text-primary">
+                  Paso {String(index + 1).padStart(2, '0')}
+                </span>
+                <h3 className="mt-2 text-headline-sm text-secondary">
+                  {step.title}
+                </h3>
+                <p className="mt-1.5 max-w-[34ch] text-body-md leading-6 text-on-surface-variant text-pretty">
+                  {step.description}
+                </p>
+              </li>
+            ))}
+          </ol>
+        </section>
 
-            <Link
-              to="/registro"
-              className="group inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-control bg-surface px-5 py-3 text-label-lg text-secondary transition-[background-color,transform] duration-200 ease-out-quint hover:bg-white active:scale-[0.98] motion-reduce:active:scale-100 lg:self-auto"
-            >
-              Quiero enseñar
-              <Arrow />
-            </Link>
+        <section
+          aria-labelledby="features-heading"
+          className="border-t border-paper-line pt-10 sm:pt-12"
+        >
+          <SectionHeading
+            id="features-heading"
+            eyebrow="Dentro de MiniAula"
+            title="Diseñado para que no pierdas el hilo."
+            description="Una estructura clara, progreso visible y evaluaciones que confirman lo que aprendiste."
+          />
+
+          <div className="mt-8 grid gap-4 lg:grid-cols-3">
+            <article className="flex flex-col rounded-panel border border-outline bg-surface p-6 shadow-card transition-shadow duration-300 ease-out-quint hover:shadow-hover">
+              <FeatureMark name="route" />
+              <h3 className="mt-4 text-headline-sm text-secondary">
+                Progreso secuencial
+              </h3>
+              <p className="mt-1.5 text-body-md leading-6 text-on-surface-variant text-pretty">
+                Cada lección completada desbloquea la siguiente y actualiza tu
+                avance del curso.
+              </p>
+
+              <div aria-hidden="true" className="mt-auto pt-5">
+                <div className="rounded-card border border-outline-light bg-background p-3">
+                  <div className="flex items-center justify-between px-1 pb-2">
+                    <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-on-surface-variant">
+                      Tu avance
+                    </span>
+                    <span className="text-[11px] font-bold tabular-nums text-primary">
+                      40 %
+                    </span>
+                  </div>
+                  <div className="h-1 overflow-hidden rounded-full bg-surface-variant">
+                    <div className="h-full w-[40%] rounded-full bg-primary" />
+                  </div>
+                  <div className="mt-3 space-y-1">
+                    <LessonRow title="01 · Fundamentos" detail="Completada" />
+                    <LessonRow
+                      title="02 · Práctica guiada"
+                      detail="Video · 12 min"
+                      status="current"
+                    />
+                    <LessonRow
+                      title="03 · Evaluación"
+                      detail="Bloqueada"
+                      status="locked"
+                    />
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article className="flex flex-col rounded-panel border border-outline bg-surface p-6 shadow-card transition-shadow duration-300 ease-out-quint hover:shadow-hover">
+              <FeatureMark name="quiz" />
+              <h3 className="mt-4 text-headline-sm text-secondary">
+                Evaluaciones prácticas
+              </h3>
+              <p className="mt-1.5 text-body-md leading-6 text-on-surface-variant text-pretty">
+                Responde cuestionarios al final de cada lección y recibe el
+                resultado que calcula el servidor.
+              </p>
+
+              <div aria-hidden="true" className="mt-auto pt-5">
+                <div className="rounded-card border border-outline-light bg-background p-3">
+                  <p className="text-[10px] font-medium text-on-surface-variant">
+                    Pregunta 3 de 5
+                  </p>
+                  <p className="mt-0.5 text-[11px] font-semibold text-secondary">
+                    ¿Qué etiqueta define un título principal?
+                  </p>
+                  <div className="mt-2 space-y-1.5">
+                    <div className="flex items-center gap-2 rounded-lg border border-primary/30 bg-primary/[0.06] px-2.5 py-1.5">
+                      <span className="flex h-3.5 w-3.5 items-center justify-center rounded-full border-2 border-primary">
+                        <span className="h-1.5 w-1.5 rounded-full bg-primary" />
+                      </span>
+                      <span className="text-[11px] font-medium text-secondary">
+                        &lt;h1&gt;
+                      </span>
+                    </div>
+                    <div className="flex items-center gap-2 rounded-lg border border-outline-light px-2.5 py-1.5">
+                      <span className="h-3.5 w-3.5 rounded-full border-2 border-outline" />
+                      <span className="text-[11px] text-on-surface-variant">
+                        &lt;p&gt;
+                      </span>
+                    </div>
+                  </div>
+                  <div className="mt-2.5 flex items-center justify-between border-t border-outline-light pt-2">
+                    <span className="text-[10px] text-on-surface-variant">
+                      Calificada por el servidor
+                    </span>
+                    <span className="rounded-full bg-success-light px-2 py-0.5 text-[10px] font-semibold text-primary">
+                      Aprobada
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article className="flex flex-col rounded-panel border border-outline bg-surface p-6 shadow-card transition-shadow duration-300 ease-out-quint hover:shadow-hover">
+              <FeatureMark name="play_lesson" />
+              <h3 className="mt-4 text-headline-sm text-secondary">
+                Aprendizaje guiado
+              </h3>
+              <p className="mt-1.5 text-body-md leading-6 text-on-surface-variant text-pretty">
+                Lecciones cortas con video y contenido ordenado para avanzar sin
+                perderte.
+              </p>
+
+              <div aria-hidden="true" className="mt-auto pt-5">
+                <div className="relative overflow-hidden rounded-card bg-gradient-to-br from-primary to-secondary p-3">
+                  <Icon
+                    name="play_circle"
+                    filled
+                    className="absolute -right-2 -top-3 text-[56px] text-white/10"
+                  />
+                  <div className="relative flex items-center gap-2.5">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white/15 text-white">
+                      <Icon name="play_arrow" filled className="text-[18px]" />
+                    </span>
+                    <div>
+                      <p className="text-[11px] font-semibold text-white">
+                        Práctica guiada
+                      </p>
+                      <p className="text-[10px] text-white/70">
+                        Lección 02 · 12 min
+                      </p>
+                    </div>
+                  </div>
+                  <div className="relative mt-3 h-1 overflow-hidden rounded-full bg-white/20">
+                    <div className="h-full w-1/3 rounded-full bg-white" />
+                  </div>
+                  <div className="relative mt-3 flex items-center justify-between rounded-lg bg-white/10 px-2 py-1.5">
+                    <span className="text-[10px] text-white/80">
+                      Siguiente · Evaluación
+                    </span>
+                    <Icon name="lock" className="text-[13px] text-white/50" />
+                  </div>
+                </div>
+              </div>
+            </article>
           </div>
         </section>
-      </div>
 
-      <div className="border-t border-paper-line pt-10 sm:pt-12">
-        <section
-          aria-labelledby="cta-heading"
-          className="relative overflow-hidden rounded-panel bg-primary px-6 py-10 text-on-primary shadow-modal sm:px-10 sm:py-14"
-        >
-          <div aria-hidden="true" className="pointer-events-none absolute inset-0">
-            <span className="absolute -right-20 -top-28 h-64 w-64 rounded-full border border-white/10" />
-            <span className="absolute -right-8 -top-16 h-52 w-52 rounded-full border border-white/10" />
-            <span className="absolute -bottom-28 -left-20 h-72 w-72 rounded-full bg-white/[0.04]" />
-          </div>
-
-          <div className="relative flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-            <div className="max-w-xl">
+        {(!isAuthenticated || usuario?.rol === 'instructor') && (
+          <section
+            id="empezar"
+            aria-labelledby="cta-heading"
+            className="grid scroll-mt-24 items-center gap-8 py-9 sm:px-6 sm:py-12 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-12"
+          >
+            <div className="min-w-0">
               <h2
                 id="cta-heading"
-                className="text-[1.75rem] font-bold leading-tight tracking-[-0.02em] text-white text-balance sm:text-[2.25rem]"
+                className="max-w-[18ch] text-balance text-[1.9rem] font-bold leading-tight tracking-[-0.02em] text-secondary sm:text-[2.5rem] lg:text-[3rem]"
               >
-                {isAuthenticated
-                  ? 'Sigue donde lo dejaste.'
-                  : 'Tu próxima lección empieza hoy.'}
+                Publica tu curso y <span className="bg-success-light text-primary">enseña a tu manera.</span>
               </h2>
-              <p className="mt-3 text-body-md leading-6 text-white/80 text-pretty sm:text-body-lg sm:leading-7">
-                {isAuthenticated
-                  ? 'Vuelve a tus cursos, revisa tu progreso y desbloquea la siguiente lección.'
-                  : 'Crea tu cuenta, elige un curso y avanza a tu propio ritmo. Tu progreso se guarda en cada paso.'}
+              <p className="mt-4 max-w-[42ch] text-pretty text-body-lg leading-7 text-on-surface-variant">
+                Organiza tus lecciones, crea cuestionarios y sigue el avance de tus estudiantes desde un solo panel.
               </p>
+              <div className="mt-6">
+                <Link
+                  to={isAuthenticated ? '/instructor/cursos' : '/registro?rol=instructor'}
+                  className={primaryLink}
+                >
+                  {isAuthenticated ? 'Ir al panel de instructor' : 'Quiero enseñar'}
+                  <Arrow />
+                </Link>
+              </div>
             </div>
 
-            <div className="flex flex-col gap-3 sm:flex-row lg:shrink-0">
-              {isAuthenticated ? (
-                <>
-                  <Link to="/perfil" className={lightLink}>
-                    Ir a mi perfil
-                    <Arrow />
-                  </Link>
-                  <Link to="/catalog" className={outlineLightLink}>
-                    Explorar catálogo
-                  </Link>
-                </>
-              ) : (
-                <>
-                  <Link to="/registro" className={lightLink}>
-                    Crear cuenta
-                    <Arrow />
-                  </Link>
-                  <Link to="/catalog" className={outlineLightLink}>
-                    Explorar catálogo
-                  </Link>
-                </>
-              )}
-            </div>
-          </div>
-        </section>
+            <img
+              src={learningCta}
+              alt=""
+              width="1671"
+              height="941"
+              loading="lazy"
+              decoding="async"
+              className="block h-auto w-full"
+            />
+          </section>
+        )}
       </div>
-    </div>
+    </>
   );
 }

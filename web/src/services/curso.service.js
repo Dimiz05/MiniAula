@@ -9,6 +9,9 @@ function construirQuery(params = {}) {
   if (params.categoria) {
     searchParams.set('categoria', params.categoria);
   }
+  if (params.nivel) {
+    searchParams.set('nivel', params.nivel);
+  }
   if (params.page !== undefined && params.page !== null && params.page !== '') {
     searchParams.set('page', params.page);
   }
@@ -33,6 +36,12 @@ export async function listarCursos(...args) {
   }
 
   return apiRequest(`/cursos${construirQuery(params ?? {})}`);
+}
+
+export async function sugerirCursos({ q, categoria, nivel }, signal) {
+  const query = construirQuery({ q, categoria, nivel, limit: 6 });
+  const data = await apiRequest(`/cursos${query}`, { signal });
+  return Array.isArray(data?.cursos) ? data.cursos : [];
 }
 
 export async function obtenerCurso(...args) {

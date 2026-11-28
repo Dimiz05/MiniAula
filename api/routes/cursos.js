@@ -28,6 +28,7 @@ import {
   subir as subirPortada,
 } from '../controllers/portada.js';
 import { authenticate, authorize } from '../middlewares/auth.js';
+import { exigirCursoPropio, validarImagenPortada } from '../middlewares/recurso.js';
 import { validate } from '../middlewares/validate.js';
 import {
   actualizarCursoSchema,
@@ -51,6 +52,7 @@ router.get(
   authenticate,
   authorize('instructor'),
   validate({ params: cursoIdParamsSchema }),
+  exigirCursoPropio,
   analiticas,
 );
 router.get(
@@ -58,6 +60,7 @@ router.get(
   authenticate,
   authorize('instructor'),
   validate({ params: cursoIdParamsSchema }),
+  exigirCursoPropio,
   estudiantesCurso,
 );
 router.get(
@@ -65,6 +68,7 @@ router.get(
   authenticate,
   authorize('instructor'),
   validate({ params: cursoIdParamsSchema }),
+  exigirCursoPropio,
   detallePropio,
 );
 router.post(
@@ -94,6 +98,8 @@ router.post(
   authorize('instructor'),
   validate({ params: cursoIdParamsSchema }),
   raw({ type: () => true, limit: '5mb' }),
+  validarImagenPortada,
+  exigirCursoPropio,
   subirPortada,
 );
 router.delete(
@@ -101,6 +107,7 @@ router.delete(
   authenticate,
   authorize('instructor'),
   validate({ params: cursoIdParamsSchema }),
+  exigirCursoPropio,
   eliminarPortada,
 );
 router.post(
@@ -108,6 +115,7 @@ router.post(
   authenticate,
   authorize('instructor'),
   validate({ params: cursoIdParamsSchema, body: crearLeccionSchema }),
+  exigirCursoPropio,
   crearLeccion,
 );
 router.patch(
@@ -115,6 +123,7 @@ router.patch(
   authenticate,
   authorize('instructor'),
   validate({ params: cursoIdParamsSchema, body: reordenarLeccionesSchema }),
+  exigirCursoPropio,
   reordenarLecciones,
 );
 router.post(
@@ -129,6 +138,7 @@ router.put(
   authenticate,
   authorize('instructor'),
   validate({ params: cursoIdParamsSchema, body: actualizarCursoSchema }),
+  exigirCursoPropio,
   actualizar,
 );
 router.patch(
@@ -136,6 +146,7 @@ router.patch(
   authenticate,
   authorize('instructor'),
   validate({ params: cursoIdParamsSchema }),
+  exigirCursoPropio,
   publicar,
 );
 router.patch(
@@ -143,6 +154,7 @@ router.patch(
   authenticate,
   authorize('instructor'),
   validate({ params: cursoIdParamsSchema }),
+  exigirCursoPropio,
   archivar,
 );
 router.patch(
@@ -153,6 +165,7 @@ router.patch(
     params: cursoIdParamsSchema,
     body: actualizarEstadoCursoSchema,
   }),
+  exigirCursoPropio,
   actualizarEstado,
 );
 router.delete(
@@ -160,6 +173,7 @@ router.delete(
   authenticate,
   authorize('instructor'),
   validate({ params: cursoIdParamsSchema }),
+  exigirCursoPropio,
   eliminar,
 );
 

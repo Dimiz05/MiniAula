@@ -69,6 +69,23 @@ test('shows the learning route panel only to signed-in users', () => {
   session.clearSession();
 });
 
+test('the illustrated homepage section addresses prospective and signed-in instructors', (t) => {
+  t.after(() => session.clearSession());
+  const home = render('/');
+  assert.match(home, /id="empezar"/);
+  assert.match(home, /learning-cta\.png/);
+  assert.match(home, /Quiero enseñar/);
+  assert.match(home, /href="\/registro\?rol=instructor"/);
+  assert.match(home, /Publica tu curso/);
+  assert.doesNotMatch(home, /id="instructors-heading"/);
+
+  session.writeSession({ token: 'stored-token', usuario: demoUsuario });
+  assert.doesNotMatch(render('/'), /id="empezar"/);
+
+  session.writeSession({ token: 'stored-token', usuario: { ...demoUsuario, rol: 'instructor' } });
+  assert.match(render('/'), /Ir al panel de instructor/);
+});
+
 test('shows a themed illustration on each authentication screen', async () => {
   const { default: AuthIllustration } = await vite.ssrLoadModule(
     '/src/components/AuthIllustration.jsx',
@@ -98,8 +115,28 @@ test('renders the public home, catalog and not-found routes', () => {
   ]) {
     const html = render(path);
     assert.match(html, /aria-label="Navegación principal"/);
+    assert.match(html, /<img[^>]*src="\/miniaula-wordmark-green\.png"/);
     assert.match(html, new RegExp(`<h1[^>]*>${heading}</h1>`));
   }
+});
+
+test('only the homepage places navigation over a fullscreen hero', () => {
+  const home = render('/');
+  const catalog = render('/catalog');
+  assert.match(home, /<header class="[^"]*fixed[^"]*backdrop-blur/);
+  assert.match(home, /<section[^>]*id="home-hero"[^>]*min-h-svh/);
+  assert.match(catalog, /<header class="sticky/);
+  assert.doesNotMatch(catalog, /id="home-hero"/);
+});
+
+test('the catalog shows active filters and preselects them in the collapsed filter panel', () => {
+  const html = render('/catalog?categoria=Dise%C3%B1o&nivel=avanzado');
+  assert.match(html, /Filtros activos/);
+  assert.match(html, /aria-expanded="false" aria-controls="catalog-advanced-filters"/);
+  assert.match(html, /id="catalog-advanced-filters" hidden=""/);
+  assert.match(html, /name="categoria" checked="" value="Diseño"/);
+  assert.match(html, /name="nivel" checked="" value="avanzado"/);
+  assert.match(html, /Aplicar filtros/);
 });
 
 test('renders the login and registration screens with their forms', () => {
@@ -116,6 +153,12 @@ test('renders the login and registration screens with their forms', () => {
   assert.match(register, /value="instructor"/);
   assert.match(register, /name="confirmPassword"/);
   assert.match(register, /href="\/login"/);
+});
+
+test('registration preselects instructor only when requested by the teaching link', () => {
+  assert.match(render('/registro?rol=instructor'), /name="rol" checked="" value="instructor"/);
+  assert.match(render('/registro'), /name="rol" checked="" value="estudiante"/);
+  assert.match(render('/registro?rol=otro'), /name="rol" checked="" value="estudiante"/);
 });
 
 test('keeps a stored session across a reload and shows the profile', () => {
@@ -182,6 +225,7 @@ test('only instructors see course management routes and navigation', () => {
 test('instructor navigation shows the three management links and analytics route', () => {
   session.writeSession({ token: 'stored-token', usuario: { ...demoUsuario, rol: 'instructor' } });
   const panel = render('/instructor/cursos');
+  assert.match(panel, /aria-label="MiniAula para instructores"[^>]*><img[^>]*src="\/miniaula-wordmark-green\.png"/);
   assert.match(panel, /Panel principal/);
   assert.match(panel, /Crear curso/);
   assert.match(panel, /Analíticas/);

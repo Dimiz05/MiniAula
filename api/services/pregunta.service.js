@@ -45,7 +45,7 @@ export function toPreguntaEstudiante(pregunta) {
   };
 }
 
-async function obtenerLeccionPropia(instructorId, leccionId) {
+export async function obtenerLeccionPropia(instructorId, leccionId) {
   const leccion = await Leccion.findByPk(leccionId);
 
   if (!leccion) {
@@ -58,7 +58,7 @@ async function obtenerLeccionPropia(instructorId, leccionId) {
   return leccion;
 }
 
-async function obtenerPreguntaPropia(instructorId, preguntaId) {
+export async function obtenerPreguntaPropia(instructorId, preguntaId) {
   const pregunta = await Pregunta.findByPk(preguntaId);
 
   if (!pregunta) {

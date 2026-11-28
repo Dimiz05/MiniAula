@@ -18,6 +18,22 @@ import { signAccessToken } from '../utils/jwt.js';
 const TRANSACCION = { LOCK: { UPDATE: 'UPDATE' } };
 const FECHA = new Date('2026-11-23T10:00:00.000Z');
 
+test('the completion route rejects a non-enrolled student before opening a transaction', async (t) => {
+  t.mock.method(Usuario, 'findByPk', async () => ({ id: 7, rol: 'estudiante' }));
+  t.mock.method(Leccion, 'findByPk', async () => leccionFalsa());
+  t.mock.method(Inscripcion, 'findOne', async () => null);
+  const transaction = t.mock.method(sequelize, 'transaction', async (callback) => callback(TRANSACCION));
+  const baseUrl = await iniciarServidor(t);
+  const response = await fetch(`${baseUrl}/api/lecciones/10/completar`, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${signAccessToken({ id: 7, rol: 'estudiante' })}` },
+  });
+
+  assert.equal(response.status, 403);
+  assert.equal((await response.json()).error.code, 'NO_INSCRITO');
+  assert.equal(transaction.mock.callCount(), 0);
+});
+
 function leccionFalsa(cambios = {}) {
   return {
     id: 10,

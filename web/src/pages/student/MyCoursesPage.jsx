@@ -1,7 +1,9 @@
+import { useRef, useState } from 'react';
 import { Link } from 'react-router';
 import Alert from '../../components/Alert.jsx';
 import Button from '../../components/Button.jsx';
 import CourseCard from '../../components/CourseCard.jsx';
+import CoursePagination from '../../components/CoursePagination.jsx';
 import CourseProgressRing from '../../components/CourseProgressRing.jsx';
 import Icon from '../../components/Icon.jsx';
 import StatCard from '../../components/StatCard.jsx';
@@ -12,6 +14,7 @@ import {
   normalizarInscripciones,
   porcentajeAvanceInscripcion,
 } from '../../services/inscripcion.service.js';
+import { paginarCursos } from '../../utils/coursePagination.js';
 
 const niveles = {
   basico: 'Principiante',
@@ -64,7 +67,10 @@ async function cargarMisInscripciones() {
 
 export default function MyCoursesPage() {
   const { data, loading, error, refetch } = useFetch(cargarMisInscripciones);
+  const [page, setPage] = useState(1);
+  const headingRef = useRef(null);
   const inscripciones = data?.inscripciones ?? [];
+  const pagina = paginarCursos(inscripciones, page);
   const completados = inscripciones.filter(
     (inscripcion) => porcentajeAvanceInscripcion(inscripcion) >= 100,
   ).length;
@@ -157,14 +163,16 @@ export default function MyCoursesPage() {
 
           <div>
             <div className="mb-4">
-              <h2 className="text-headline-sm text-secondary">Tus cursos</h2>
+              <h2 ref={headingRef} tabIndex={-1} className="text-headline-sm text-secondary">
+                Tus cursos
+              </h2>
               <p className="text-body-sm text-on-surface-variant">
                 Cada inscripción conserva su fecha y su estado actual.
               </p>
             </div>
 
             <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-              {inscripciones.map((inscripcion) => {
+              {pagina.items.map((inscripcion) => {
                 const cursoId = inscripcion.cursoId ?? inscripcion.curso?.id;
                 const curso = inscripcion.curso;
                 const fecha = formatearFecha(inscripcion.fechaInscripcion);
@@ -254,6 +262,17 @@ export default function MyCoursesPage() {
                 );
               })}
             </ul>
+            <div className="mt-5">
+              <CoursePagination
+                page={pagina.page}
+                totalPages={pagina.totalPages}
+                onPageChange={(nextPage) => {
+                  if (nextPage === pagina.page) return;
+                  setPage(nextPage);
+                  headingRef.current?.focus();
+                }}
+              />
+            </div>
           </div>
         </>
       )}

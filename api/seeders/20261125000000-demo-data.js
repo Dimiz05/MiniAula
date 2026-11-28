@@ -367,7 +367,7 @@ async function crearUsuariosDemo(transaction) {
   return usuarios;
 }
 
-async function crearCursoDemo(datos, instructor, transaction) {
+export async function crearCursoDemo(datos, instructor, transaction) {
   const curso = await Curso.create(
     {
       instructorId: instructor.id,
