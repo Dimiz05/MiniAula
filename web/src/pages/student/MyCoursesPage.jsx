@@ -134,7 +134,7 @@ export default function MyCoursesPage() {
 
       {!loading && !error && inscripciones.length > 0 && (
         <>
-          <div className="grid grid-cols-2 gap-4 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-4 min-[360px]:grid-cols-2 lg:grid-cols-3">
             <StatCard
               label="Cursos inscritos"
               icon="auto_stories"
@@ -152,7 +152,7 @@ export default function MyCoursesPage() {
             />
 
             <StatCard
-              className="col-span-2 lg:col-span-1"
+              className="col-span-1 min-[360px]:col-span-2 lg:col-span-1"
               label="Completados"
               icon="verified"
               tone="success"
@@ -171,7 +171,7 @@ export default function MyCoursesPage() {
               </p>
             </div>
 
-            <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <ul className="grid gap-6 min-[560px]:grid-cols-2 lg:grid-cols-3">
               {pagina.items.map((inscripcion) => {
                 const cursoId = inscripcion.cursoId ?? inscripcion.curso?.id;
                 const curso = inscripcion.curso;

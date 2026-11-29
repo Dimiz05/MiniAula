@@ -12,7 +12,7 @@ import {
 } from '../utils/catalogParams.js';
 import { COURSES_PER_PAGE } from '../utils/coursePagination.js';
 
-const courseGrid = 'grid gap-5 sm:gap-6 md:grid-cols-2 lg:grid-cols-3';
+const courseGrid = 'grid gap-5 sm:gap-6 min-[560px]:grid-cols-2 lg:grid-cols-3';
 
 const CATEGORIAS = [
   { value: '', label: 'Todas' },
@@ -57,7 +57,7 @@ function CatalogFilterGroup({ label, name, options, value, onChange }) {
         {options.map((option) => (
           <label
             key={option.value}
-            className="flex min-h-10 cursor-pointer items-center gap-3 rounded-control px-2 text-body-sm text-secondary hover:bg-surface"
+            className="flex min-h-11 cursor-pointer items-center gap-3 rounded-control px-2 text-body-sm text-secondary hover:bg-surface"
           >
             <input
               type="radio"
@@ -305,14 +305,14 @@ export default function CatalogPage() {
 
   return (
     <div className="space-y-6 sm:space-y-7">
-      <header className="relative isolate overflow-hidden rounded-panel border border-paper-line bg-surface shadow-card">
+      <header className="relative isolate overflow-hidden rounded-panel border border-paper-line bg-background shadow-card">
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
           <span className="absolute -right-20 -top-24 h-60 w-60 rounded-full border border-primary/10" />
           <span className="absolute -right-6 -top-12 h-44 w-44 rounded-full border border-primary/10" />
           <span className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent" />
         </div>
 
-        <div className="relative grid gap-6 p-5 sm:p-7 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end lg:gap-10 lg:p-8">
+        <div className="relative grid gap-6 p-5 sm:p-7 md:grid-cols-[minmax(0,1fr)_auto] md:items-end md:gap-8 lg:gap-10 lg:p-8">
           <div className="max-w-2xl">
             <span className="inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.22em] text-primary">
               <span className="h-1.5 w-1.5 rounded-full bg-success" />
@@ -327,8 +327,8 @@ export default function CatalogPage() {
             </p>
           </div>
 
-          <div className="rounded-card border border-outline-light bg-background/80 px-4 py-3">
-            <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-ink-muted">
+          <div className="rounded-card border border-primary/25 bg-surface px-4 py-3 shadow-card">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-primary">
               Niveles del catálogo
             </p>
             <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-2">
@@ -358,106 +358,114 @@ export default function CatalogPage() {
         </h2>
 
         <form role="search" onSubmit={handleSearch} className="flex flex-col gap-3">
-          <div className="flex flex-col gap-3 md:flex-row md:items-end">
-            <div className="min-w-0 flex-1">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
+            <div className="relative min-w-0 flex-1">
               <label
                 htmlFor="catalog-search"
                 className="block text-[10px] font-semibold uppercase tracking-[0.16em] text-on-surface-variant"
               >
                 Buscar por título
               </label>
-              <div className="relative mt-2">
-                <Icon
-                  name="search"
-                  className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-[20px] text-on-surface-variant"
-                />
-                <input
-                  ref={searchRef}
-                  type="search"
-                  name="q"
-                  id="catalog-search"
-                  value={searchInput}
-                  onChange={(event) => {
-                    setSearchInput(event.target.value);
-                    setSuggestionsOpen(true);
-                    setActiveSuggestion(-1);
-                  }}
-                  onFocus={() => setSuggestionsOpen(true)}
-                  onBlur={closeSuggestions}
-                  onKeyDown={handleSuggestionKeys}
-                  placeholder="Ej. React, PostgreSQL, inglés"
-                  autoComplete="off"
-                  maxLength={120}
-                  role="combobox"
-                  aria-autocomplete="list"
-                  aria-expanded={showSuggestions}
-                  aria-controls={showSuggestions ? suggestionListId : undefined}
-                  aria-activedescendant={showSuggestions && activeCourse
-                    ? `${suggestionListId}-${activeCourse.id}`
-                    : undefined}
-                  className="h-11 w-full rounded-control border border-outline bg-surface pl-11 pr-11 text-body-md text-secondary shadow-control placeholder:text-on-surface-variant/70 transition-colors duration-200 [&::-ms-clear]:hidden [&::-webkit-search-cancel-button]:appearance-none focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/30"
-                />
-                {searchInput && (
-                  <button
-                    type="button"
-                    onClick={limpiarCampoBusqueda}
-                    aria-label="Limpiar búsqueda"
-                    className="absolute right-1.5 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full text-on-surface-variant transition-colors duration-200 hover:bg-surface-variant hover:text-secondary"
-                  >
-                    <Icon name="close" className="text-[18px]" />
-                  </button>
-                )}
-                {showSuggestions && (
-                  <div className="absolute inset-x-0 top-full z-20 mt-2 overflow-hidden rounded-panel border border-outline bg-surface p-1 shadow-hover">
-                    <ul
-                      id={suggestionListId}
-                      role="listbox"
-                      aria-label="Cursos sugeridos"
-                      aria-busy={!currentSuggestions}
-                      className="max-h-72 overflow-y-auto overscroll-contain"
+              <div className="mt-2 flex items-center gap-2">
+                <div className="relative min-w-0 flex-1">
+                  <Icon
+                    name="search"
+                    className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-[20px] text-on-surface-variant"
+                  />
+                  <input
+                    ref={searchRef}
+                    type="search"
+                    name="q"
+                    id="catalog-search"
+                    value={searchInput}
+                    onChange={(event) => {
+                      setSearchInput(event.target.value);
+                      setSuggestionsOpen(true);
+                      setActiveSuggestion(-1);
+                    }}
+                    onFocus={() => setSuggestionsOpen(true)}
+                    onBlur={closeSuggestions}
+                    onKeyDown={handleSuggestionKeys}
+                    placeholder="Ej. React, PostgreSQL, inglés"
+                    autoComplete="off"
+                    maxLength={120}
+                    role="combobox"
+                    aria-autocomplete="list"
+                    aria-expanded={showSuggestions}
+                    aria-controls={showSuggestions ? suggestionListId : undefined}
+                    aria-activedescendant={showSuggestions && activeCourse
+                      ? `${suggestionListId}-${activeCourse.id}`
+                      : undefined}
+                    className="h-11 w-full rounded-control border border-outline bg-surface pl-11 pr-12 text-body-md text-secondary shadow-control placeholder:text-on-surface-variant/70 transition-colors duration-200 [&::-ms-clear]:hidden [&::-webkit-search-cancel-button]:appearance-none focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/30"
+                  />
+                  {searchInput && (
+                    <button
+                      type="button"
+                      onClick={limpiarCampoBusqueda}
+                      aria-label="Limpiar búsqueda"
+                      className="absolute right-0 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full text-on-surface-variant transition-colors duration-200 hover:bg-surface-variant hover:text-secondary"
                     >
-                      {suggestions.map((curso, index) => (
-                        <li
-                          key={curso.id}
-                          id={`${suggestionListId}-${curso.id}`}
-                          role="option"
-                          aria-selected={index === activeSuggestion}
-                          onMouseDown={(event) => event.preventDefault()}
-                          onClick={() => openSuggestedCourse(curso)}
-                          className={`flex cursor-pointer items-center gap-3 rounded-control px-3 py-2 hover:bg-surface-variant ${index === activeSuggestion ? 'bg-surface-variant' : ''}`}
-                        >
-                          <CourseCover
-                            portada={curso.portada}
-                            alt=""
-                            className="h-9 w-9 shrink-0 rounded-control"
-                            iconClassName="text-[18px]"
-                          />
-                          <span className="min-w-0">
-                            <span className="block truncate text-label-md font-semibold text-secondary">
-                              {curso.titulo}
-                            </span>
-                            {curso.instructor?.nombre && (
-                              <span className="block truncate text-label-sm text-on-surface-variant">
-                                {curso.instructor.nombre}
-                              </span>
-                            )}
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
-                    {suggestions.length === 0 && (
-                      <p role="status" className="px-3 py-2 text-body-sm text-on-surface-variant">
-                        {!currentSuggestions && 'Buscando cursos…'}
-                        {currentSuggestions?.error && 'No pudimos cargar sugerencias.'}
-                        {currentSuggestions && !currentSuggestions.error && 'No encontramos cursos con ese título.'}
-                      </p>
-                    )}
-                  </div>
-                )}
+                      <Icon name="close" className="text-[18px]" />
+                    </button>
+                  )}
+                </div>
+                <Button
+                  type="submit"
+                  icon="search"
+                  aria-label="Buscar cursos"
+                  className="h-11 w-11 shrink-0 px-0 sm:hidden"
+                />
               </div>
+              {showSuggestions && (
+                <div className="static z-20 mt-2 overflow-hidden rounded-panel border border-outline bg-surface p-1 shadow-hover sm:absolute sm:inset-x-0 sm:top-full">
+                  <ul
+                    id={suggestionListId}
+                    role="listbox"
+                    aria-label="Cursos sugeridos"
+                    aria-busy={!currentSuggestions}
+                    className="max-h-72 overflow-y-auto overscroll-contain"
+                  >
+                    {suggestions.map((curso, index) => (
+                      <li
+                        key={curso.id}
+                        id={`${suggestionListId}-${curso.id}`}
+                        role="option"
+                        aria-selected={index === activeSuggestion}
+                        onMouseDown={(event) => event.preventDefault()}
+                        onClick={() => openSuggestedCourse(curso)}
+                        className={`flex min-h-12 cursor-pointer items-center gap-3 rounded-control px-3 py-2 hover:bg-surface-variant ${index === activeSuggestion ? 'bg-surface-variant' : ''}`}
+                      >
+                        <CourseCover
+                          portada={curso.portada}
+                          alt=""
+                          className="h-9 w-9 shrink-0 rounded-control"
+                          iconClassName="text-[18px]"
+                        />
+                        <span className="min-w-0">
+                          <span className="block truncate text-label-md font-semibold text-secondary">
+                            {curso.titulo}
+                          </span>
+                          {curso.instructor?.nombre && (
+                            <span className="block truncate text-label-sm text-on-surface-variant">
+                              {curso.instructor.nombre}
+                            </span>
+                          )}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                  {suggestions.length === 0 && (
+                    <p role="status" className="px-3 py-2 text-body-sm text-on-surface-variant">
+                      {!currentSuggestions && 'Buscando cursos…'}
+                      {currentSuggestions?.error && 'No pudimos cargar sugerencias.'}
+                      {currentSuggestions && !currentSuggestions.error && 'No encontramos cursos con ese título.'}
+                    </p>
+                  )}
+                </div>
+              )}
             </div>
 
-            <Button type="submit" icon="search" iconPosition="start" className="shrink-0">
+            <Button type="submit" icon="search" iconPosition="start" className="shrink-0 max-sm:hidden">
               Buscar
             </Button>
           </div>
@@ -473,7 +481,7 @@ export default function CatalogPage() {
                   <button
                     type="button"
                     onClick={quitarBusqueda}
-                    className="inline-flex min-h-8 items-center gap-1.5 rounded-full border border-primary/25 bg-primary/[0.06] px-3 py-1 text-label-sm text-primary transition-colors duration-200 hover:border-primary/50 hover:bg-primary/10"
+                    className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-primary/25 bg-primary/[0.06] px-3 py-1 text-label-md text-primary transition-colors duration-200 hover:border-primary/50 hover:bg-primary/10"
                   >
                     <Icon name="search" className="text-[14px]" />
                     <span className="max-w-40 truncate">«{search}»</span>
@@ -485,7 +493,7 @@ export default function CatalogPage() {
                   <button
                     type="button"
                     onClick={quitarCategoria}
-                    className="inline-flex min-h-8 items-center gap-1.5 rounded-full border border-primary/25 bg-primary/[0.06] px-3 py-1 text-label-sm text-primary transition-colors duration-200 hover:border-primary/50 hover:bg-primary/10"
+                    className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-primary/25 bg-primary/[0.06] px-3 py-1 text-label-md text-primary transition-colors duration-200 hover:border-primary/50 hover:bg-primary/10"
                   >
                     <Icon name="label" className="text-[14px]" />
                     {categoriaActiva.label}
@@ -497,7 +505,7 @@ export default function CatalogPage() {
                   <button
                     type="button"
                     onClick={() => actualizarFiltros({ nivel: '' })}
-                    className="inline-flex min-h-8 items-center gap-1.5 rounded-full border border-primary/25 bg-primary/[0.06] px-3 py-1 text-label-sm text-primary transition-colors duration-200 hover:border-primary/50 hover:bg-primary/10"
+                    className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-primary/25 bg-primary/[0.06] px-3 py-1 text-label-md text-primary transition-colors duration-200 hover:border-primary/50 hover:bg-primary/10"
                   >
                     {nivelActivo.label}
                     <Icon name="close" className="text-[14px]" />
@@ -670,13 +678,14 @@ export default function CatalogPage() {
               return (
                 <article
                   key={curso.id}
-                  className="flex flex-col rounded-card border border-outline bg-surface p-3 shadow-card focus-within:border-primary/40 focus-within:shadow-hover motion-safe:transition-transform motion-safe:duration-150 motion-safe:ease-out-quint motion-safe:[@media(pointer:fine)]:hover:-translate-y-1"
+                  className="flex flex-col overflow-hidden rounded-card border border-outline bg-surface shadow-card transition-[border-color,box-shadow] duration-150 focus-within:border-primary/50 hover:border-primary/40 hover:shadow-hover"
                 >
                   <CourseCover
                     portada={curso.portada}
                     alt={`Portada de ${curso.titulo}`}
                     icon={ICONO_CATEGORIA[curso.categoria] ?? 'auto_stories'}
-                    className="h-40 rounded-control sm:h-44"
+                    className="aspect-video border-b border-outline"
+                    gradientClassName="bg-linear-to-br from-brand-mint to-primary"
                     iconClassName="absolute bottom-3 right-4 text-[80px] text-white/20"
                   >
                     <span
@@ -685,9 +694,9 @@ export default function CatalogPage() {
                     />
                   </CourseCover>
 
-                  <div className="flex flex-1 flex-col pt-4">
+                  <div className="flex flex-1 flex-col p-4 sm:p-5">
                     <div className="flex items-center justify-between gap-3">
-                      <span className="min-w-0 truncate text-[10px] font-semibold uppercase tracking-[0.16em] text-primary">
+                      <span className="min-w-0 truncate rounded-full bg-brand-mint/40 px-2.5 py-1 text-label-sm font-semibold text-secondary">
                         {curso.categoria ?? 'Sin categoría'}
                       </span>
                       <span className="inline-flex shrink-0 items-center gap-1.5 text-label-sm text-on-surface-variant">
@@ -699,15 +708,15 @@ export default function CatalogPage() {
                       </span>
                     </div>
 
-                    <h3 className="mt-2 text-balance text-headline-sm leading-snug text-secondary">
+                    <h3 className="mt-3 text-balance text-headline-sm leading-snug break-words text-secondary">
                       {curso.titulo}
                     </h3>
 
-                    <p className="mt-2 line-clamp-2 text-body-md leading-5 text-on-surface-variant">
+                    <p className="mt-2 mb-5 line-clamp-2 text-body-md leading-5 text-on-surface-variant">
                       {curso.descripcion || 'Sin descripción disponible.'}
                     </p>
 
-                    <div className="mt-auto flex items-center justify-between gap-2 pt-5">
+                    <div className="mt-auto flex flex-wrap items-center justify-between gap-3 border-t border-outline pt-3">
                       <span className="flex min-w-0 items-center gap-2">
                         <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-primary/10 text-primary">
                           <Icon name="person" className="text-[16px]" />
@@ -716,16 +725,13 @@ export default function CatalogPage() {
                           {curso.instructor?.nombre ?? 'Por confirmar'}
                         </span>
                       </span>
-                      <Button
-                        as={Link}
+                      <Link
                         to={`/catalog/${curso.id}`}
                         aria-label={`Ver curso: ${curso.titulo}`}
-                        variant="soft"
-                        size="sm"
-                        className="min-w-28 shrink-0 whitespace-nowrap"
+                        className="inline-flex min-h-11 min-w-28 shrink-0 items-center justify-center rounded-control border border-primary bg-transparent px-3 py-2 text-label-md font-semibold whitespace-nowrap text-primary transition-colors duration-150 hover:bg-brand-mint/35 active:bg-brand-mint/50"
                       >
                         Ver curso
-                      </Button>
+                      </Link>
                     </div>
                   </div>
                 </article>

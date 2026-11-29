@@ -142,7 +142,7 @@ export default function LessonPage() {
     <div className="space-y-6">
       <Link
         to={volverAlCurso}
-        className="inline-flex items-center gap-1.5 text-label-md text-secondary transition-colors hover:text-primary"
+        className="inline-flex min-h-11 items-center gap-1.5 text-label-md text-secondary transition-colors hover:text-primary"
       >
         <Icon name="arrow_back" className="text-[20px]" />
         {cursoTitulo ? `Volver a ${cursoTitulo}` : 'Volver al curso'}

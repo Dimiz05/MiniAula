@@ -29,15 +29,15 @@ export default function AuthShell({ variant = 'login', illustrationVariant, chil
   const illustration = illustrationVariant ?? variant;
 
   return (
-    <div className="flex min-h-screen justify-center bg-background p-4 md:p-8">
+    <div className="auth-shell flex min-h-svh justify-center bg-background">
       <main className="my-auto grid w-full max-w-5xl overflow-hidden rounded-panel border border-outline bg-surface shadow-hover md:grid-cols-2">
-        <div className="flex flex-col justify-between p-5 sm:p-8 lg:p-12">
+        <div className="auth-content flex flex-col justify-between p-4 sm:p-8 lg:p-12">
           {children}
         </div>
 
-        <aside className="hidden flex-col justify-center border-l border-outline bg-surface-variant/70 p-8 md:flex lg:p-12">
+        <aside className="auth-aside hidden flex-col justify-center border-l border-outline bg-brand-mint/40 p-8 md:flex lg:p-12">
           <div className="my-auto text-center">
-            <div className="mx-auto mb-6 w-full max-w-72 overflow-hidden rounded-panel border border-outline bg-surface shadow-card">
+            <div className={`mx-auto mb-6 w-full max-w-72 overflow-hidden rounded-panel ${illustration === 'login' ? 'border border-outline bg-surface shadow-card' : ''}`}>
               <AuthIllustration variant={illustration} />
             </div>
 

@@ -48,9 +48,9 @@ export default function FormField({
           required={required}
           aria-invalid={error ? 'true' : undefined}
           aria-describedby={describedBy || undefined}
-          className={`w-full rounded-control border bg-surface py-2.5 text-body-md text-secondary shadow-control placeholder:text-on-surface-variant/70 transition-colors focus:outline-none focus:ring-1 disabled:cursor-not-allowed disabled:bg-surface-variant disabled:shadow-none ${
+          className={`min-h-11 w-full rounded-control border bg-surface py-2.5 text-body-md text-secondary shadow-control placeholder:text-on-surface-variant/70 transition-colors focus:outline-none focus:ring-1 disabled:cursor-not-allowed disabled:bg-surface-variant disabled:shadow-none ${
             icon ? 'pl-10' : 'pl-3.5'
-          } ${revealable ? 'pr-11' : 'pr-3.5'} ${
+          } ${revealable ? 'pr-12' : 'pr-3.5'} ${
             error
               ? 'border-error focus:border-error focus:ring-error'
               : 'border-outline focus:border-primary focus:ring-primary'
@@ -64,7 +64,7 @@ export default function FormField({
             onClick={() => setVisible((current) => !current)}
             aria-label={visible ? 'Ocultar contraseña' : 'Mostrar contraseña'}
             aria-pressed={visible}
-            className="absolute right-1.5 flex h-9 w-9 items-center justify-center rounded-lg text-on-surface-variant transition-colors hover:bg-surface-variant hover:text-secondary"
+            className="absolute right-0.5 flex h-11 w-11 items-center justify-center rounded-lg text-on-surface-variant transition-colors hover:bg-surface-variant hover:text-secondary"
           >
             <Icon
               name={visible ? 'visibility_off' : 'visibility'}

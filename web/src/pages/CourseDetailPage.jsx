@@ -256,7 +256,7 @@ export default function CourseDetailPage() {
     <div className="space-y-8">
       <Link
         to="/catalog"
-        className="inline-flex items-center gap-1.5 text-label-md text-secondary transition-colors hover:text-primary"
+        className="inline-flex min-h-11 items-center gap-1.5 text-label-md text-secondary transition-colors hover:text-primary"
       >
         <Icon name="arrow_back" className="text-[20px]" />
         Volver al catálogo

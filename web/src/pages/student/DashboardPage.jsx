@@ -134,7 +134,7 @@ export default function DashboardPage() {
         )}
 
         <div
-          className="grid grid-cols-2 gap-4 lg:grid-cols-4"
+          className="grid grid-cols-1 gap-4 min-[360px]:grid-cols-2 lg:grid-cols-4"
           aria-busy={loadingResumen}
         >
           {stats.map((stat) => (
@@ -161,7 +161,7 @@ export default function DashboardPage() {
           </div>
           <Link
             to={resumen.inscritos > 0 ? '/mis-cursos' : '/catalog'}
-            className="inline-flex items-center gap-1 text-label-md text-primary hover:underline"
+            className="inline-flex min-h-11 items-center gap-1 text-label-md text-primary hover:underline"
           >
             {resumen.inscritos > 0 ? 'Ver todos mis cursos' : 'Ver catálogo de cursos'}
             <Icon name="chevron_right" className="text-[16px]" />
@@ -241,7 +241,7 @@ export default function DashboardPage() {
           <h2 id="recommended-courses-heading" className="text-headline-md text-secondary">
             Cursos recomendados para ti
           </h2>
-          <Link to="/catalog" className="text-label-md text-primary hover:underline">
+          <Link to="/catalog" className="inline-flex min-h-11 items-center text-label-md text-primary hover:underline">
             Ver catálogo completo
           </Link>
         </div>

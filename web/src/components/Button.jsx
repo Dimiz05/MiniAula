@@ -53,7 +53,7 @@ export default function Button({
       {...(isNativeButton
         ? { type, disabled: isDisabled }
         : { 'aria-disabled': isDisabled || undefined })}
-      className={`inline-flex cursor-pointer items-center justify-center gap-2 ${shapes[shape] ?? shapes.control} text-label-md font-semibold transition-all duration-150 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60 disabled:active:scale-100 aria-disabled:cursor-not-allowed aria-disabled:opacity-60 ${sizes[size] ?? sizes.md} ${variants[variant] ?? variants.primary} ${className}`}
+      className={`inline-flex cursor-pointer touch-manipulation items-center justify-center gap-2 ${shapes[shape] ?? shapes.control} text-label-lg font-semibold transition-all duration-150 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60 disabled:active:scale-100 aria-disabled:cursor-not-allowed aria-disabled:opacity-60 ${sizes[size] ?? sizes.md} ${variants[variant] ?? variants.primary} ${className}`}
     >
       {iconPosition === 'start' && iconElement}
       {children}

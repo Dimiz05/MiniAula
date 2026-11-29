@@ -4,6 +4,7 @@ import Alert from '../../components/Alert.jsx';
 import AuthShell from '../../components/AuthShell.jsx';
 import Button from '../../components/Button.jsx';
 import FormField from '../../components/FormField.jsx';
+import Icon from '../../components/Icon.jsx';
 import Logo from '../../components/Logo.jsx';
 import { useAuth } from '../../hooks/useAuth.jsx';
 import {
@@ -88,13 +89,15 @@ export default function LoginPage() {
   return (
     <AuthShell variant="login">
       <div>
-        <header className="mb-8 flex items-center justify-between gap-4">
+        <header className="mb-8 flex items-center justify-between gap-3">
           <Logo />
           <Link
             to="/"
-            className="rounded-control px-2 py-1 text-label-md text-on-surface-variant transition-colors hover:bg-surface-variant hover:text-secondary"
+            className="inline-flex min-h-11 shrink-0 items-center gap-1 whitespace-nowrap rounded-control px-2 text-label-md text-on-surface-variant transition-colors hover:bg-surface-variant hover:text-secondary"
           >
-            Volver al inicio
+            <Icon name="arrow_back" className="text-[18px] sm:hidden" />
+            <span className="sm:hidden">Volver</span>
+            <span className="hidden sm:inline">Volver al inicio</span>
           </Link>
         </header>
 

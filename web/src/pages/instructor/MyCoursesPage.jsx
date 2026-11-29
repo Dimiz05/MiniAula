@@ -202,7 +202,7 @@ export default function MyCoursesPage() {
                       setPage(1);
                     }}
                     aria-pressed={active}
-                    className={`rounded-full px-3 py-1.5 text-label-sm transition-colors ${
+                    className={`min-h-11 rounded-full px-3.5 py-1.5 text-label-sm transition-colors ${
                       active
                         ? 'bg-primary font-semibold text-on-primary'
                         : 'border border-outline bg-surface text-secondary hover:bg-surface-variant'
@@ -220,7 +220,7 @@ export default function MyCoursesPage() {
               No tienes cursos en este estado.
             </p>
           ) : (
-            <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <ul className="grid gap-6 min-[560px]:grid-cols-2 lg:grid-cols-3">
               {pagina.items.map((curso) => {
                 const actions = accionesCurso(curso);
                 const disabled = pending !== null;

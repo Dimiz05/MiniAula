@@ -74,7 +74,7 @@ export default function AnalyticsPage() {
             <Link
               to="/instructor/cursos"
               aria-label="Volver al panel principal"
-              className="rounded-control p-1.5 text-on-surface-variant transition-colors hover:bg-surface-variant hover:text-secondary"
+              className="flex min-h-11 min-w-11 items-center justify-center rounded-control text-on-surface-variant transition-colors hover:bg-surface-variant hover:text-secondary"
             >
               <Icon name="arrow_back" className="text-[20px]" />
             </Link>
@@ -123,7 +123,7 @@ export default function AnalyticsPage() {
                 id="curso-analiticas"
                 value={cursoId}
                 onChange={(event) => seleccionarCurso(event.target.value)}
-                className="w-full appearance-none rounded-control border border-outline bg-surface py-2.5 pl-3.5 pr-10 text-body-md text-secondary shadow-sm transition-colors hover:border-primary/40"
+                className="min-h-11 w-full appearance-none rounded-control border border-outline bg-surface py-2.5 pl-3.5 pr-10 text-body-md text-secondary shadow-sm transition-colors hover:border-primary/40"
               >
                 {cursos.map((item) => (
                   <option key={item.id} value={item.id}>

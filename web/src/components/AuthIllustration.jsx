@@ -1,28 +1,30 @@
 import loginIllustration from '../assets/login-illustration.jpg';
-import estudianteIllustration from '../assets/signup-estudiante.jpg';
-import instructorIllustration from '../assets/signup-instructor.jpg';
+import estudianteIllustration from '../assets/signup-estudiante-transparente.png';
+import instructorIllustration from '../assets/signup-instructor-brazo-corto.png';
+
+const signupFrame = 'aspect-[3/4] object-contain object-center';
 
 const illustrations = {
   login: {
     src: loginIllustration,
     alt: 'Ilustración de una persona subiendo escalones de cursos completados hacia una meta',
-    frame: 'aspect-square object-center',
+    frame: 'aspect-square object-cover object-center',
     width: 736,
     height: 736,
   },
   estudiante: {
     src: estudianteIllustration,
     alt: 'Ilustración de una silueta de graduado con una planta de estudiantes aprendiendo',
-    frame: 'aspect-[1/2] object-center',
-    width: 373,
-    height: 736,
+    frame: signupFrame,
+    width: 892,
+    height: 1763,
   },
   instructor: {
     src: instructorIllustration,
     alt: 'Ilustración de un docente rodeado de escenas de enseñanza',
-    frame: 'aspect-[1/2] object-center',
-    width: 600,
-    height: 800,
+    frame: signupFrame,
+    width: 1086,
+    height: 1448,
   },
 };
 
@@ -37,7 +39,7 @@ export default function AuthIllustration({ variant = 'login', className = '' }) 
       height={entry.height}
       loading="lazy"
       decoding="async"
-      className={`block h-auto w-full object-cover ${entry.frame} ${className}`}
+      className={`block h-auto w-full ${entry.frame} ${className}`}
     />
   );
 }

@@ -45,7 +45,7 @@ export default function RowActions({ label, primary, items = [], disabled = fals
         aria-controls={open ? panelId : undefined}
         aria-label={label}
         title="Más acciones"
-        className="flex h-11 w-11 items-center justify-center rounded-control text-on-surface-variant transition-colors hover:bg-surface-variant hover:text-secondary disabled:cursor-not-allowed disabled:opacity-40"
+        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-control text-on-surface-variant transition-colors hover:bg-surface-variant hover:text-secondary disabled:cursor-not-allowed disabled:opacity-40"
       >
         <Icon name="more_vert" className="text-[20px]" />
       </button>

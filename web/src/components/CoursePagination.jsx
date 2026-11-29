@@ -54,7 +54,7 @@ export default function CoursePagination({ page, totalPages, onPageChange }) {
                 onClick={() => onPageChange(number)}
                 aria-current={number === page ? 'page' : undefined}
                 aria-label={`Página ${number}`}
-                className={`flex h-10 w-10 items-center justify-center rounded-control text-label-sm tabular-nums transition-colors duration-200 ${
+                className={`flex h-11 w-11 items-center justify-center rounded-control text-label-md tabular-nums transition-colors duration-200 ${
                   number === page
                     ? 'bg-primary font-semibold text-on-primary'
                     : 'border border-outline bg-surface text-secondary hover:bg-surface-variant'
