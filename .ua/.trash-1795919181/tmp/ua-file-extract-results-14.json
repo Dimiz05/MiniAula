@@ -1,0 +1,239 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 7,
+  "filesSkipped": [
+    "docs/MiniAula_Disenos_Revisados/iniciar_sesi_n/code.html",
+    "docs/MiniAula_Disenos_Revisados/mis_cursos_estudiante/code.html",
+    "docs/MiniAula_Disenos_Revisados/panel_de_estudiante/code.html",
+    "docs/MiniAula_Disenos_Revisados/panel_de_instructor/code.html",
+    "docs/MiniAula_Disenos_Revisados/registro_de_usuario/code.html",
+    "docs/MiniAula_Disenos_Revisados/vista_de_lecci_n_y_temario/code.html",
+    "web/nginx.conf",
+    "web/public/.gitkeep",
+    "web/src/assets/.gitkeep",
+    "web/src/components/.gitkeep",
+    "web/src/config/.gitkeep",
+    "web/src/hooks/.gitkeep",
+    "web/src/index.css",
+    "web/src/pages/auth/.gitkeep",
+    "web/src/pages/instructor/.gitkeep",
+    "web/src/pages/student/.gitkeep",
+    "web/src/routes/.gitkeep",
+    "web/src/services/.gitkeep"
+  ],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 7,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 5,
+      "failed": 0,
+      "skipped": 2
+    }
+  },
+  "results": [
+    {
+      "path": "docs/MiniAula_Disenos_Revisados/miniaula_design_system.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 193,
+      "nonEmptyLines": 166,
+      "sections": [
+        {
+          "heading": "Overview",
+          "level": 2,
+          "line": 6
+        },
+        {
+          "heading": "Colors",
+          "level": 2,
+          "line": 10
+        },
+        {
+          "heading": "Typography",
+          "level": 2,
+          "line": 44
+        },
+        {
+          "heading": "Layout & Spacing",
+          "level": 2,
+          "line": 116
+        },
+        {
+          "heading": "Elevation & Depth",
+          "level": 2,
+          "line": 131
+        },
+        {
+          "heading": "Shapes",
+          "level": 2,
+          "line": 140
+        },
+        {
+          "heading": "Motion & Micro-interaction",
+          "level": 2,
+          "line": 154
+        },
+        {
+          "heading": "Voice & Content Strategy",
+          "level": 2,
+          "line": 174
+        },
+        {
+          "heading": "Components",
+          "level": 2,
+          "line": 183
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 9
+      }
+    },
+    {
+      "path": "docs/postman/MiniAula.postman_collection.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 1730,
+      "nonEmptyLines": 1730,
+      "sections": [
+        {
+          "heading": "info",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "variable",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "item",
+          "level": 1,
+          "line": 33
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "web/test/course-cover.test.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 45,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/test/course-progress-ring.test.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 183,
+      "nonEmptyLines": 164,
+      "functions": [
+        {
+          "name": "render",
+          "startLine": 19,
+          "endLine": 21,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "render",
+          "callee": "renderToStaticMarkup",
+          "lineNumber": 20
+        },
+        {
+          "caller": "render",
+          "callee": "createElement",
+          "lineNumber": 20
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/test/course-progress.test.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 73,
+      "nonEmptyLines": 62,
+      "functions": [
+        {
+          "name": "render",
+          "startLine": 18,
+          "endLine": 20,
+          "params": [
+            "props"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "render",
+          "callee": "renderToStaticMarkup",
+          "lineNumber": 19
+        },
+        {
+          "caller": "render",
+          "callee": "createElement",
+          "lineNumber": 19
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/test/lesson-editor.test.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 72,
+      "nonEmptyLines": 66,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/test/lesson-video.test.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 74,
+      "nonEmptyLines": 66,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

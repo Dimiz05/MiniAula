@@ -1,0 +1,2348 @@
+{
+  "name": "MiniAula",
+  "description": "MiniAula is a learning platform where instructors publish short courses with sequential lessons and quizzes, and students enroll and track their progress. It combines an Express and Sequelize API backed by MySQL with a React and Vite web application. Note: this project has over 100 source files; consider scoping analysis to a subdirectory for faster results.",
+  "languages": [
+    "conf",
+    "config",
+    "css",
+    "dockerfile",
+    "html",
+    "javascript",
+    "json",
+    "markdown",
+    "unknown",
+    "yaml"
+  ],
+  "frameworks": [
+    "React",
+    "React Router",
+    "Vite",
+    "Tailwind CSS",
+    "Express",
+    "Sequelize",
+    "Zod",
+    "Docker",
+    "Docker Compose"
+  ],
+  "files": [
+    {
+      "path": ".atl/.skill-registry.cache.json",
+      "language": "json",
+      "sizeLines": 3,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".atl/skill-registry.md",
+      "language": "markdown",
+      "sizeLines": 35,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".env.example",
+      "language": "config",
+      "sizeLines": 20,
+      "fileCategory": "config"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 644,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "api/.dockerignore",
+      "language": "unknown",
+      "sizeLines": 7,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "api/.env.example",
+      "language": "config",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "api/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 38,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "api/Dockerfile",
+      "language": "dockerfile",
+      "sizeLines": 14,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "api/app.js",
+      "language": "javascript",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/config/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/config/database.js",
+      "language": "javascript",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/config/env.js",
+      "language": "javascript",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/config/umzug.js",
+      "language": "javascript",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/config/uploads.js",
+      "language": "javascript",
+      "sizeLines": 6,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/controllers/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/controllers/auth.js",
+      "language": "javascript",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/controllers/curso.js",
+      "language": "javascript",
+      "sizeLines": 124,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/controllers/health.js",
+      "language": "javascript",
+      "sizeLines": 3,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/controllers/inscripcion.js",
+      "language": "javascript",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/controllers/intento.js",
+      "language": "javascript",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/controllers/leccion.js",
+      "language": "javascript",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/controllers/portada.js",
+      "language": "javascript",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/controllers/pregunta.js",
+      "language": "javascript",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/controllers/progreso.js",
+      "language": "javascript",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/controllers/usuarios.js",
+      "language": "javascript",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/index.js",
+      "language": "javascript",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/middlewares/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/middlewares/auth.js",
+      "language": "javascript",
+      "sizeLines": 55,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/middlewares/errorHandler.js",
+      "language": "javascript",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/middlewares/notFound.js",
+      "language": "javascript",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/middlewares/rateLimit.js",
+      "language": "javascript",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/middlewares/recurso.js",
+      "language": "javascript",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/middlewares/validate.js",
+      "language": "javascript",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/migrations/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/migrations/20261118000000-create-usuarios.js",
+      "language": "javascript",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/migrations/20261118000200-create-cursos.js",
+      "language": "javascript",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/migrations/20261118000300-create-lecciones.js",
+      "language": "javascript",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/migrations/20261118000400-create-preguntas.js",
+      "language": "javascript",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/migrations/20261118000500-create-inscripciones.js",
+      "language": "javascript",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/migrations/20261118000600-create-progresos.js",
+      "language": "javascript",
+      "sizeLines": 59,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/migrations/20261123000000-add-portada-cursos.js",
+      "language": "javascript",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/models/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/models/curso.js",
+      "language": "javascript",
+      "sizeLines": 75,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/models/index.js",
+      "language": "javascript",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/models/inscripcion.js",
+      "language": "javascript",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/models/leccion.js",
+      "language": "javascript",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/models/pregunta.js",
+      "language": "javascript",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/models/progreso.js",
+      "language": "javascript",
+      "sizeLines": 62,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/models/usuario.js",
+      "language": "javascript",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/package.json",
+      "language": "json",
+      "sizeLines": 31,
+      "fileCategory": "config"
+    },
+    {
+      "path": "api/routes/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/routes/auth.js",
+      "language": "javascript",
+      "sizeLines": 12,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/routes/cursos.js",
+      "language": "javascript",
+      "sizeLines": 183,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/routes/index.js",
+      "language": "javascript",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/routes/inscripciones.js",
+      "language": "javascript",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/routes/instructor.js",
+      "language": "javascript",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/routes/lecciones.js",
+      "language": "javascript",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/routes/preguntas.js",
+      "language": "javascript",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/routes/usuarios.js",
+      "language": "javascript",
+      "sizeLines": 12,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/schemas/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/schemas/auth.js",
+      "language": "javascript",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/schemas/curso.js",
+      "language": "javascript",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/schemas/intento.js",
+      "language": "javascript",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/schemas/leccion.js",
+      "language": "javascript",
+      "sizeLines": 152,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/schemas/pregunta.js",
+      "language": "javascript",
+      "sizeLines": 58,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/schemas/usuario.js",
+      "language": "javascript",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/scripts/docker-start.js",
+      "language": "javascript",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/scripts/migrate.js",
+      "language": "javascript",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/scripts/seed.js",
+      "language": "javascript",
+      "sizeLines": 12,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/seeders/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/seeders/20261125000000-demo-data.js",
+      "language": "javascript",
+      "sizeLines": 432,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/seeders/20261128000000-cursos-extra-demo.js",
+      "language": "javascript",
+      "sizeLines": 180,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/services/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/services/acceso-leccion.service.js",
+      "language": "javascript",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/services/auth.service.js",
+      "language": "javascript",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/services/curso.service.js",
+      "language": "javascript",
+      "sizeLines": 374,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/services/inscripcion.service.js",
+      "language": "javascript",
+      "sizeLines": 296,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/services/intento.service.js",
+      "language": "javascript",
+      "sizeLines": 211,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/services/leccion.service.js",
+      "language": "javascript",
+      "sizeLines": 326,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/services/metrica.service.js",
+      "language": "javascript",
+      "sizeLines": 575,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/services/portada.service.js",
+      "language": "javascript",
+      "sizeLines": 120,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/services/pregunta.service.js",
+      "language": "javascript",
+      "sizeLines": 120,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/services/progreso.service.js",
+      "language": "javascript",
+      "sizeLines": 142,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/services/usuario.service.js",
+      "language": "javascript",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/alias-endpoints.test.js",
+      "language": "javascript",
+      "sizeLines": 230,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/analiticas-curso.test.js",
+      "language": "javascript",
+      "sizeLines": 338,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/auth.test.js",
+      "language": "javascript",
+      "sizeLines": 91,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/avance-cuestionarios.test.js",
+      "language": "javascript",
+      "sizeLines": 173,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/catalog.test.js",
+      "language": "javascript",
+      "sizeLines": 250,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/cuestionario-estudiante.test.js",
+      "language": "javascript",
+      "sizeLines": 266,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/curso-admin.test.js",
+      "language": "javascript",
+      "sizeLines": 179,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/curso-estados.test.js",
+      "language": "javascript",
+      "sizeLines": 241,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/error-handler.test.js",
+      "language": "javascript",
+      "sizeLines": 121,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/estudiantes-curso.test.js",
+      "language": "javascript",
+      "sizeLines": 147,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/health.test.js",
+      "language": "javascript",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/inscripciones.test.js",
+      "language": "javascript",
+      "sizeLines": 242,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/intentos.test.js",
+      "language": "javascript",
+      "sizeLines": 543,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/lecciones-acceso.test.js",
+      "language": "javascript",
+      "sizeLines": 341,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/lecciones-admin.test.js",
+      "language": "javascript",
+      "sizeLines": 672,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/models.test.js",
+      "language": "javascript",
+      "sizeLines": 102,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/panel-metricas.test.js",
+      "language": "javascript",
+      "sizeLines": 393,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/portada.test.js",
+      "language": "javascript",
+      "sizeLines": 231,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/preguntas-admin.test.js",
+      "language": "javascript",
+      "sizeLines": 668,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/progreso-porcentaje.test.js",
+      "language": "javascript",
+      "sizeLines": 307,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/progreso.test.js",
+      "language": "javascript",
+      "sizeLines": 366,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/setup.js",
+      "language": "javascript",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/temario-estudiante.test.js",
+      "language": "javascript",
+      "sizeLines": 298,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/usuario-service.test.js",
+      "language": "javascript",
+      "sizeLines": 164,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/test/validation.test.js",
+      "language": "javascript",
+      "sizeLines": 134,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/utils/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/utils/errors.js",
+      "language": "javascript",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/utils/jwt.js",
+      "language": "javascript",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/utils/password.js",
+      "language": "javascript",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/utils/portadaFiles.js",
+      "language": "javascript",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "api/utils/zod.js",
+      "language": "javascript",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "docker-compose.yml",
+      "language": "yaml",
+      "sizeLines": 96,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "docs/MiniAula_Disenos_Revisados/anal_ticas_del_curso/code.html",
+      "language": "html",
+      "sizeLines": 371,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "docs/MiniAula_Disenos_Revisados/cat_logo_de_cursos/code.html",
+      "language": "html",
+      "sizeLines": 444,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "docs/MiniAula_Disenos_Revisados/cuestionario_y_resultados/code.html",
+      "language": "html",
+      "sizeLines": 255,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "docs/MiniAula_Disenos_Revisados/detalle_del_curso/code.html",
+      "language": "html",
+      "sizeLines": 329,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "docs/MiniAula_Disenos_Revisados/editor_de_curso_y_lecciones/code.html",
+      "language": "html",
+      "sizeLines": 402,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "docs/MiniAula_Disenos_Revisados/iniciar_sesi_n/code.html",
+      "language": "html",
+      "sizeLines": 175,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "docs/MiniAula_Disenos_Revisados/miniaula_design_system.md",
+      "language": "markdown",
+      "sizeLines": 193,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/MiniAula_Disenos_Revisados/mis_cursos_estudiante/code.html",
+      "language": "html",
+      "sizeLines": 292,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "docs/MiniAula_Disenos_Revisados/panel_de_estudiante/code.html",
+      "language": "html",
+      "sizeLines": 359,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "docs/MiniAula_Disenos_Revisados/panel_de_instructor/code.html",
+      "language": "html",
+      "sizeLines": 367,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "docs/MiniAula_Disenos_Revisados/registro_de_usuario/code.html",
+      "language": "html",
+      "sizeLines": 192,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "docs/MiniAula_Disenos_Revisados/vista_de_lecci_n_y_temario/code.html",
+      "language": "html",
+      "sizeLines": 266,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "docs/postman/MiniAula.postman_collection.json",
+      "language": "json",
+      "sizeLines": 1730,
+      "fileCategory": "config"
+    },
+    {
+      "path": "web/.dockerignore",
+      "language": "unknown",
+      "sizeLines": 7,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "web/.env.example",
+      "language": "config",
+      "sizeLines": 2,
+      "fileCategory": "config"
+    },
+    {
+      "path": "web/AGENTS.md",
+      "language": "markdown",
+      "sizeLines": 45,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "web/Dockerfile",
+      "language": "dockerfile",
+      "sizeLines": 24,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "web/index.html",
+      "language": "html",
+      "sizeLines": 28,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "web/nginx.conf",
+      "language": "conf",
+      "sizeLines": 31,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/package.json",
+      "language": "json",
+      "sizeLines": 26,
+      "fileCategory": "config"
+    },
+    {
+      "path": "web/public/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/assets/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/Alert.jsx",
+      "language": "javascript",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/AuthIllustration.jsx",
+      "language": "javascript",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/AuthShell.jsx",
+      "language": "javascript",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/Button.jsx",
+      "language": "javascript",
+      "sizeLines": 63,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/Card.jsx",
+      "language": "javascript",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/ConfirmDialog.jsx",
+      "language": "javascript",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/CourseCard.jsx",
+      "language": "javascript",
+      "sizeLines": 53,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/CourseCover.jsx",
+      "language": "javascript",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/CoursePagination.jsx",
+      "language": "javascript",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/CourseProgress.jsx",
+      "language": "javascript",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/CourseProgressRing.jsx",
+      "language": "javascript",
+      "sizeLines": 133,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/FormActions.jsx",
+      "language": "javascript",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/FormField.jsx",
+      "language": "javascript",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/Icon.jsx",
+      "language": "javascript",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/LessonOutline.jsx",
+      "language": "javascript",
+      "sizeLines": 134,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/LessonVideo.jsx",
+      "language": "javascript",
+      "sizeLines": 55,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/Logo.jsx",
+      "language": "javascript",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/QuizAttempt.jsx",
+      "language": "javascript",
+      "sizeLines": 627,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/RowActions.jsx",
+      "language": "javascript",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/ScrollToTop.jsx",
+      "language": "javascript",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/SiteLayout.jsx",
+      "language": "javascript",
+      "sizeLines": 201,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/StatCard.jsx",
+      "language": "javascript",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/components/formControl.js",
+      "language": "javascript",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/config/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/config/http.js",
+      "language": "javascript",
+      "sizeLines": 122,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/hooks/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/hooks/useAuth.jsx",
+      "language": "javascript",
+      "sizeLines": 155,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/hooks/useFetch.js",
+      "language": "javascript",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/index.css",
+      "language": "css",
+      "sizeLines": 178,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "web/src/main.jsx",
+      "language": "javascript",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/CatalogPage.jsx",
+      "language": "javascript",
+      "sizeLines": 741,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/CourseDetailPage.jsx",
+      "language": "javascript",
+      "sizeLines": 437,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/HomePage.jsx",
+      "language": "javascript",
+      "sizeLines": 580,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/NotFoundPage.jsx",
+      "language": "javascript",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/auth/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/auth/LoginPage.jsx",
+      "language": "javascript",
+      "sizeLines": 179,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/auth/ProfilePage.jsx",
+      "language": "javascript",
+      "sizeLines": 442,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/auth/RegisterPage.jsx",
+      "language": "javascript",
+      "sizeLines": 300,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/instructor/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/instructor/AnalyticsOverview.jsx",
+      "language": "javascript",
+      "sizeLines": 296,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/instructor/AnalyticsPage.jsx",
+      "language": "javascript",
+      "sizeLines": 213,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/instructor/CourseEditorPage.jsx",
+      "language": "javascript",
+      "sizeLines": 422,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/instructor/CoverField.jsx",
+      "language": "javascript",
+      "sizeLines": 195,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/instructor/InstructorMetrics.jsx",
+      "language": "javascript",
+      "sizeLines": 118,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/instructor/LessonEditor.jsx",
+      "language": "javascript",
+      "sizeLines": 778,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/instructor/MyCoursesPage.jsx",
+      "language": "javascript",
+      "sizeLines": 370,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/instructor/QuestionEditor.jsx",
+      "language": "javascript",
+      "sizeLines": 486,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/instructor/StudentsList.jsx",
+      "language": "javascript",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/instructor/analytics.js",
+      "language": "javascript",
+      "sizeLines": 73,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/instructor/courseForm.js",
+      "language": "javascript",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/instructor/lessonForm.js",
+      "language": "javascript",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/instructor/panelMetrics.js",
+      "language": "javascript",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/instructor/quizForm.js",
+      "language": "javascript",
+      "sizeLines": 129,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/student/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/student/DashboardPage.jsx",
+      "language": "javascript",
+      "sizeLines": 276,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/student/LessonPage.jsx",
+      "language": "javascript",
+      "sizeLines": 363,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/student/MyCoursesPage.jsx",
+      "language": "javascript",
+      "sizeLines": 281,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/student/RecommendedCourses.jsx",
+      "language": "javascript",
+      "sizeLines": 124,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/pages/student/dashboardStats.js",
+      "language": "javascript",
+      "sizeLines": 38,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/routes/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/routes/AppRoutes.jsx",
+      "language": "javascript",
+      "sizeLines": 55,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/routes/guards.jsx",
+      "language": "javascript",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/services/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/services/auth.service.js",
+      "language": "javascript",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/services/curso.service.js",
+      "language": "javascript",
+      "sizeLines": 104,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/services/inscripcion.service.js",
+      "language": "javascript",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/services/leccion.service.js",
+      "language": "javascript",
+      "sizeLines": 63,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/services/pregunta.service.js",
+      "language": "javascript",
+      "sizeLines": 32,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/services/session.js",
+      "language": "javascript",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/utils/catalogParams.js",
+      "language": "javascript",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/utils/catalogParams.test.js",
+      "language": "javascript",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/utils/courseError.js",
+      "language": "javascript",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/utils/coursePagination.js",
+      "language": "javascript",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/utils/initials.js",
+      "language": "javascript",
+      "sizeLines": 9,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/utils/lessonState.js",
+      "language": "javascript",
+      "sizeLines": 88,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/utils/media.js",
+      "language": "javascript",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/utils/quizState.js",
+      "language": "javascript",
+      "sizeLines": 55,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/src/utils/validation.js",
+      "language": "javascript",
+      "sizeLines": 83,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/auth-api.test.js",
+      "language": "javascript",
+      "sizeLines": 195,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/catalog-suggestions.test.js",
+      "language": "javascript",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/course-cover-field.test.js",
+      "language": "javascript",
+      "sizeLines": 111,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/course-cover.test.js",
+      "language": "javascript",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/course-error.test.js",
+      "language": "javascript",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/course-progress-ring.test.js",
+      "language": "javascript",
+      "sizeLines": 183,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/course-progress.test.js",
+      "language": "javascript",
+      "sizeLines": 73,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/course-students.test.js",
+      "language": "javascript",
+      "sizeLines": 92,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/dashboard-stats.test.js",
+      "language": "javascript",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/inscripciones-frontend.test.js",
+      "language": "javascript",
+      "sizeLines": 125,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/instructor-analytics.test.js",
+      "language": "javascript",
+      "sizeLines": 278,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/instructor-courses.test.js",
+      "language": "javascript",
+      "sizeLines": 125,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/instructor-lessons.test.js",
+      "language": "javascript",
+      "sizeLines": 104,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/instructor-panel.test.js",
+      "language": "javascript",
+      "sizeLines": 196,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/instructor-questions.test.js",
+      "language": "javascript",
+      "sizeLines": 236,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/lesson-editor.test.js",
+      "language": "javascript",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/lesson-video.test.js",
+      "language": "javascript",
+      "sizeLines": 74,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/lesson-view.test.js",
+      "language": "javascript",
+      "sizeLines": 240,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/quiz-attempt.test.js",
+      "language": "javascript",
+      "sizeLines": 364,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/routes.test.js",
+      "language": "javascript",
+      "sizeLines": 292,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/scroll-to-top.test.js",
+      "language": "javascript",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/test/ui-components.test.js",
+      "language": "javascript",
+      "sizeLines": 128,
+      "fileCategory": "code"
+    },
+    {
+      "path": "web/vite.config.js",
+      "language": "javascript",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    }
+  ],
+  "totalFiles": 240,
+  "filteredByIgnore": 0,
+  "estimatedComplexity": "large",
+  "importMap": {
+    ".atl/.skill-registry.cache.json": [],
+    ".atl/skill-registry.md": [],
+    ".env.example": [],
+    "README.md": [],
+    "api/.dockerignore": [],
+    "api/.env.example": [],
+    "api/AGENTS.md": [],
+    "api/Dockerfile": [],
+    "api/app.js": [
+      "api/config/env.js",
+      "api/config/uploads.js",
+      "api/middlewares/errorHandler.js",
+      "api/middlewares/notFound.js",
+      "api/routes/index.js"
+    ],
+    "api/config/.gitkeep": [],
+    "api/config/database.js": [
+      "api/config/env.js"
+    ],
+    "api/config/env.js": [],
+    "api/config/umzug.js": [
+      "api/config/database.js"
+    ],
+    "api/config/uploads.js": [],
+    "api/controllers/.gitkeep": [],
+    "api/controllers/auth.js": [
+      "api/services/auth.service.js"
+    ],
+    "api/controllers/curso.js": [
+      "api/services/curso.service.js",
+      "api/services/leccion.service.js",
+      "api/services/metrica.service.js",
+      "api/utils/errors.js"
+    ],
+    "api/controllers/health.js": [],
+    "api/controllers/inscripcion.js": [
+      "api/services/inscripcion.service.js"
+    ],
+    "api/controllers/intento.js": [
+      "api/services/intento.service.js"
+    ],
+    "api/controllers/leccion.js": [
+      "api/services/leccion.service.js"
+    ],
+    "api/controllers/portada.js": [
+      "api/services/portada.service.js"
+    ],
+    "api/controllers/pregunta.js": [
+      "api/services/pregunta.service.js"
+    ],
+    "api/controllers/progreso.js": [
+      "api/services/progreso.service.js"
+    ],
+    "api/controllers/usuarios.js": [
+      "api/services/usuario.service.js"
+    ],
+    "api/index.js": [
+      "api/app.js",
+      "api/config/database.js",
+      "api/config/env.js"
+    ],
+    "api/middlewares/.gitkeep": [],
+    "api/middlewares/auth.js": [
+      "api/models/usuario.js",
+      "api/utils/errors.js",
+      "api/utils/jwt.js"
+    ],
+    "api/middlewares/errorHandler.js": [
+      "api/utils/errors.js",
+      "api/utils/zod.js"
+    ],
+    "api/middlewares/notFound.js": [
+      "api/utils/errors.js"
+    ],
+    "api/middlewares/rateLimit.js": [
+      "api/config/env.js",
+      "api/utils/errors.js"
+    ],
+    "api/middlewares/recurso.js": [
+      "api/models/index.js",
+      "api/services/acceso-leccion.service.js",
+      "api/services/curso.service.js",
+      "api/services/portada.service.js",
+      "api/services/pregunta.service.js"
+    ],
+    "api/middlewares/validate.js": [
+      "api/utils/errors.js",
+      "api/utils/zod.js"
+    ],
+    "api/migrations/.gitkeep": [],
+    "api/migrations/20261118000000-create-usuarios.js": [],
+    "api/migrations/20261118000200-create-cursos.js": [],
+    "api/migrations/20261118000300-create-lecciones.js": [],
+    "api/migrations/20261118000400-create-preguntas.js": [],
+    "api/migrations/20261118000500-create-inscripciones.js": [],
+    "api/migrations/20261118000600-create-progresos.js": [],
+    "api/migrations/20261123000000-add-portada-cursos.js": [],
+    "api/models/.gitkeep": [],
+    "api/models/curso.js": [
+      "api/config/database.js"
+    ],
+    "api/models/index.js": [
+      "api/config/database.js",
+      "api/models/curso.js",
+      "api/models/inscripcion.js",
+      "api/models/leccion.js",
+      "api/models/pregunta.js",
+      "api/models/progreso.js",
+      "api/models/usuario.js"
+    ],
+    "api/models/inscripcion.js": [
+      "api/config/database.js"
+    ],
+    "api/models/leccion.js": [
+      "api/config/database.js"
+    ],
+    "api/models/pregunta.js": [
+      "api/config/database.js"
+    ],
+    "api/models/progreso.js": [
+      "api/config/database.js"
+    ],
+    "api/models/usuario.js": [
+      "api/config/database.js"
+    ],
+    "api/package.json": [],
+    "api/routes/.gitkeep": [],
+    "api/routes/auth.js": [
+      "api/controllers/auth.js",
+      "api/middlewares/rateLimit.js",
+      "api/middlewares/validate.js",
+      "api/schemas/auth.js"
+    ],
+    "api/routes/cursos.js": [
+      "api/controllers/curso.js",
+      "api/controllers/inscripcion.js",
+      "api/controllers/leccion.js",
+      "api/controllers/portada.js",
+      "api/middlewares/auth.js",
+      "api/middlewares/recurso.js",
+      "api/middlewares/validate.js",
+      "api/schemas/curso.js",
+      "api/schemas/leccion.js"
+    ],
+    "api/routes/index.js": [
+      "api/controllers/health.js",
+      "api/routes/auth.js",
+      "api/routes/cursos.js",
+      "api/routes/inscripciones.js",
+      "api/routes/instructor.js",
+      "api/routes/lecciones.js",
+      "api/routes/preguntas.js",
+      "api/routes/usuarios.js"
+    ],
+    "api/routes/inscripciones.js": [
+      "api/controllers/inscripcion.js",
+      "api/middlewares/auth.js"
+    ],
+    "api/routes/instructor.js": [
+      "api/controllers/curso.js",
+      "api/middlewares/auth.js",
+      "api/middlewares/recurso.js",
+      "api/middlewares/validate.js",
+      "api/schemas/curso.js"
+    ],
+    "api/routes/lecciones.js": [
+      "api/controllers/intento.js",
+      "api/controllers/leccion.js",
+      "api/controllers/pregunta.js",
+      "api/controllers/progreso.js",
+      "api/middlewares/auth.js",
+      "api/middlewares/recurso.js",
+      "api/middlewares/validate.js",
+      "api/schemas/intento.js",
+      "api/schemas/leccion.js",
+      "api/schemas/pregunta.js",
+      "api/services/acceso-leccion.service.js"
+    ],
+    "api/routes/preguntas.js": [
+      "api/controllers/pregunta.js",
+      "api/middlewares/auth.js",
+      "api/middlewares/recurso.js",
+      "api/middlewares/validate.js",
+      "api/schemas/pregunta.js"
+    ],
+    "api/routes/usuarios.js": [
+      "api/controllers/usuarios.js",
+      "api/middlewares/auth.js",
+      "api/middlewares/validate.js",
+      "api/schemas/usuario.js"
+    ],
+    "api/schemas/.gitkeep": [],
+    "api/schemas/auth.js": [
+      "api/schemas/usuario.js"
+    ],
+    "api/schemas/curso.js": [],
+    "api/schemas/intento.js": [],
+    "api/schemas/leccion.js": [
+      "api/schemas/pregunta.js"
+    ],
+    "api/schemas/pregunta.js": [],
+    "api/schemas/usuario.js": [],
+    "api/scripts/docker-start.js": [
+      "api/config/database.js",
+      "api/config/umzug.js"
+    ],
+    "api/scripts/migrate.js": [
+      "api/config/database.js",
+      "api/config/umzug.js"
+    ],
+    "api/scripts/seed.js": [
+      "api/config/database.js",
+      "api/config/umzug.js"
+    ],
+    "api/seeders/.gitkeep": [],
+    "api/seeders/20261125000000-demo-data.js": [
+      "api/models/index.js",
+      "api/utils/password.js"
+    ],
+    "api/seeders/20261128000000-cursos-extra-demo.js": [
+      "api/models/index.js",
+      "api/seeders/20261125000000-demo-data.js"
+    ],
+    "api/services/.gitkeep": [],
+    "api/services/acceso-leccion.service.js": [
+      "api/models/index.js",
+      "api/utils/errors.js"
+    ],
+    "api/services/auth.service.js": [
+      "api/models/usuario.js",
+      "api/services/usuario.service.js",
+      "api/utils/errors.js",
+      "api/utils/jwt.js",
+      "api/utils/password.js"
+    ],
+    "api/services/curso.service.js": [
+      "api/models/index.js",
+      "api/utils/errors.js",
+      "api/utils/portadaFiles.js"
+    ],
+    "api/services/inscripcion.service.js": [
+      "api/models/index.js",
+      "api/services/curso.service.js",
+      "api/services/progreso.service.js",
+      "api/utils/errors.js"
+    ],
+    "api/services/intento.service.js": [
+      "api/models/index.js",
+      "api/services/acceso-leccion.service.js",
+      "api/services/progreso.service.js",
+      "api/utils/errors.js"
+    ],
+    "api/services/leccion.service.js": [
+      "api/models/index.js",
+      "api/services/acceso-leccion.service.js",
+      "api/services/curso.service.js",
+      "api/services/intento.service.js",
+      "api/services/pregunta.service.js",
+      "api/services/progreso.service.js",
+      "api/utils/errors.js"
+    ],
+    "api/services/metrica.service.js": [
+      "api/models/index.js",
+      "api/services/curso.service.js",
+      "api/services/intento.service.js",
+      "api/services/progreso.service.js"
+    ],
+    "api/services/portada.service.js": [
+      "api/config/uploads.js",
+      "api/models/index.js",
+      "api/services/curso.service.js",
+      "api/utils/errors.js",
+      "api/utils/portadaFiles.js"
+    ],
+    "api/services/pregunta.service.js": [
+      "api/models/index.js",
+      "api/services/curso.service.js",
+      "api/utils/errors.js"
+    ],
+    "api/services/progreso.service.js": [
+      "api/models/index.js",
+      "api/services/acceso-leccion.service.js",
+      "api/utils/errors.js"
+    ],
+    "api/services/usuario.service.js": [
+      "api/models/usuario.js",
+      "api/utils/errors.js",
+      "api/utils/password.js"
+    ],
+    "api/test/alias-endpoints.test.js": [
+      "api/app.js",
+      "api/models/index.js",
+      "api/utils/jwt.js"
+    ],
+    "api/test/analiticas-curso.test.js": [
+      "api/app.js",
+      "api/models/index.js",
+      "api/services/metrica.service.js",
+      "api/utils/jwt.js"
+    ],
+    "api/test/auth.test.js": [
+      "api/config/env.js",
+      "api/middlewares/auth.js",
+      "api/utils/errors.js",
+      "api/utils/jwt.js",
+      "api/utils/password.js"
+    ],
+    "api/test/avance-cuestionarios.test.js": [
+      "api/models/index.js",
+      "api/services/inscripcion.service.js",
+      "api/services/intento.service.js",
+      "api/services/leccion.service.js"
+    ],
+    "api/test/catalog.test.js": [
+      "api/app.js",
+      "api/models/index.js",
+      "api/schemas/curso.js",
+      "api/services/curso.service.js",
+      "api/utils/zod.js"
+    ],
+    "api/test/cuestionario-estudiante.test.js": [
+      "api/app.js",
+      "api/models/index.js",
+      "api/services/leccion.service.js",
+      "api/services/pregunta.service.js",
+      "api/utils/jwt.js"
+    ],
+    "api/test/curso-admin.test.js": [
+      "api/app.js",
+      "api/schemas/curso.js",
+      "api/services/curso.service.js",
+      "api/utils/zod.js"
+    ],
+    "api/test/curso-estados.test.js": [
+      "api/models/index.js",
+      "api/services/curso.service.js"
+    ],
+    "api/test/error-handler.test.js": [
+      "api/middlewares/errorHandler.js",
+      "api/middlewares/notFound.js",
+      "api/utils/errors.js"
+    ],
+    "api/test/estudiantes-curso.test.js": [
+      "api/app.js",
+      "api/models/index.js",
+      "api/services/inscripcion.service.js",
+      "api/utils/jwt.js"
+    ],
+    "api/test/health.test.js": [
+      "api/app.js"
+    ],
+    "api/test/inscripciones.test.js": [
+      "api/app.js",
+      "api/models/index.js",
+      "api/services/inscripcion.service.js",
+      "api/utils/jwt.js"
+    ],
+    "api/test/intentos.test.js": [
+      "api/app.js",
+      "api/models/index.js",
+      "api/services/intento.service.js",
+      "api/utils/jwt.js"
+    ],
+    "api/test/lecciones-acceso.test.js": [
+      "api/app.js",
+      "api/models/index.js",
+      "api/services/leccion.service.js",
+      "api/utils/jwt.js"
+    ],
+    "api/test/lecciones-admin.test.js": [
+      "api/app.js",
+      "api/models/index.js",
+      "api/schemas/leccion.js",
+      "api/services/leccion.service.js",
+      "api/utils/jwt.js"
+    ],
+    "api/test/models.test.js": [
+      "api/models/index.js"
+    ],
+    "api/test/panel-metricas.test.js": [
+      "api/app.js",
+      "api/models/index.js",
+      "api/services/metrica.service.js",
+      "api/utils/jwt.js"
+    ],
+    "api/test/portada.test.js": [
+      "api/app.js",
+      "api/models/index.js",
+      "api/services/portada.service.js",
+      "api/utils/jwt.js"
+    ],
+    "api/test/preguntas-admin.test.js": [
+      "api/app.js",
+      "api/models/index.js",
+      "api/schemas/pregunta.js",
+      "api/services/curso.service.js",
+      "api/services/leccion.service.js",
+      "api/services/pregunta.service.js",
+      "api/utils/jwt.js"
+    ],
+    "api/test/progreso-porcentaje.test.js": [
+      "api/app.js",
+      "api/models/index.js",
+      "api/services/inscripcion.service.js",
+      "api/services/progreso.service.js",
+      "api/utils/jwt.js"
+    ],
+    "api/test/progreso.test.js": [
+      "api/app.js",
+      "api/models/index.js",
+      "api/services/progreso.service.js",
+      "api/utils/jwt.js"
+    ],
+    "api/test/setup.js": [],
+    "api/test/temario-estudiante.test.js": [
+      "api/app.js",
+      "api/models/index.js",
+      "api/services/inscripcion.service.js",
+      "api/utils/jwt.js"
+    ],
+    "api/test/usuario-service.test.js": [
+      "api/models/usuario.js",
+      "api/services/auth.service.js",
+      "api/services/usuario.service.js",
+      "api/utils/jwt.js",
+      "api/utils/password.js"
+    ],
+    "api/test/validation.test.js": [
+      "api/middlewares/errorHandler.js",
+      "api/middlewares/validate.js",
+      "api/schemas/auth.js"
+    ],
+    "api/utils/.gitkeep": [],
+    "api/utils/errors.js": [],
+    "api/utils/jwt.js": [
+      "api/config/env.js",
+      "api/utils/errors.js"
+    ],
+    "api/utils/password.js": [
+      "api/config/env.js"
+    ],
+    "api/utils/portadaFiles.js": [
+      "api/config/uploads.js"
+    ],
+    "api/utils/zod.js": [],
+    "docker-compose.yml": [],
+    "docs/MiniAula_Disenos_Revisados/anal_ticas_del_curso/code.html": [],
+    "docs/MiniAula_Disenos_Revisados/cat_logo_de_cursos/code.html": [],
+    "docs/MiniAula_Disenos_Revisados/cuestionario_y_resultados/code.html": [],
+    "docs/MiniAula_Disenos_Revisados/detalle_del_curso/code.html": [],
+    "docs/MiniAula_Disenos_Revisados/editor_de_curso_y_lecciones/code.html": [],
+    "docs/MiniAula_Disenos_Revisados/iniciar_sesi_n/code.html": [],
+    "docs/MiniAula_Disenos_Revisados/miniaula_design_system.md": [],
+    "docs/MiniAula_Disenos_Revisados/mis_cursos_estudiante/code.html": [],
+    "docs/MiniAula_Disenos_Revisados/panel_de_estudiante/code.html": [],
+    "docs/MiniAula_Disenos_Revisados/panel_de_instructor/code.html": [],
+    "docs/MiniAula_Disenos_Revisados/registro_de_usuario/code.html": [],
+    "docs/MiniAula_Disenos_Revisados/vista_de_lecci_n_y_temario/code.html": [],
+    "docs/postman/MiniAula.postman_collection.json": [],
+    "web/.dockerignore": [],
+    "web/.env.example": [],
+    "web/AGENTS.md": [],
+    "web/Dockerfile": [],
+    "web/index.html": [],
+    "web/nginx.conf": [],
+    "web/package.json": [],
+    "web/public/.gitkeep": [],
+    "web/src/assets/.gitkeep": [],
+    "web/src/components/.gitkeep": [],
+    "web/src/components/Alert.jsx": [
+      "web/src/components/Icon.jsx"
+    ],
+    "web/src/components/AuthIllustration.jsx": [],
+    "web/src/components/AuthShell.jsx": [
+      "web/src/components/AuthIllustration.jsx"
+    ],
+    "web/src/components/Button.jsx": [
+      "web/src/components/Icon.jsx"
+    ],
+    "web/src/components/Card.jsx": [],
+    "web/src/components/ConfirmDialog.jsx": [
+      "web/src/components/Button.jsx"
+    ],
+    "web/src/components/CourseCard.jsx": [
+      "web/src/components/Card.jsx",
+      "web/src/components/CourseCover.jsx"
+    ],
+    "web/src/components/CourseCover.jsx": [
+      "web/src/components/Icon.jsx",
+      "web/src/utils/media.js"
+    ],
+    "web/src/components/CoursePagination.jsx": [
+      "web/src/components/Button.jsx"
+    ],
+    "web/src/components/CourseProgress.jsx": [],
+    "web/src/components/CourseProgressRing.jsx": [
+      "web/src/components/Icon.jsx"
+    ],
+    "web/src/components/FormActions.jsx": [],
+    "web/src/components/FormField.jsx": [
+      "web/src/components/Icon.jsx"
+    ],
+    "web/src/components/Icon.jsx": [],
+    "web/src/components/LessonOutline.jsx": [
+      "web/src/components/Icon.jsx",
+      "web/src/utils/lessonState.js"
+    ],
+    "web/src/components/LessonVideo.jsx": [
+      "web/src/components/Icon.jsx",
+      "web/src/utils/media.js"
+    ],
+    "web/src/components/Logo.jsx": [],
+    "web/src/components/QuizAttempt.jsx": [
+      "web/src/components/Alert.jsx",
+      "web/src/components/Button.jsx",
+      "web/src/components/Icon.jsx",
+      "web/src/services/leccion.service.js",
+      "web/src/utils/lessonState.js",
+      "web/src/utils/quizState.js"
+    ],
+    "web/src/components/RowActions.jsx": [
+      "web/src/components/Icon.jsx"
+    ],
+    "web/src/components/ScrollToTop.jsx": [],
+    "web/src/components/SiteLayout.jsx": [
+      "web/src/components/Button.jsx",
+      "web/src/components/Icon.jsx",
+      "web/src/components/Logo.jsx",
+      "web/src/hooks/useAuth.jsx",
+      "web/src/utils/initials.js"
+    ],
+    "web/src/components/StatCard.jsx": [
+      "web/src/components/Card.jsx",
+      "web/src/components/Icon.jsx"
+    ],
+    "web/src/components/formControl.js": [],
+    "web/src/config/.gitkeep": [],
+    "web/src/config/http.js": [],
+    "web/src/hooks/.gitkeep": [],
+    "web/src/hooks/useAuth.jsx": [
+      "web/src/config/http.js",
+      "web/src/services/auth.service.js",
+      "web/src/services/session.js"
+    ],
+    "web/src/hooks/useFetch.js": [],
+    "web/src/index.css": [],
+    "web/src/main.jsx": [
+      "web/src/hooks/useAuth.jsx",
+      "web/src/index.css",
+      "web/src/routes/AppRoutes.jsx"
+    ],
+    "web/src/pages/CatalogPage.jsx": [
+      "web/src/components/Alert.jsx",
+      "web/src/components/Button.jsx",
+      "web/src/components/CourseCover.jsx",
+      "web/src/components/CoursePagination.jsx",
+      "web/src/components/Icon.jsx",
+      "web/src/services/curso.service.js",
+      "web/src/utils/catalogParams.js",
+      "web/src/utils/coursePagination.js"
+    ],
+    "web/src/pages/CourseDetailPage.jsx": [
+      "web/src/components/Alert.jsx",
+      "web/src/components/Button.jsx",
+      "web/src/components/CourseCover.jsx",
+      "web/src/components/Icon.jsx",
+      "web/src/components/LessonOutline.jsx",
+      "web/src/hooks/useAuth.jsx",
+      "web/src/services/curso.service.js",
+      "web/src/services/inscripcion.service.js",
+      "web/src/services/leccion.service.js",
+      "web/src/utils/courseError.js",
+      "web/src/utils/initials.js",
+      "web/src/utils/lessonState.js"
+    ],
+    "web/src/pages/HomePage.jsx": [
+      "web/src/components/Icon.jsx",
+      "web/src/hooks/useAuth.jsx"
+    ],
+    "web/src/pages/NotFoundPage.jsx": [
+      "web/src/components/Icon.jsx"
+    ],
+    "web/src/pages/auth/.gitkeep": [],
+    "web/src/pages/auth/LoginPage.jsx": [
+      "web/src/components/Alert.jsx",
+      "web/src/components/AuthShell.jsx",
+      "web/src/components/Button.jsx",
+      "web/src/components/FormField.jsx",
+      "web/src/components/Logo.jsx",
+      "web/src/hooks/useAuth.jsx",
+      "web/src/utils/validation.js"
+    ],
+    "web/src/pages/auth/ProfilePage.jsx": [
+      "web/src/components/Alert.jsx",
+      "web/src/components/Button.jsx",
+      "web/src/components/FormField.jsx",
+      "web/src/components/Icon.jsx",
+      "web/src/hooks/useAuth.jsx",
+      "web/src/utils/validation.js"
+    ],
+    "web/src/pages/auth/RegisterPage.jsx": [
+      "web/src/components/Alert.jsx",
+      "web/src/components/AuthShell.jsx",
+      "web/src/components/Button.jsx",
+      "web/src/components/FormField.jsx",
+      "web/src/components/Icon.jsx",
+      "web/src/components/Logo.jsx",
+      "web/src/hooks/useAuth.jsx",
+      "web/src/utils/validation.js"
+    ],
+    "web/src/pages/instructor/.gitkeep": [],
+    "web/src/pages/instructor/AnalyticsOverview.jsx": [
+      "web/src/components/Alert.jsx",
+      "web/src/components/Button.jsx",
+      "web/src/components/Icon.jsx",
+      "web/src/pages/instructor/StudentsList.jsx",
+      "web/src/pages/instructor/analytics.js",
+      "web/src/pages/instructor/panelMetrics.js"
+    ],
+    "web/src/pages/instructor/AnalyticsPage.jsx": [
+      "web/src/components/Alert.jsx",
+      "web/src/components/Button.jsx",
+      "web/src/components/Icon.jsx",
+      "web/src/hooks/useFetch.js",
+      "web/src/pages/instructor/AnalyticsOverview.jsx",
+      "web/src/pages/instructor/courseForm.js",
+      "web/src/services/curso.service.js",
+      "web/src/services/inscripcion.service.js"
+    ],
+    "web/src/pages/instructor/CourseEditorPage.jsx": [
+      "web/src/components/Alert.jsx",
+      "web/src/components/Button.jsx",
+      "web/src/components/FormActions.jsx",
+      "web/src/components/FormField.jsx",
+      "web/src/components/Icon.jsx",
+      "web/src/components/formControl.js",
+      "web/src/hooks/useFetch.js",
+      "web/src/pages/instructor/CoverField.jsx",
+      "web/src/pages/instructor/LessonEditor.jsx",
+      "web/src/pages/instructor/courseForm.js",
+      "web/src/services/curso.service.js",
+      "web/src/utils/validation.js"
+    ],
+    "web/src/pages/instructor/CoverField.jsx": [
+      "web/src/components/Button.jsx",
+      "web/src/components/ConfirmDialog.jsx",
+      "web/src/components/CourseCover.jsx",
+      "web/src/components/Icon.jsx",
+      "web/src/pages/instructor/courseForm.js"
+    ],
+    "web/src/pages/instructor/InstructorMetrics.jsx": [
+      "web/src/components/Icon.jsx",
+      "web/src/pages/instructor/panelMetrics.js"
+    ],
+    "web/src/pages/instructor/LessonEditor.jsx": [
+      "web/src/components/Alert.jsx",
+      "web/src/components/Button.jsx",
+      "web/src/components/ConfirmDialog.jsx",
+      "web/src/components/FormActions.jsx",
+      "web/src/components/FormField.jsx",
+      "web/src/components/Icon.jsx",
+      "web/src/components/RowActions.jsx",
+      "web/src/components/formControl.js",
+      "web/src/pages/instructor/QuestionEditor.jsx",
+      "web/src/pages/instructor/lessonForm.js",
+      "web/src/pages/instructor/quizForm.js",
+      "web/src/services/leccion.service.js",
+      "web/src/utils/validation.js"
+    ],
+    "web/src/pages/instructor/MyCoursesPage.jsx": [
+      "web/src/components/Alert.jsx",
+      "web/src/components/Button.jsx",
+      "web/src/components/ConfirmDialog.jsx",
+      "web/src/components/CourseCover.jsx",
+      "web/src/components/CoursePagination.jsx",
+      "web/src/hooks/useFetch.js",
+      "web/src/pages/instructor/InstructorMetrics.jsx",
+      "web/src/pages/instructor/courseForm.js",
+      "web/src/services/curso.service.js",
+      "web/src/utils/coursePagination.js"
+    ],
+    "web/src/pages/instructor/QuestionEditor.jsx": [
+      "web/src/components/Alert.jsx",
+      "web/src/components/Button.jsx",
+      "web/src/components/ConfirmDialog.jsx",
+      "web/src/components/FormActions.jsx",
+      "web/src/components/FormField.jsx",
+      "web/src/components/Icon.jsx",
+      "web/src/components/formControl.js",
+      "web/src/pages/instructor/quizForm.js",
+      "web/src/services/pregunta.service.js",
+      "web/src/utils/validation.js"
+    ],
+    "web/src/pages/instructor/StudentsList.jsx": [
+      "web/src/utils/initials.js"
+    ],
+    "web/src/pages/instructor/analytics.js": [
+      "web/src/pages/instructor/panelMetrics.js"
+    ],
+    "web/src/pages/instructor/courseForm.js": [],
+    "web/src/pages/instructor/lessonForm.js": [],
+    "web/src/pages/instructor/panelMetrics.js": [],
+    "web/src/pages/instructor/quizForm.js": [
+      "web/src/utils/validation.js"
+    ],
+    "web/src/pages/student/.gitkeep": [],
+    "web/src/pages/student/DashboardPage.jsx": [
+      "web/src/components/Alert.jsx",
+      "web/src/components/Button.jsx",
+      "web/src/components/Icon.jsx",
+      "web/src/components/StatCard.jsx",
+      "web/src/hooks/useAuth.jsx",
+      "web/src/hooks/useFetch.js",
+      "web/src/pages/student/RecommendedCourses.jsx",
+      "web/src/pages/student/dashboardStats.js",
+      "web/src/services/curso.service.js",
+      "web/src/services/inscripcion.service.js"
+    ],
+    "web/src/pages/student/LessonPage.jsx": [
+      "web/src/components/Alert.jsx",
+      "web/src/components/Button.jsx",
+      "web/src/components/CourseProgress.jsx",
+      "web/src/components/Icon.jsx",
+      "web/src/components/LessonOutline.jsx",
+      "web/src/components/LessonVideo.jsx",
+      "web/src/components/QuizAttempt.jsx",
+      "web/src/services/leccion.service.js",
+      "web/src/utils/lessonState.js"
+    ],
+    "web/src/pages/student/MyCoursesPage.jsx": [
+      "web/src/components/Alert.jsx",
+      "web/src/components/Button.jsx",
+      "web/src/components/CourseCard.jsx",
+      "web/src/components/CoursePagination.jsx",
+      "web/src/components/CourseProgressRing.jsx",
+      "web/src/components/Icon.jsx",
+      "web/src/components/StatCard.jsx",
+      "web/src/hooks/useFetch.js",
+      "web/src/services/curso.service.js",
+      "web/src/services/inscripcion.service.js",
+      "web/src/utils/coursePagination.js"
+    ],
+    "web/src/pages/student/RecommendedCourses.jsx": [
+      "web/src/components/Button.jsx",
+      "web/src/components/CourseCover.jsx"
+    ],
+    "web/src/pages/student/dashboardStats.js": [
+      "web/src/services/inscripcion.service.js"
+    ],
+    "web/src/routes/.gitkeep": [],
+    "web/src/routes/AppRoutes.jsx": [
+      "web/src/components/ScrollToTop.jsx",
+      "web/src/components/SiteLayout.jsx",
+      "web/src/pages/CatalogPage.jsx",
+      "web/src/pages/CourseDetailPage.jsx",
+      "web/src/pages/HomePage.jsx",
+      "web/src/pages/NotFoundPage.jsx",
+      "web/src/pages/auth/LoginPage.jsx",
+      "web/src/pages/auth/ProfilePage.jsx",
+      "web/src/pages/auth/RegisterPage.jsx",
+      "web/src/pages/instructor/AnalyticsPage.jsx",
+      "web/src/pages/instructor/CourseEditorPage.jsx",
+      "web/src/pages/instructor/MyCoursesPage.jsx",
+      "web/src/pages/student/DashboardPage.jsx",
+      "web/src/pages/student/LessonPage.jsx",
+      "web/src/pages/student/MyCoursesPage.jsx",
+      "web/src/routes/guards.jsx"
+    ],
+    "web/src/routes/guards.jsx": [
+      "web/src/hooks/useAuth.jsx"
+    ],
+    "web/src/services/.gitkeep": [],
+    "web/src/services/auth.service.js": [
+      "web/src/config/http.js"
+    ],
+    "web/src/services/curso.service.js": [
+      "web/src/config/http.js"
+    ],
+    "web/src/services/inscripcion.service.js": [
+      "web/src/config/http.js"
+    ],
+    "web/src/services/leccion.service.js": [
+      "web/src/config/http.js"
+    ],
+    "web/src/services/pregunta.service.js": [
+      "web/src/config/http.js"
+    ],
+    "web/src/services/session.js": [],
+    "web/src/utils/catalogParams.js": [],
+    "web/src/utils/catalogParams.test.js": [
+      "web/src/utils/catalogParams.js"
+    ],
+    "web/src/utils/courseError.js": [],
+    "web/src/utils/coursePagination.js": [
+      "web/src/utils/catalogParams.js"
+    ],
+    "web/src/utils/initials.js": [],
+    "web/src/utils/lessonState.js": [],
+    "web/src/utils/media.js": [
+      "web/src/config/http.js"
+    ],
+    "web/src/utils/quizState.js": [],
+    "web/src/utils/validation.js": [],
+    "web/test/auth-api.test.js": [
+      "web/src/config/http.js",
+      "web/src/services/auth.service.js"
+    ],
+    "web/test/catalog-suggestions.test.js": [
+      "web/src/config/http.js",
+      "web/src/services/curso.service.js"
+    ],
+    "web/test/course-cover-field.test.js": [
+      "web/src/pages/instructor/courseForm.js"
+    ],
+    "web/test/course-cover.test.js": [],
+    "web/test/course-error.test.js": [
+      "web/src/utils/courseError.js"
+    ],
+    "web/test/course-progress-ring.test.js": [],
+    "web/test/course-progress.test.js": [],
+    "web/test/course-students.test.js": [
+      "web/src/config/http.js",
+      "web/src/services/inscripcion.service.js"
+    ],
+    "web/test/dashboard-stats.test.js": [
+      "web/src/pages/student/dashboardStats.js"
+    ],
+    "web/test/inscripciones-frontend.test.js": [
+      "web/src/config/http.js",
+      "web/src/services/inscripcion.service.js"
+    ],
+    "web/test/instructor-analytics.test.js": [
+      "web/src/config/http.js",
+      "web/src/pages/instructor/analytics.js",
+      "web/src/services/curso.service.js"
+    ],
+    "web/test/instructor-courses.test.js": [
+      "web/src/config/http.js",
+      "web/src/pages/instructor/courseForm.js",
+      "web/src/services/curso.service.js"
+    ],
+    "web/test/instructor-lessons.test.js": [
+      "web/src/config/http.js",
+      "web/src/pages/instructor/lessonForm.js",
+      "web/src/services/leccion.service.js"
+    ],
+    "web/test/instructor-panel.test.js": [
+      "web/src/config/http.js",
+      "web/src/pages/instructor/panelMetrics.js",
+      "web/src/services/curso.service.js"
+    ],
+    "web/test/instructor-questions.test.js": [
+      "web/src/config/http.js",
+      "web/src/pages/instructor/quizForm.js",
+      "web/src/services/pregunta.service.js"
+    ],
+    "web/test/lesson-editor.test.js": [],
+    "web/test/lesson-video.test.js": [],
+    "web/test/lesson-view.test.js": [
+      "web/src/config/http.js",
+      "web/src/services/leccion.service.js",
+      "web/src/utils/lessonState.js"
+    ],
+    "web/test/quiz-attempt.test.js": [
+      "web/src/config/http.js",
+      "web/src/services/leccion.service.js",
+      "web/src/utils/quizState.js"
+    ],
+    "web/test/routes.test.js": [],
+    "web/test/scroll-to-top.test.js": [],
+    "web/test/ui-components.test.js": [
+      "web/src/utils/coursePagination.js"
+    ],
+    "web/vite.config.js": []
+  }
+}

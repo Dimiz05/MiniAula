@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/test/routes.test.js",
+      "type": "file",
+      "name": "routes.test.js",
+      "filePath": "web/test/routes.test.js",
+      "summary": "Uses server-rendered routing and in-memory session storage to test public pages, account flows, and role guards.",
+      "tags": [
+        "test",
+        "routing",
+        "authentication"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/test/routes.test.js:createMemoryStorage",
+      "type": "function",
+      "name": "createMemoryStorage",
+      "filePath": "web/test/routes.test.js",
+      "lineRange": [
+        19,
+        38
+      ],
+      "summary": "Provides a Map-backed implementation of browser storage for route tests.",
+      "tags": [
+        "test",
+        "routing",
+        "authentication"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/test/scroll-to-top.test.js",
+      "type": "file",
+      "name": "scroll-to-top.test.js",
+      "filePath": "web/test/scroll-to-top.test.js",
+      "summary": "Checks that scrolling resets on path navigation and remains stable when only search parameters change.",
+      "tags": [
+        "test",
+        "navigation",
+        "scrolling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/vite.config.js",
+      "type": "file",
+      "name": "vite.config.js",
+      "filePath": "web/vite.config.js",
+      "summary": "Enables React and Tailwind, and forwards local API and upload requests to the backend in development.",
+      "tags": [
+        "configuration",
+        "frontend",
+        "proxy"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/test/routes.test.js",
+      "target": "function:web/test/routes.test.js:createMemoryStorage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/test/routes.test.js",
+      "target": "file:web/src/routes/AppRoutes.jsx",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/test/routes.test.js",
+      "target": "file:web/src/hooks/useAuth.jsx",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/test/routes.test.js",
+      "target": "file:web/src/services/session.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/test/scroll-to-top.test.js",
+      "target": "file:web/src/components/ScrollToTop.jsx",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:web/vite.config.js",
+      "target": "file:web/src/main.jsx",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:web/vite.config.js",
+      "target": "file:api/app.js",
+      "type": "routes",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

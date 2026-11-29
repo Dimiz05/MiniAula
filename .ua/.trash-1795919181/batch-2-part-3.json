@@ -1,0 +1,940 @@
+{
+  "nodes": [
+    {
+      "id": "file:api/test/panel-metricas.test.js",
+      "type": "file",
+      "name": "panel-metricas.test.js",
+      "filePath": "api/test/panel-metricas.test.js",
+      "summary": "Exercises instructor dashboard aggregation across courses with different enrollment and completion states.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:api/test/panel-metricas.test.js:leccionFalsa",
+      "type": "function",
+      "name": "leccionFalsa",
+      "filePath": "api/test/panel-metricas.test.js",
+      "summary": "Builds a lesson fixture with scenario-specific type, ordering, or quiz overrides.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        29,
+        38
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/panel-metricas.test.js:simularDatos",
+      "type": "function",
+      "name": "simularDatos",
+      "filePath": "api/test/panel-metricas.test.js",
+      "summary": "Configures model stubs for a course metrics aggregation scenario.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        53,
+        87
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/test/portada.test.js",
+      "type": "file",
+      "name": "portada.test.js",
+      "filePath": "api/test/portada.test.js",
+      "summary": "Exercises upload format validation, course cover persistence, and cleanup behavior.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/test/portada.test.js:cursoFalso",
+      "type": "function",
+      "name": "cursoFalso",
+      "filePath": "api/test/portada.test.js",
+      "summary": "Builds a course fixture with test defaults and scenario-specific overrides.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        39,
+        52
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/test/preguntas-admin.test.js",
+      "type": "file",
+      "name": "preguntas-admin.test.js",
+      "filePath": "api/test/preguntas-admin.test.js",
+      "summary": "Checks management of quiz questions, including request validation and instructor ownership.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:api/test/preguntas-admin.test.js:cursoFalso",
+      "type": "function",
+      "name": "cursoFalso",
+      "filePath": "api/test/preguntas-admin.test.js",
+      "summary": "Builds a course fixture with test defaults and scenario-specific overrides.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        26,
+        37
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/preguntas-admin.test.js:leccionFalsa",
+      "type": "function",
+      "name": "leccionFalsa",
+      "filePath": "api/test/preguntas-admin.test.js",
+      "summary": "Builds a lesson fixture with scenario-specific type, ordering, or quiz overrides.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        39,
+        57
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/preguntas-admin.test.js:preguntaFalsa",
+      "type": "function",
+      "name": "preguntaFalsa",
+      "filePath": "api/test/preguntas-admin.test.js",
+      "summary": "Builds a quiz question fixture with configurable prompt, options, and correct choice.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        59,
+        74
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/test/progreso-porcentaje.test.js",
+      "type": "file",
+      "name": "progreso-porcentaje.test.js",
+      "filePath": "api/test/progreso-porcentaje.test.js",
+      "summary": "Tests computation and serialization of enrollment completion and progress percentages.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:api/test/progreso-porcentaje.test.js:cursoFalso",
+      "type": "function",
+      "name": "cursoFalso",
+      "filePath": "api/test/progreso-porcentaje.test.js",
+      "summary": "Builds a course fixture with test defaults and scenario-specific overrides.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        21,
+        37
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/progreso-porcentaje.test.js:inscripcionFalsa",
+      "type": "function",
+      "name": "inscripcionFalsa",
+      "filePath": "api/test/progreso-porcentaje.test.js",
+      "summary": "Builds an enrollment fixture for model stubs and progress tests.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        39,
+        59
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/test/progreso.test.js",
+      "type": "file",
+      "name": "progreso.test.js",
+      "filePath": "api/test/progreso.test.js",
+      "summary": "Checks recording content lesson completion and the enrollment and sequencing safeguards around progress writes.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:api/test/progreso.test.js:leccionFalsa",
+      "type": "function",
+      "name": "leccionFalsa",
+      "filePath": "api/test/progreso.test.js",
+      "summary": "Builds a lesson fixture with scenario-specific type, ordering, or quiz overrides.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        37,
+        49
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/progreso.test.js:progresoFalso",
+      "type": "function",
+      "name": "progresoFalso",
+      "filePath": "api/test/progreso.test.js",
+      "summary": "Builds a lesson-progress fixture with configurable completion and quiz values.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        61,
+        77
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/test/temario-estudiante.test.js",
+      "type": "file",
+      "name": "temario-estudiante.test.js",
+      "filePath": "api/test/temario-estudiante.test.js",
+      "summary": "Exercises the enrolled student outline and its lesson and quiz progression states.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:api/test/temario-estudiante.test.js:cursoFalso",
+      "type": "function",
+      "name": "cursoFalso",
+      "filePath": "api/test/temario-estudiante.test.js",
+      "summary": "Builds a course fixture with test defaults and scenario-specific overrides.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        20,
+        35
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/temario-estudiante.test.js:inscripcionFalsa",
+      "type": "function",
+      "name": "inscripcionFalsa",
+      "filePath": "api/test/temario-estudiante.test.js",
+      "summary": "Builds an enrollment fixture for model stubs and progress tests.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        37,
+        49
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/temario-estudiante.test.js:leccionFalsa",
+      "type": "function",
+      "name": "leccionFalsa",
+      "filePath": "api/test/temario-estudiante.test.js",
+      "summary": "Builds a lesson fixture with scenario-specific type, ordering, or quiz overrides.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        51,
+        66
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/utils/errors.js",
+      "type": "file",
+      "name": "errors.js",
+      "filePath": "api/utils/errors.js",
+      "summary": "Defines the application error class used to pass public error codes, HTTP status, and details to Express.",
+      "tags": [
+        "api",
+        "utility",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:api/utils/errors.js:AppError",
+      "type": "class",
+      "name": "AppError",
+      "filePath": "api/utils/errors.js",
+      "summary": "Represents a known application failure with HTTP status, machine-readable code, and details.",
+      "tags": [
+        "api",
+        "utility",
+        "validation"
+      ],
+      "lineRange": [
+        1,
+        13
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/utils/jwt.js",
+      "type": "file",
+      "name": "jwt.js",
+      "filePath": "api/utils/jwt.js",
+      "summary": "Signs access tokens and verifies their claims using the API authentication configuration.",
+      "tags": [
+        "api",
+        "utility",
+        "authentication"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/utils/jwt.js:signAccessToken",
+      "type": "function",
+      "name": "signAccessToken",
+      "filePath": "api/utils/jwt.js",
+      "summary": "Signs an expiring JWT for a user identity and role.",
+      "tags": [
+        "api",
+        "utility",
+        "authentication"
+      ],
+      "lineRange": [
+        8,
+        19
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/utils/jwt.js:verifyAccessToken",
+      "type": "function",
+      "name": "verifyAccessToken",
+      "filePath": "api/utils/jwt.js",
+      "summary": "Verifies the signature and configured claims of the supplied access token.",
+      "tags": [
+        "api",
+        "utility",
+        "authentication"
+      ],
+      "lineRange": [
+        21,
+        31
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/utils/portadaFiles.js",
+      "type": "file",
+      "name": "portadaFiles.js",
+      "filePath": "api/utils/portadaFiles.js",
+      "summary": "Resolves local course-cover paths and deletes files managed by the uploads subsystem.",
+      "tags": [
+        "api",
+        "utility",
+        "uploads"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/utils/portadaFiles.js:rutaPortadaLocal",
+      "type": "function",
+      "name": "rutaPortadaLocal",
+      "filePath": "api/utils/portadaFiles.js",
+      "summary": "Resolves a stored cover reference to a managed local uploads path.",
+      "tags": [
+        "api",
+        "utility",
+        "uploads"
+      ],
+      "lineRange": [
+        5,
+        16
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/utils/portadaFiles.js:borrarArchivoPortada",
+      "type": "function",
+      "name": "borrarArchivoPortada",
+      "filePath": "api/utils/portadaFiles.js",
+      "summary": "Removes a cover file when the reference resolves to a managed uploads path.",
+      "tags": [
+        "api",
+        "utility",
+        "uploads"
+      ],
+      "lineRange": [
+        18,
+        24
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/test/alias-endpoints.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/test/analiticas-curso.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/utils/errors.js",
+      "target": "file:api/test/auth.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/test/auth.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/test/cuestionario-estudiante.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/utils/errors.js",
+      "target": "file:api/test/error-handler.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/test/estudiantes-curso.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/test/inscripciones.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/test/intentos.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/test/lecciones-acceso.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/test/lecciones-admin.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/test/panel-metricas.test.js",
+      "target": "file:api/app.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/panel-metricas.test.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/panel-metricas.test.js",
+      "target": "file:api/services/metrica.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/panel-metricas.test.js",
+      "target": "file:api/utils/jwt.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/test/panel-metricas.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/test/panel-metricas.test.js",
+      "target": "function:api/test/panel-metricas.test.js:leccionFalsa",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/panel-metricas.test.js",
+      "target": "function:api/test/panel-metricas.test.js:simularDatos",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/portada.test.js",
+      "target": "file:api/app.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/portada.test.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/portada.test.js",
+      "target": "file:api/services/portada.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/portada.test.js",
+      "target": "file:api/utils/jwt.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/test/portada.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/test/portada.test.js",
+      "target": "function:api/test/portada.test.js:cursoFalso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/preguntas-admin.test.js",
+      "target": "file:api/app.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/preguntas-admin.test.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/preguntas-admin.test.js",
+      "target": "file:api/schemas/pregunta.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/preguntas-admin.test.js",
+      "target": "file:api/services/curso.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/preguntas-admin.test.js",
+      "target": "file:api/services/leccion.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/preguntas-admin.test.js",
+      "target": "file:api/services/pregunta.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/preguntas-admin.test.js",
+      "target": "file:api/utils/jwt.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/test/preguntas-admin.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/test/preguntas-admin.test.js",
+      "target": "function:api/test/preguntas-admin.test.js:cursoFalso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/preguntas-admin.test.js",
+      "target": "function:api/test/preguntas-admin.test.js:leccionFalsa",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/preguntas-admin.test.js",
+      "target": "function:api/test/preguntas-admin.test.js:preguntaFalsa",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/progreso-porcentaje.test.js",
+      "target": "file:api/app.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/progreso-porcentaje.test.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/progreso-porcentaje.test.js",
+      "target": "file:api/services/inscripcion.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/progreso-porcentaje.test.js",
+      "target": "file:api/services/progreso.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/progreso-porcentaje.test.js",
+      "target": "file:api/utils/jwt.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/test/progreso-porcentaje.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/test/progreso-porcentaje.test.js",
+      "target": "function:api/test/progreso-porcentaje.test.js:cursoFalso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/progreso-porcentaje.test.js",
+      "target": "function:api/test/progreso-porcentaje.test.js:inscripcionFalsa",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:api/test/progreso-porcentaje.test.js:inscripcionFalsa",
+      "target": "function:api/test/progreso-porcentaje.test.js:cursoFalso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/test/progreso.test.js",
+      "target": "file:api/app.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/progreso.test.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/progreso.test.js",
+      "target": "file:api/services/progreso.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/progreso.test.js",
+      "target": "file:api/utils/jwt.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/test/progreso.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/test/progreso.test.js",
+      "target": "function:api/test/progreso.test.js:leccionFalsa",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/progreso.test.js",
+      "target": "function:api/test/progreso.test.js:progresoFalso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/temario-estudiante.test.js",
+      "target": "file:api/app.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/temario-estudiante.test.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/temario-estudiante.test.js",
+      "target": "file:api/services/inscripcion.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/temario-estudiante.test.js",
+      "target": "file:api/utils/jwt.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/test/temario-estudiante.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/test/temario-estudiante.test.js",
+      "target": "function:api/test/temario-estudiante.test.js:cursoFalso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/temario-estudiante.test.js",
+      "target": "function:api/test/temario-estudiante.test.js:inscripcionFalsa",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/temario-estudiante.test.js",
+      "target": "function:api/test/temario-estudiante.test.js:leccionFalsa",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/utils/errors.js",
+      "target": "class:api/utils/errors.js:AppError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/utils/errors.js",
+      "target": "class:api/utils/errors.js:AppError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/config/env.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "file:api/utils/errors.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "function:api/utils/jwt.js:signAccessToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "function:api/utils/jwt.js:signAccessToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "function:api/utils/jwt.js:verifyAccessToken",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/utils/jwt.js",
+      "target": "function:api/utils/jwt.js:verifyAccessToken",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/utils/portadaFiles.js",
+      "target": "file:api/config/uploads.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/utils/portadaFiles.js",
+      "target": "function:api/utils/portadaFiles.js:rutaPortadaLocal",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/utils/portadaFiles.js",
+      "target": "function:api/utils/portadaFiles.js:rutaPortadaLocal",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/utils/portadaFiles.js",
+      "target": "function:api/utils/portadaFiles.js:borrarArchivoPortada",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/utils/portadaFiles.js",
+      "target": "function:api/utils/portadaFiles.js:borrarArchivoPortada",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/utils/portadaFiles.js:borrarArchivoPortada",
+      "target": "function:api/utils/portadaFiles.js:rutaPortadaLocal",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

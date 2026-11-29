@@ -1,0 +1,1036 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 19,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 19,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 19,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "api/config/database.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 28,
+      "nonEmptyLines": 27,
+      "exports": [
+        {
+          "name": "sequelize",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/config/env.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 54,
+      "nonEmptyLines": 47,
+      "exports": [
+        {
+          "name": "env",
+          "line": 50,
+          "isDefault": false
+        },
+        {
+          "name": "corsOrigins",
+          "line": 52,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/config/umzug.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 27,
+      "functions": [
+        {
+          "name": "resolveGlob",
+          "startLine": 5,
+          "endLine": 8,
+          "params": [
+            "directory"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "migrator",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "seeder",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "resolveGlob",
+          "callee": "fileURLToPath(new URL(`../${directory}/*.js`, import.meta.url))\r\n    .replaceAll",
+          "lineNumber": 6
+        },
+        {
+          "caller": "resolveGlob",
+          "callee": "fileURLToPath",
+          "lineNumber": 6
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/index.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 37,
+      "nonEmptyLines": 30,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 5,
+          "endLine": 31,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "sequelize.authenticate",
+          "lineNumber": 6
+        },
+        {
+          "caller": "main",
+          "callee": "console.log",
+          "lineNumber": 7
+        },
+        {
+          "caller": "main",
+          "callee": "app.listen",
+          "lineNumber": 9
+        },
+        {
+          "caller": "main",
+          "callee": "server.once",
+          "lineNumber": 11
+        },
+        {
+          "caller": "main",
+          "callee": "console.log",
+          "lineNumber": 12
+        },
+        {
+          "caller": "main",
+          "callee": "server.address",
+          "lineNumber": 12
+        },
+        {
+          "caller": "main",
+          "callee": "server.once",
+          "lineNumber": 15
+        },
+        {
+          "caller": "main",
+          "callee": "console.error",
+          "lineNumber": 16
+        },
+        {
+          "caller": "main",
+          "callee": "sequelize.close().catch",
+          "lineNumber": 17
+        },
+        {
+          "caller": "main",
+          "callee": "sequelize.close",
+          "lineNumber": 17
+        },
+        {
+          "caller": "shutdown",
+          "callee": "console.log",
+          "lineNumber": 22
+        },
+        {
+          "caller": "shutdown",
+          "callee": "server.close",
+          "lineNumber": 23
+        },
+        {
+          "caller": "shutdown",
+          "callee": "sequelize.close",
+          "lineNumber": 24
+        },
+        {
+          "caller": "shutdown",
+          "callee": "process.exit",
+          "lineNumber": 25
+        },
+        {
+          "caller": "main",
+          "callee": "process.once",
+          "lineNumber": 29
+        },
+        {
+          "caller": "main",
+          "callee": "shutdown",
+          "lineNumber": 29
+        },
+        {
+          "caller": "main",
+          "callee": "process.once",
+          "lineNumber": 30
+        },
+        {
+          "caller": "main",
+          "callee": "shutdown",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/models/curso.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 75,
+      "nonEmptyLines": 74,
+      "exports": [
+        {
+          "name": "Curso",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "set",
+          "callee": "this.setDataValue",
+          "lineNumber": 39
+        },
+        {
+          "caller": "set",
+          "callee": "String(value).trim",
+          "lineNumber": 39
+        },
+        {
+          "caller": "set",
+          "callee": "String",
+          "lineNumber": 39
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/models/inscripcion.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 41,
+      "exports": [
+        {
+          "name": "Inscripcion",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/models/leccion.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 72,
+      "nonEmptyLines": 70,
+      "exports": [
+        {
+          "name": "Leccion",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/models/pregunta.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 58,
+      "nonEmptyLines": 54,
+      "exports": [
+        {
+          "name": "Pregunta",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "opcionesValidas",
+          "callee": "Array.isArray",
+          "lineNumber": 42
+        },
+        {
+          "caller": "opcionesValidas",
+          "callee": "opciones.some",
+          "lineNumber": 46
+        },
+        {
+          "caller": "opcionesValidas",
+          "callee": "opcion.trim",
+          "lineNumber": 46
+        },
+        {
+          "caller": "opcionesValidas",
+          "callee": "Number.isInteger",
+          "lineNumber": 50
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/models/progreso.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 62,
+      "nonEmptyLines": 61,
+      "exports": [
+        {
+          "name": "Progreso",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/models/usuario.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 60,
+      "nonEmptyLines": 59,
+      "exports": [
+        {
+          "name": "Usuario",
+          "line": 4,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "set",
+          "callee": "this.setDataValue",
+          "lineNumber": 28
+        },
+        {
+          "caller": "set",
+          "callee": "String(value).trim().toLowerCase",
+          "lineNumber": 28
+        },
+        {
+          "caller": "set",
+          "callee": "String(value).trim",
+          "lineNumber": 28
+        },
+        {
+          "caller": "set",
+          "callee": "String",
+          "lineNumber": 28
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/scripts/docker-start.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 17,
+      "functions": [
+        {
+          "name": "prepararBaseDeDatos",
+          "startLine": 4,
+          "endLine": 12,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "prepararBaseDeDatos",
+          "callee": "sequelize.authenticate",
+          "lineNumber": 5
+        },
+        {
+          "caller": "prepararBaseDeDatos",
+          "callee": "migrator.up",
+          "lineNumber": 7
+        },
+        {
+          "caller": "prepararBaseDeDatos",
+          "callee": "console.log",
+          "lineNumber": 8
+        },
+        {
+          "caller": "prepararBaseDeDatos",
+          "callee": "seeder.up",
+          "lineNumber": 10
+        },
+        {
+          "caller": "prepararBaseDeDatos",
+          "callee": "console.log",
+          "lineNumber": 11
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/scripts/migrate.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 18,
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/scripts/seed.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 12,
+      "nonEmptyLines": 11,
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/seeders/20261125000000-demo-data.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 432,
+      "nonEmptyLines": 406,
+      "functions": [
+        {
+          "name": "eliminarDatosDemo",
+          "startLine": 277,
+          "endLine": 352,
+          "params": [
+            "transaction"
+          ]
+        },
+        {
+          "name": "crearUsuariosDemo",
+          "startLine": 354,
+          "endLine": 368,
+          "params": [
+            "transaction"
+          ]
+        },
+        {
+          "name": "crearCursoDemo",
+          "startLine": 370,
+          "endLine": 410,
+          "params": [
+            "datos",
+            "instructor",
+            "transaction"
+          ]
+        },
+        {
+          "name": "up",
+          "startLine": 412,
+          "endLine": 426,
+          "params": []
+        },
+        {
+          "name": "down",
+          "startLine": 428,
+          "endLine": 432,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "crearCursoDemo",
+          "line": 370,
+          "isDefault": false
+        },
+        {
+          "name": "up",
+          "line": 412,
+          "isDefault": false
+        },
+        {
+          "name": "down",
+          "line": 428,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "usuariosDemo.map",
+          "lineNumber": 280
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "cursosDemo.map",
+          "lineNumber": 284
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "Usuario.findAll",
+          "lineNumber": 287
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "usuarios.map",
+          "lineNumber": 292
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "Number",
+          "lineNumber": 292
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "filtrosCurso.push",
+          "lineNumber": 296
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "Curso.findAll",
+          "lineNumber": 299
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "cursos.map",
+          "lineNumber": 304
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "Number",
+          "lineNumber": 304
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "filtrosInscripcion.push",
+          "lineNumber": 308
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "filtrosInscripcion.push",
+          "lineNumber": 312
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "Inscripcion.findAll",
+          "lineNumber": 316
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "inscripciones.map",
+          "lineNumber": 321
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "Number",
+          "lineNumber": 322
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "Progreso.destroy",
+          "lineNumber": 328
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "Inscripcion.destroy",
+          "lineNumber": 332
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "Curso.destroy",
+          "lineNumber": 340
+        },
+        {
+          "caller": "eliminarDatosDemo",
+          "callee": "Usuario.destroy",
+          "lineNumber": 347
+        },
+        {
+          "caller": "crearUsuariosDemo",
+          "callee": "hashPassword",
+          "lineNumber": 355
+        },
+        {
+          "caller": "crearUsuariosDemo",
+          "callee": "Usuario.findOrCreate",
+          "lineNumber": 359
+        },
+        {
+          "caller": "crearUsuariosDemo",
+          "callee": "usuarios.set",
+          "lineNumber": 364
+        },
+        {
+          "caller": "crearCursoDemo",
+          "callee": "Curso.create",
+          "lineNumber": 371
+        },
+        {
+          "caller": "crearCursoDemo",
+          "callee": "datos.lecciones.entries",
+          "lineNumber": 384
+        },
+        {
+          "caller": "crearCursoDemo",
+          "callee": "Leccion.create",
+          "lineNumber": 385
+        },
+        {
+          "caller": "crearCursoDemo",
+          "callee": "Pregunta.create",
+          "lineNumber": 399
+        },
+        {
+          "caller": "up",
+          "callee": "sequelize.transaction",
+          "lineNumber": 413
+        },
+        {
+          "caller": "up",
+          "callee": "eliminarDatosDemo",
+          "lineNumber": 414
+        },
+        {
+          "caller": "up",
+          "callee": "crearUsuariosDemo",
+          "lineNumber": 415
+        },
+        {
+          "caller": "up",
+          "callee": "usuarios.get",
+          "lineNumber": 418
+        },
+        {
+          "caller": "up",
+          "callee": "crearCursoDemo",
+          "lineNumber": 419
+        },
+        {
+          "caller": "up",
+          "callee": "console.log",
+          "lineNumber": 423
+        },
+        {
+          "caller": "down",
+          "callee": "sequelize.transaction",
+          "lineNumber": 429
+        },
+        {
+          "caller": "down",
+          "callee": "eliminarDatosDemo",
+          "lineNumber": 430
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 3,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/seeders/20261128000000-cursos-extra-demo.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 180,
+      "nonEmptyLines": 175,
+      "functions": [
+        {
+          "name": "prepararCurso",
+          "startLine": 143,
+          "endLine": 160,
+          "params": []
+        },
+        {
+          "name": "up",
+          "startLine": 162,
+          "endLine": 180,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "up",
+          "line": 162,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "prepararCurso",
+          "callee": "lecciones.map",
+          "lineNumber": 149
+        },
+        {
+          "caller": "prepararCurso",
+          "callee": "preguntas.map",
+          "lineNumber": 154
+        },
+        {
+          "caller": "up",
+          "callee": "sequelize.transaction",
+          "lineNumber": 163
+        },
+        {
+          "caller": "up",
+          "callee": "Usuario.findOne",
+          "lineNumber": 166
+        },
+        {
+          "caller": "up",
+          "callee": "instructores.set",
+          "lineNumber": 168
+        },
+        {
+          "caller": "up",
+          "callee": "instructores.get",
+          "lineNumber": 172
+        },
+        {
+          "caller": "up",
+          "callee": "Curso.findOne",
+          "lineNumber": 173
+        },
+        {
+          "caller": "up",
+          "callee": "crearCursoDemo",
+          "lineNumber": 177
+        },
+        {
+          "caller": "up",
+          "callee": "prepararCurso",
+          "lineNumber": 177
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/services/auth.service.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 47,
+      "nonEmptyLines": 39,
+      "functions": [
+        {
+          "name": "registrarUsuario",
+          "startLine": 7,
+          "endLine": 28,
+          "params": []
+        },
+        {
+          "name": "iniciarSesion",
+          "startLine": 30,
+          "endLine": 47,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "registrarUsuario",
+          "line": 7,
+          "isDefault": false
+        },
+        {
+          "name": "iniciarSesion",
+          "line": 30,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "registrarUsuario",
+          "callee": "Usuario.findOne",
+          "lineNumber": 8
+        },
+        {
+          "caller": "registrarUsuario",
+          "callee": "Usuario.create",
+          "lineNumber": 17
+        },
+        {
+          "caller": "registrarUsuario",
+          "callee": "hashPassword",
+          "lineNumber": 21
+        },
+        {
+          "caller": "registrarUsuario",
+          "callee": "toPublicUsuario",
+          "lineNumber": 25
+        },
+        {
+          "caller": "registrarUsuario",
+          "callee": "signAccessToken",
+          "lineNumber": 26
+        },
+        {
+          "caller": "iniciarSesion",
+          "callee": "Usuario.scope('withPassword').findOne",
+          "lineNumber": 31
+        },
+        {
+          "caller": "iniciarSesion",
+          "callee": "Usuario.scope",
+          "lineNumber": 31
+        },
+        {
+          "caller": "iniciarSesion",
+          "callee": "verifyPassword",
+          "lineNumber": 36
+        },
+        {
+          "caller": "iniciarSesion",
+          "callee": "toPublicUsuario",
+          "lineNumber": 44
+        },
+        {
+          "caller": "iniciarSesion",
+          "callee": "signAccessToken",
+          "lineNumber": 45
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/services/usuario.service.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 36,
+      "nonEmptyLines": 27,
+      "functions": [
+        {
+          "name": "toPublicUsuario",
+          "startLine": 5,
+          "endLine": 9,
+          "params": [
+            "usuario"
+          ]
+        },
+        {
+          "name": "actualizarPerfil",
+          "startLine": 11,
+          "endLine": 36,
+          "params": [
+            "usuario",
+            "cambios"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "toPublicUsuario",
+          "line": 5,
+          "isDefault": false
+        },
+        {
+          "name": "actualizarPerfil",
+          "line": 11,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "toPublicUsuario",
+          "callee": "usuario.get",
+          "lineNumber": 6
+        },
+        {
+          "caller": "actualizarPerfil",
+          "callee": "Usuario.findOne",
+          "lineNumber": 13
+        },
+        {
+          "caller": "actualizarPerfil",
+          "callee": "hashPassword",
+          "lineNumber": 30
+        },
+        {
+          "caller": "actualizarPerfil",
+          "callee": "usuario.save",
+          "lineNumber": 33
+        },
+        {
+          "caller": "actualizarPerfil",
+          "callee": "toPublicUsuario",
+          "lineNumber": 35
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/test/usuario-service.test.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 164,
+      "nonEmptyLines": 138,
+      "functions": [
+        {
+          "name": "usuarioFalso",
+          "startLine": 9,
+          "endLine": 31,
+          "params": []
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/utils/password.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 10,
+      "nonEmptyLines": 8,
+      "functions": [
+        {
+          "name": "hashPassword",
+          "startLine": 4,
+          "endLine": 6,
+          "params": [
+            "password"
+          ]
+        },
+        {
+          "name": "verifyPassword",
+          "startLine": 8,
+          "endLine": 10,
+          "params": [
+            "password",
+            "passwordHash"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "hashPassword",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "verifyPassword",
+          "line": 8,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "hashPassword",
+          "callee": "bcrypt.hash",
+          "lineNumber": 5
+        },
+        {
+          "caller": "verifyPassword",
+          "callee": "bcrypt.compare",
+          "lineNumber": 9
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,2302 @@
+{
+  "nodes": [
+    {
+      "id": "file:api/services/metrica.service.js",
+      "type": "file",
+      "name": "metrica.service.js",
+      "filePath": "api/services/metrica.service.js",
+      "summary": "Aggregates course enrollments, lessons, and student progress into instructor metrics, completion funnels, and quiz analytics.",
+      "tags": [
+        "api",
+        "service",
+        "analytics"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:api/services/metrica.service.js:agruparPor",
+      "type": "function",
+      "name": "agruparPor",
+      "filePath": "api/services/metrica.service.js",
+      "summary": "Groups domain records by a caller-selected key for aggregate calculations.",
+      "tags": [
+        "api",
+        "service",
+        "analytics"
+      ],
+      "lineRange": [
+        33,
+        47
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/metrica.service.js:calcularLeccionMayorDesercion",
+      "type": "function",
+      "name": "calcularLeccionMayorDesercion",
+      "filePath": "api/services/metrica.service.js",
+      "summary": "Finds the lesson with the largest learning drop-off from enrollment and completion data.",
+      "tags": [
+        "api",
+        "service",
+        "analytics"
+      ],
+      "lineRange": [
+        61,
+        85
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/metrica.service.js:calcularMetricaCurso",
+      "type": "function",
+      "name": "calcularMetricaCurso",
+      "filePath": "api/services/metrica.service.js",
+      "summary": "Computes enrollment, completion, and learning metrics for one course.",
+      "tags": [
+        "api",
+        "service",
+        "analytics"
+      ],
+      "lineRange": [
+        87,
+        171
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/services/metrica.service.js:construirResumen",
+      "type": "function",
+      "name": "construirResumen",
+      "filePath": "api/services/metrica.service.js",
+      "summary": "Builds a combined overview from instructor course metrics.",
+      "tags": [
+        "api",
+        "service",
+        "analytics"
+      ],
+      "lineRange": [
+        173,
+        198
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/metrica.service.js:construirEmbudo",
+      "type": "function",
+      "name": "construirEmbudo",
+      "filePath": "api/services/metrica.service.js",
+      "summary": "Builds a lesson-by-lesson funnel from students reaching and completing steps.",
+      "tags": [
+        "api",
+        "service",
+        "analytics"
+      ],
+      "lineRange": [
+        215,
+        231
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/metrica.service.js:construirDistribucionProgreso",
+      "type": "function",
+      "name": "construirDistribucionProgreso",
+      "filePath": "api/services/metrica.service.js",
+      "summary": "Groups students by course completion level.",
+      "tags": [
+        "api",
+        "service",
+        "analytics"
+      ],
+      "lineRange": [
+        233,
+        242
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/metrica.service.js:construirDesempenoCuestionario",
+      "type": "function",
+      "name": "construirDesempenoCuestionario",
+      "filePath": "api/services/metrica.service.js",
+      "summary": "Builds course quiz performance statistics from attempt and score records.",
+      "tags": [
+        "api",
+        "service",
+        "analytics"
+      ],
+      "lineRange": [
+        244,
+        300
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/services/metrica.service.js:calcularAnaliticasDeCurso",
+      "type": "function",
+      "name": "calcularAnaliticasDeCurso",
+      "filePath": "api/services/metrica.service.js",
+      "summary": "Combines progress, funnel, quiz performance, and course metrics into the analytics result.",
+      "tags": [
+        "api",
+        "service",
+        "analytics"
+      ],
+      "lineRange": [
+        302,
+        435
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/services/metrica.service.js:toMetricaPublica",
+      "type": "function",
+      "name": "toMetricaPublica",
+      "filePath": "api/services/metrica.service.js",
+      "summary": "Serializes the public portion of a computed instructor course metric.",
+      "tags": [
+        "api",
+        "service",
+        "analytics"
+      ],
+      "lineRange": [
+        437,
+        446
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/metrica.service.js:obtenerMetricasCursos",
+      "type": "function",
+      "name": "obtenerMetricasCursos",
+      "filePath": "api/services/metrica.service.js",
+      "summary": "Loads instructor-owned courses and combines their metrics into a dashboard result.",
+      "tags": [
+        "api",
+        "service",
+        "analytics"
+      ],
+      "lineRange": [
+        448,
+        458
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/metrica.service.js:calcularMetricasDeCursos",
+      "type": "function",
+      "name": "calcularMetricasDeCursos",
+      "filePath": "api/services/metrica.service.js",
+      "summary": "Loads the data for several courses and groups it before calculating per-course metrics.",
+      "tags": [
+        "api",
+        "service",
+        "analytics"
+      ],
+      "lineRange": [
+        460,
+        520
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/services/metrica.service.js:obtenerMetricaCurso",
+      "type": "function",
+      "name": "obtenerMetricaCurso",
+      "filePath": "api/services/metrica.service.js",
+      "summary": "Verifies ownership and returns summary metrics for the requested course.",
+      "tags": [
+        "api",
+        "service",
+        "analytics"
+      ],
+      "lineRange": [
+        523,
+        534
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/metrica.service.js:obtenerAnaliticasCurso",
+      "type": "function",
+      "name": "obtenerAnaliticasCurso",
+      "filePath": "api/services/metrica.service.js",
+      "summary": "Verifies ownership and loads detailed analytics for the requested course.",
+      "tags": [
+        "api",
+        "service",
+        "analytics"
+      ],
+      "lineRange": [
+        536,
+        575
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/services/portada.service.js",
+      "type": "file",
+      "name": "portada.service.js",
+      "filePath": "api/services/portada.service.js",
+      "summary": "Validates uploaded course cover bytes, checks course ownership, and coordinates local file and model updates during cover replacement or removal.",
+      "tags": [
+        "api",
+        "service",
+        "uploads"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/services/portada.service.js:detectarFormatoImagen",
+      "type": "function",
+      "name": "detectarFormatoImagen",
+      "filePath": "api/services/portada.service.js",
+      "summary": "Identifies a supported image format from file signature bytes.",
+      "tags": [
+        "api",
+        "service",
+        "uploads"
+      ],
+      "lineRange": [
+        29,
+        46
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/portada.service.js:validarFormatoPortada",
+      "type": "function",
+      "name": "validarFormatoPortada",
+      "filePath": "api/services/portada.service.js",
+      "summary": "Rejects an upload that does not match a supported cover image format.",
+      "tags": [
+        "api",
+        "service",
+        "uploads"
+      ],
+      "lineRange": [
+        48,
+        59
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/portada.service.js:guardarPortadaPropia",
+      "type": "function",
+      "name": "guardarPortadaPropia",
+      "filePath": "api/services/portada.service.js",
+      "summary": "Stores and associates a new cover after verifying that the instructor owns the course.",
+      "tags": [
+        "api",
+        "service",
+        "uploads"
+      ],
+      "lineRange": [
+        61,
+        97
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/portada.service.js:eliminarPortadaPropia",
+      "type": "function",
+      "name": "eliminarPortadaPropia",
+      "filePath": "api/services/portada.service.js",
+      "summary": "Clears an owned course’s cover and removes its managed local file.",
+      "tags": [
+        "api",
+        "service",
+        "uploads"
+      ],
+      "lineRange": [
+        99,
+        120
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/services/pregunta.service.js",
+      "type": "file",
+      "name": "pregunta.service.js",
+      "filePath": "api/services/pregunta.service.js",
+      "summary": "Manages instructor-owned quiz questions and produces public student and instructor-specific question representations.",
+      "tags": [
+        "api",
+        "service",
+        "quiz"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/services/pregunta.service.js:toPreguntaDetalle",
+      "type": "function",
+      "name": "toPreguntaDetalle",
+      "filePath": "api/services/pregunta.service.js",
+      "summary": "Serializes the complete quiz question record for the instructor view.",
+      "tags": [
+        "api",
+        "service",
+        "quiz"
+      ],
+      "lineRange": [
+        5,
+        25
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/pregunta.service.js:toPreguntaEstudiante",
+      "type": "function",
+      "name": "toPreguntaEstudiante",
+      "filePath": "api/services/pregunta.service.js",
+      "summary": "Serializes a student-visible quiz question without its correct answer.",
+      "tags": [
+        "api",
+        "service",
+        "quiz"
+      ],
+      "lineRange": [
+        27,
+        46
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/pregunta.service.js:obtenerLeccionPropia",
+      "type": "function",
+      "name": "obtenerLeccionPropia",
+      "filePath": "api/services/pregunta.service.js",
+      "summary": "Finds the lesson and verifies the instructor owns the containing course.",
+      "tags": [
+        "api",
+        "service",
+        "quiz"
+      ],
+      "lineRange": [
+        48,
+        59
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/pregunta.service.js:obtenerPreguntaPropia",
+      "type": "function",
+      "name": "obtenerPreguntaPropia",
+      "filePath": "api/services/pregunta.service.js",
+      "summary": "Finds the question and verifies the instructor owns its lesson and course.",
+      "tags": [
+        "api",
+        "service",
+        "quiz"
+      ],
+      "lineRange": [
+        61,
+        78
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/pregunta.service.js:crearPreguntaPropia",
+      "type": "function",
+      "name": "crearPreguntaPropia",
+      "filePath": "api/services/pregunta.service.js",
+      "summary": "Adds a question to an instructor-owned quiz lesson.",
+      "tags": [
+        "api",
+        "service",
+        "quiz"
+      ],
+      "lineRange": [
+        90,
+        102
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/pregunta.service.js:actualizarPreguntaPropia",
+      "type": "function",
+      "name": "actualizarPreguntaPropia",
+      "filePath": "api/services/pregunta.service.js",
+      "summary": "Updates a quiz question after validating course ownership.",
+      "tags": [
+        "api",
+        "service",
+        "quiz"
+      ],
+      "lineRange": [
+        104,
+        114
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/pregunta.service.js:eliminarPreguntaPropia",
+      "type": "function",
+      "name": "eliminarPreguntaPropia",
+      "filePath": "api/services/pregunta.service.js",
+      "summary": "Deletes an instructor-owned quiz question.",
+      "tags": [
+        "api",
+        "service",
+        "quiz"
+      ],
+      "lineRange": [
+        116,
+        120
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/services/progreso.service.js",
+      "type": "file",
+      "name": "progreso.service.js",
+      "filePath": "api/services/progreso.service.js",
+      "summary": "Calculates completed lessons and course progress, enforces sequential unlocking, and records lesson completion transactionally.",
+      "tags": [
+        "api",
+        "service",
+        "progress"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/services/progreso.service.js:toProgreso",
+      "type": "function",
+      "name": "toProgreso",
+      "filePath": "api/services/progreso.service.js",
+      "summary": "Serializes a lesson-progress record for an API response.",
+      "tags": [
+        "api",
+        "service",
+        "progress"
+      ],
+      "lineRange": [
+        9,
+        29
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/progreso.service.js:leccionAprobada",
+      "type": "function",
+      "name": "leccionAprobada",
+      "filePath": "api/services/progreso.service.js",
+      "summary": "Determines lesson completion from saved progress or the quiz pass threshold.",
+      "tags": [
+        "api",
+        "service",
+        "progress"
+      ],
+      "lineRange": [
+        31,
+        43
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/progreso.service.js:calcularAvanceCurso",
+      "type": "function",
+      "name": "calcularAvanceCurso",
+      "filePath": "api/services/progreso.service.js",
+      "summary": "Computes course progress from completed content and passed quiz lessons.",
+      "tags": [
+        "api",
+        "service",
+        "progress"
+      ],
+      "lineRange": [
+        45,
+        69
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/progreso.service.js:asegurarLeccionDesbloqueada",
+      "type": "function",
+      "name": "asegurarLeccionDesbloqueada",
+      "filePath": "api/services/progreso.service.js",
+      "summary": "Checks whether the prior lesson has been completed before allowing progress.",
+      "tags": [
+        "api",
+        "service",
+        "progress"
+      ],
+      "lineRange": [
+        71,
+        106
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/progreso.service.js:marcarLeccionContenidoCompletada",
+      "type": "function",
+      "name": "marcarLeccionContenidoCompletada",
+      "filePath": "api/services/progreso.service.js",
+      "summary": "Persists content completion transactionally after validating enrollment and lesson sequence.",
+      "tags": [
+        "api",
+        "service",
+        "progress"
+      ],
+      "lineRange": [
+        108,
+        142
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/test/alias-endpoints.test.js",
+      "type": "file",
+      "name": "alias-endpoints.test.js",
+      "filePath": "api/test/alias-endpoints.test.js",
+      "summary": "Exercises API compatibility aliases for instructor courses, metrics, publishing, and course progress.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/test/alias-endpoints.test.js:cursoInstancia",
+      "type": "function",
+      "name": "cursoInstancia",
+      "filePath": "api/test/alias-endpoints.test.js",
+      "summary": "Builds a test course with Sequelize-like instance behavior and overrideable values.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        18,
+        35
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/alias-endpoints.test.js:leccionInstancia",
+      "type": "function",
+      "name": "leccionInstancia",
+      "filePath": "api/test/alias-endpoints.test.js",
+      "summary": "Builds a test lesson linked to a course for endpoint checks.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        37,
+        52
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/alias-endpoints.test.js:inscripcionInstancia",
+      "type": "function",
+      "name": "inscripcionInstancia",
+      "filePath": "api/test/alias-endpoints.test.js",
+      "summary": "Builds a test enrollment linked to a student and course.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        54,
+        66
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/test/analiticas-curso.test.js",
+      "type": "file",
+      "name": "analiticas-curso.test.js",
+      "filePath": "api/test/analiticas-curso.test.js",
+      "summary": "Checks how instructor analytics present completion, lesson drop-off, progress distribution, and quiz performance.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:api/test/analiticas-curso.test.js:crearDatos",
+      "type": "function",
+      "name": "crearDatos",
+      "filePath": "api/test/analiticas-curso.test.js",
+      "summary": "Builds a set of related model fixtures used by the instructor test scenario.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        25,
+        59
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/analiticas-curso.test.js:leccion",
+      "type": "function",
+      "name": "leccion",
+      "filePath": "api/test/analiticas-curso.test.js",
+      "summary": "Creates a lesson fixture for instructor analytics scenarios.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        61,
+        70
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/analiticas-curso.test.js:progreso",
+      "type": "function",
+      "name": "progreso",
+      "filePath": "api/test/analiticas-curso.test.js",
+      "summary": "Creates a progress fixture for instructor analytics scenarios.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        76,
+        85
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/test/auth.test.js",
+      "type": "file",
+      "name": "auth.test.js",
+      "filePath": "api/test/auth.test.js",
+      "summary": "Covers account registration, login, password handling, and authentication failure cases.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:api/test/avance-cuestionarios.test.js",
+      "type": "file",
+      "name": "avance-cuestionarios.test.js",
+      "filePath": "api/test/avance-cuestionarios.test.js",
+      "summary": "Verifies when a graded quiz counts as completed and allows a student to advance.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/test/avance-cuestionarios.test.js:leccionFalsa",
+      "type": "function",
+      "name": "leccionFalsa",
+      "filePath": "api/test/avance-cuestionarios.test.js",
+      "summary": "Builds a lesson fixture with scenario-specific type, ordering, or quiz overrides.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        16,
+        37
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/avance-cuestionarios.test.js:progresoFalso",
+      "type": "function",
+      "name": "progresoFalso",
+      "filePath": "api/test/avance-cuestionarios.test.js",
+      "summary": "Builds a lesson-progress fixture with configurable completion and quiz values.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        39,
+        52
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/avance-cuestionarios.test.js:prepararEscenario",
+      "type": "function",
+      "name": "prepararEscenario",
+      "filePath": "api/test/avance-cuestionarios.test.js",
+      "summary": "Sets up mocked data for checking how quiz completion affects lesson progression.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        54,
+        99
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/test/catalog.test.js",
+      "type": "file",
+      "name": "catalog.test.js",
+      "filePath": "api/test/catalog.test.js",
+      "summary": "Checks public course filtering, level selection, and pagination against the catalog query contract.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:api/test/catalog.test.js:cursoPublicoFalso",
+      "type": "function",
+      "name": "cursoPublicoFalso",
+      "filePath": "api/test/catalog.test.js",
+      "summary": "Builds a published-course fixture for testing the student-facing catalog or outline.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        100,
+        113
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/test/cuestionario-estudiante.test.js",
+      "type": "file",
+      "name": "cuestionario-estudiante.test.js",
+      "filePath": "api/test/cuestionario-estudiante.test.js",
+      "summary": "Checks that enrolled students receive quiz questions and attempt status without the answer key.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:api/test/cuestionario-estudiante.test.js:leccionFalsa",
+      "type": "function",
+      "name": "leccionFalsa",
+      "filePath": "api/test/cuestionario-estudiante.test.js",
+      "summary": "Builds a lesson fixture with scenario-specific type, ordering, or quiz overrides.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        16,
+        31
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/cuestionario-estudiante.test.js:preguntaFalsa",
+      "type": "function",
+      "name": "preguntaFalsa",
+      "filePath": "api/test/cuestionario-estudiante.test.js",
+      "summary": "Builds a quiz question fixture with configurable prompt, options, and correct choice.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        43,
+        55
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/cuestionario-estudiante.test.js:progresoFalso",
+      "type": "function",
+      "name": "progresoFalso",
+      "filePath": "api/test/cuestionario-estudiante.test.js",
+      "summary": "Builds a lesson-progress fixture with configurable completion and quiz values.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        57,
+        67
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/cuestionario-estudiante.test.js:prepararCuestionario",
+      "type": "function",
+      "name": "prepararCuestionario",
+      "filePath": "api/test/cuestionario-estudiante.test.js",
+      "summary": "Sets up model stubs for a student quiz access scenario.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        69,
+        93
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "file:api/services/curso.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "file:api/services/intento.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "file:api/services/progreso.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "function:api/services/metrica.service.js:agruparPor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "function:api/services/metrica.service.js:calcularLeccionMayorDesercion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "function:api/services/metrica.service.js:calcularMetricaCurso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "function:api/services/metrica.service.js:construirResumen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "function:api/services/metrica.service.js:construirEmbudo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "function:api/services/metrica.service.js:construirDistribucionProgreso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "function:api/services/metrica.service.js:construirDesempenoCuestionario",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "function:api/services/metrica.service.js:calcularAnaliticasDeCurso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "function:api/services/metrica.service.js:toMetricaPublica",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "function:api/services/metrica.service.js:obtenerMetricasCursos",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "function:api/services/metrica.service.js:obtenerMetricasCursos",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "function:api/services/metrica.service.js:calcularMetricasDeCursos",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "function:api/services/metrica.service.js:obtenerMetricaCurso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "function:api/services/metrica.service.js:obtenerMetricaCurso",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "function:api/services/metrica.service.js:obtenerAnaliticasCurso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "function:api/services/metrica.service.js:obtenerAnaliticasCurso",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/metrica.service.js:calcularMetricaCurso",
+      "target": "function:api/services/metrica.service.js:calcularLeccionMayorDesercion",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/metrica.service.js:calcularAnaliticasDeCurso",
+      "target": "function:api/services/metrica.service.js:calcularLeccionMayorDesercion",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/metrica.service.js:calcularAnaliticasDeCurso",
+      "target": "function:api/services/metrica.service.js:construirEmbudo",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/metrica.service.js:calcularAnaliticasDeCurso",
+      "target": "function:api/services/metrica.service.js:construirDistribucionProgreso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/metrica.service.js:calcularAnaliticasDeCurso",
+      "target": "function:api/services/metrica.service.js:construirDesempenoCuestionario",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/metrica.service.js:obtenerMetricasCursos",
+      "target": "function:api/services/metrica.service.js:calcularMetricasDeCursos",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/metrica.service.js:calcularMetricasDeCursos",
+      "target": "function:api/services/metrica.service.js:agruparPor",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/metrica.service.js:calcularMetricasDeCursos",
+      "target": "function:api/services/metrica.service.js:calcularMetricaCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/metrica.service.js:calcularMetricasDeCursos",
+      "target": "function:api/services/metrica.service.js:construirResumen",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/metrica.service.js:obtenerMetricaCurso",
+      "target": "function:api/services/metrica.service.js:calcularMetricasDeCursos",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/metrica.service.js:obtenerAnaliticasCurso",
+      "target": "function:api/services/metrica.service.js:calcularAnaliticasDeCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/metrica.service.js:obtenerAnaliticasCurso",
+      "target": "function:api/services/metrica.service.js:agruparPor",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/portada.service.js",
+      "target": "file:api/config/uploads.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/portada.service.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/portada.service.js",
+      "target": "file:api/services/curso.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/portada.service.js",
+      "target": "file:api/utils/errors.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/portada.service.js",
+      "target": "file:api/utils/portadaFiles.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/portada.service.js",
+      "target": "function:api/services/portada.service.js:detectarFormatoImagen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/portada.service.js",
+      "target": "function:api/services/portada.service.js:detectarFormatoImagen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/portada.service.js",
+      "target": "function:api/services/portada.service.js:validarFormatoPortada",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/portada.service.js",
+      "target": "function:api/services/portada.service.js:validarFormatoPortada",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/portada.service.js",
+      "target": "function:api/services/portada.service.js:guardarPortadaPropia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/portada.service.js",
+      "target": "function:api/services/portada.service.js:guardarPortadaPropia",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/portada.service.js",
+      "target": "function:api/services/portada.service.js:eliminarPortadaPropia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/portada.service.js",
+      "target": "function:api/services/portada.service.js:eliminarPortadaPropia",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/portada.service.js:validarFormatoPortada",
+      "target": "function:api/services/portada.service.js:detectarFormatoImagen",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/portada.service.js:guardarPortadaPropia",
+      "target": "function:api/services/portada.service.js:validarFormatoPortada",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "file:api/services/curso.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "file:api/utils/errors.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "function:api/services/pregunta.service.js:toPreguntaDetalle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "function:api/services/pregunta.service.js:toPreguntaDetalle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "function:api/services/pregunta.service.js:toPreguntaEstudiante",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "function:api/services/pregunta.service.js:toPreguntaEstudiante",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "function:api/services/pregunta.service.js:obtenerLeccionPropia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "function:api/services/pregunta.service.js:obtenerLeccionPropia",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "function:api/services/pregunta.service.js:obtenerPreguntaPropia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "function:api/services/pregunta.service.js:obtenerPreguntaPropia",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "function:api/services/pregunta.service.js:crearPreguntaPropia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "function:api/services/pregunta.service.js:crearPreguntaPropia",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "function:api/services/pregunta.service.js:actualizarPreguntaPropia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "function:api/services/pregunta.service.js:actualizarPreguntaPropia",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "function:api/services/pregunta.service.js:eliminarPreguntaPropia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "function:api/services/pregunta.service.js:eliminarPreguntaPropia",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/pregunta.service.js:crearPreguntaPropia",
+      "target": "function:api/services/pregunta.service.js:obtenerLeccionPropia",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/pregunta.service.js:crearPreguntaPropia",
+      "target": "function:api/services/pregunta.service.js:toPreguntaDetalle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/pregunta.service.js:actualizarPreguntaPropia",
+      "target": "function:api/services/pregunta.service.js:obtenerPreguntaPropia",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/pregunta.service.js:actualizarPreguntaPropia",
+      "target": "function:api/services/pregunta.service.js:toPreguntaDetalle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/pregunta.service.js:eliminarPreguntaPropia",
+      "target": "function:api/services/pregunta.service.js:obtenerPreguntaPropia",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/progreso.service.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/progreso.service.js",
+      "target": "file:api/services/acceso-leccion.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/progreso.service.js",
+      "target": "file:api/utils/errors.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/progreso.service.js",
+      "target": "function:api/services/progreso.service.js:toProgreso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/progreso.service.js",
+      "target": "function:api/services/progreso.service.js:toProgreso",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/progreso.service.js",
+      "target": "function:api/services/progreso.service.js:leccionAprobada",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/progreso.service.js",
+      "target": "function:api/services/progreso.service.js:leccionAprobada",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/progreso.service.js",
+      "target": "function:api/services/progreso.service.js:calcularAvanceCurso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/progreso.service.js",
+      "target": "function:api/services/progreso.service.js:calcularAvanceCurso",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/progreso.service.js",
+      "target": "function:api/services/progreso.service.js:asegurarLeccionDesbloqueada",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/progreso.service.js",
+      "target": "function:api/services/progreso.service.js:asegurarLeccionDesbloqueada",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/progreso.service.js",
+      "target": "function:api/services/progreso.service.js:marcarLeccionContenidoCompletada",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/progreso.service.js",
+      "target": "function:api/services/progreso.service.js:marcarLeccionContenidoCompletada",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/progreso.service.js:calcularAvanceCurso",
+      "target": "function:api/services/progreso.service.js:leccionAprobada",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/progreso.service.js:asegurarLeccionDesbloqueada",
+      "target": "function:api/services/progreso.service.js:leccionAprobada",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/progreso.service.js:marcarLeccionContenidoCompletada",
+      "target": "function:api/services/progreso.service.js:asegurarLeccionDesbloqueada",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/progreso.service.js:marcarLeccionContenidoCompletada",
+      "target": "function:api/services/progreso.service.js:toProgreso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/test/alias-endpoints.test.js",
+      "target": "file:api/app.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/alias-endpoints.test.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/alias-endpoints.test.js",
+      "target": "file:api/utils/jwt.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/alias-endpoints.test.js",
+      "target": "function:api/test/alias-endpoints.test.js:cursoInstancia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/alias-endpoints.test.js",
+      "target": "function:api/test/alias-endpoints.test.js:leccionInstancia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/alias-endpoints.test.js",
+      "target": "function:api/test/alias-endpoints.test.js:inscripcionInstancia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/analiticas-curso.test.js",
+      "target": "file:api/app.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/analiticas-curso.test.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/analiticas-curso.test.js",
+      "target": "file:api/services/metrica.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "file:api/test/analiticas-curso.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/test/analiticas-curso.test.js",
+      "target": "file:api/utils/jwt.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/analiticas-curso.test.js",
+      "target": "function:api/test/analiticas-curso.test.js:crearDatos",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/analiticas-curso.test.js",
+      "target": "function:api/test/analiticas-curso.test.js:leccion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/analiticas-curso.test.js",
+      "target": "function:api/test/analiticas-curso.test.js:progreso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/auth.test.js",
+      "target": "file:api/config/env.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/auth.test.js",
+      "target": "file:api/middlewares/auth.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/auth.test.js",
+      "target": "file:api/utils/errors.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/auth.test.js",
+      "target": "file:api/utils/jwt.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/auth.test.js",
+      "target": "file:api/utils/password.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/avance-cuestionarios.test.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/avance-cuestionarios.test.js",
+      "target": "file:api/services/inscripcion.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/avance-cuestionarios.test.js",
+      "target": "file:api/services/intento.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/avance-cuestionarios.test.js",
+      "target": "file:api/services/leccion.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/avance-cuestionarios.test.js",
+      "target": "function:api/test/avance-cuestionarios.test.js:leccionFalsa",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/avance-cuestionarios.test.js",
+      "target": "function:api/test/avance-cuestionarios.test.js:progresoFalso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/avance-cuestionarios.test.js",
+      "target": "function:api/test/avance-cuestionarios.test.js:prepararEscenario",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:api/test/avance-cuestionarios.test.js:prepararEscenario",
+      "target": "function:api/test/avance-cuestionarios.test.js:leccionFalsa",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/test/avance-cuestionarios.test.js:prepararEscenario",
+      "target": "function:api/test/avance-cuestionarios.test.js:progresoFalso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/test/catalog.test.js",
+      "target": "file:api/app.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/catalog.test.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/catalog.test.js",
+      "target": "file:api/schemas/curso.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/catalog.test.js",
+      "target": "file:api/services/curso.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/catalog.test.js",
+      "target": "file:api/utils/zod.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/catalog.test.js",
+      "target": "function:api/test/catalog.test.js:cursoPublicoFalso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/cuestionario-estudiante.test.js",
+      "target": "file:api/app.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/cuestionario-estudiante.test.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/cuestionario-estudiante.test.js",
+      "target": "file:api/services/leccion.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/cuestionario-estudiante.test.js",
+      "target": "file:api/services/pregunta.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "file:api/test/cuestionario-estudiante.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/test/cuestionario-estudiante.test.js",
+      "target": "file:api/utils/jwt.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/cuestionario-estudiante.test.js",
+      "target": "function:api/test/cuestionario-estudiante.test.js:leccionFalsa",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/cuestionario-estudiante.test.js",
+      "target": "function:api/test/cuestionario-estudiante.test.js:preguntaFalsa",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/cuestionario-estudiante.test.js",
+      "target": "function:api/test/cuestionario-estudiante.test.js:progresoFalso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/cuestionario-estudiante.test.js",
+      "target": "function:api/test/cuestionario-estudiante.test.js:prepararCuestionario",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:api/test/cuestionario-estudiante.test.js:prepararCuestionario",
+      "target": "function:api/test/cuestionario-estudiante.test.js:leccionFalsa",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/test/cuestionario-estudiante.test.js:prepararCuestionario",
+      "target": "function:api/test/cuestionario-estudiante.test.js:preguntaFalsa",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/metrica.service.js",
+      "target": "file:api/test/panel-metricas.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/portada.service.js",
+      "target": "file:api/test/portada.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/pregunta.service.js",
+      "target": "file:api/test/preguntas-admin.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/progreso.service.js",
+      "target": "file:api/test/progreso-porcentaje.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/progreso.service.js",
+      "target": "file:api/test/progreso.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "function:api/services/metrica.service.js:obtenerMetricaCurso",
+      "target": "function:api/services/curso.service.js:asegurarPropiedadCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/metrica.service.js:obtenerAnaliticasCurso",
+      "target": "function:api/services/curso.service.js:asegurarPropiedadCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/portada.service.js:guardarPortadaPropia",
+      "target": "function:api/services/curso.service.js:asegurarPropiedadCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/portada.service.js:eliminarPortadaPropia",
+      "target": "function:api/services/curso.service.js:asegurarPropiedadCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/pregunta.service.js:obtenerLeccionPropia",
+      "target": "function:api/services/curso.service.js:asegurarPropiedadCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/pregunta.service.js:obtenerPreguntaPropia",
+      "target": "function:api/services/curso.service.js:asegurarPropiedadCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/alias-endpoints.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/alias-endpoints.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/analiticas-curso.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/analiticas-curso.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/config/env.js",
+      "target": "file:api/test/auth.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/middlewares/auth.js",
+      "target": "file:api/test/auth.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/utils/password.js",
+      "target": "file:api/test/auth.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/avance-cuestionarios.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "file:api/test/avance-cuestionarios.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/intento.service.js",
+      "target": "file:api/test/avance-cuestionarios.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "file:api/test/avance-cuestionarios.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/catalog.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/catalog.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/schemas/curso.js",
+      "target": "file:api/test/catalog.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/curso.service.js",
+      "target": "file:api/test/catalog.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/utils/zod.js",
+      "target": "file:api/test/catalog.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/cuestionario-estudiante.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/cuestionario-estudiante.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "file:api/test/cuestionario-estudiante.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/curso-admin.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/schemas/curso.js",
+      "target": "file:api/test/curso-admin.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/curso.service.js",
+      "target": "file:api/test/curso-admin.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/utils/zod.js",
+      "target": "file:api/test/curso-admin.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/curso-estados.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/curso.service.js",
+      "target": "file:api/test/curso-estados.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/middlewares/errorHandler.js",
+      "target": "file:api/test/error-handler.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/middlewares/notFound.js",
+      "target": "file:api/test/error-handler.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/estudiantes-curso.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/estudiantes-curso.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "file:api/test/estudiantes-curso.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/health.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/inscripciones.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/inscripciones.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "file:api/test/inscripciones.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/intentos.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/intentos.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/intento.service.js",
+      "target": "file:api/test/intentos.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/lecciones-acceso.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/lecciones-acceso.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "file:api/test/lecciones-acceso.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/lecciones-admin.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/lecciones-admin.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/schemas/leccion.js",
+      "target": "file:api/test/lecciones-admin.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "file:api/test/lecciones-admin.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/models.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/panel-metricas.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/panel-metricas.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/portada.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/portada.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/preguntas-admin.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/preguntas-admin.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/schemas/pregunta.js",
+      "target": "file:api/test/preguntas-admin.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/curso.service.js",
+      "target": "file:api/test/preguntas-admin.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "file:api/test/preguntas-admin.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/progreso-porcentaje.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/progreso-porcentaje.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "file:api/test/progreso-porcentaje.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/progreso.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/progreso.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/test/temario-estudiante.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/models/index.js",
+      "target": "file:api/test/temario-estudiante.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "file:api/test/temario-estudiante.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

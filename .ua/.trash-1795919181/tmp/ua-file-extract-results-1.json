@@ -1,0 +1,3653 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 29,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 29,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 29,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "api/app.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 29,
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/config/uploads.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 6,
+      "nonEmptyLines": 5,
+      "exports": [
+        {
+          "name": "UPLOADS_ROOT",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "PORTADAS_DIR",
+          "line": 5,
+          "isDefault": false
+        },
+        {
+          "name": "PORTADAS_URL_PREFIX",
+          "line": 6,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/controllers/curso.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 124,
+      "nonEmptyLines": 108,
+      "functions": [
+        {
+          "name": "listar",
+          "startLine": 20,
+          "endLine": 23,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "detalle",
+          "startLine": 25,
+          "endLine": 37,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "misCursos",
+          "startLine": 39,
+          "endLine": 42,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "metricas",
+          "startLine": 44,
+          "endLine": 47,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "analiticas",
+          "startLine": 49,
+          "endLine": 55,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "resumen",
+          "startLine": 58,
+          "endLine": 64,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "detallePropio",
+          "startLine": 66,
+          "endLine": 76,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "crear",
+          "startLine": 78,
+          "endLine": 81,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "actualizar",
+          "startLine": 83,
+          "endLine": 90,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "publicar",
+          "startLine": 92,
+          "endLine": 98,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "archivar",
+          "startLine": 100,
+          "endLine": 106,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "actualizarEstado",
+          "startLine": 109,
+          "endLine": 116,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "eliminar",
+          "startLine": 118,
+          "endLine": 124,
+          "params": [
+            "request",
+            "response"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "listar",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "detalle",
+          "line": 25,
+          "isDefault": false
+        },
+        {
+          "name": "misCursos",
+          "line": 39,
+          "isDefault": false
+        },
+        {
+          "name": "metricas",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "analiticas",
+          "line": 49,
+          "isDefault": false
+        },
+        {
+          "name": "resumen",
+          "line": 58,
+          "isDefault": false
+        },
+        {
+          "name": "detallePropio",
+          "line": 66,
+          "isDefault": false
+        },
+        {
+          "name": "crear",
+          "line": 78,
+          "isDefault": false
+        },
+        {
+          "name": "actualizar",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "publicar",
+          "line": 92,
+          "isDefault": false
+        },
+        {
+          "name": "archivar",
+          "line": 100,
+          "isDefault": false
+        },
+        {
+          "name": "actualizarEstado",
+          "line": 109,
+          "isDefault": false
+        },
+        {
+          "name": "eliminar",
+          "line": 118,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "listar",
+          "callee": "listarCursosPublicados",
+          "lineNumber": 21
+        },
+        {
+          "caller": "listar",
+          "callee": "response.status(200).json",
+          "lineNumber": 22
+        },
+        {
+          "caller": "listar",
+          "callee": "response.status",
+          "lineNumber": 22
+        },
+        {
+          "caller": "detalle",
+          "callee": "obtenerCursoPublicado",
+          "lineNumber": 26
+        },
+        {
+          "caller": "detalle",
+          "callee": "response.status(200).json",
+          "lineNumber": 36
+        },
+        {
+          "caller": "detalle",
+          "callee": "response.status",
+          "lineNumber": 36
+        },
+        {
+          "caller": "misCursos",
+          "callee": "listarCursosPropios",
+          "lineNumber": 40
+        },
+        {
+          "caller": "misCursos",
+          "callee": "response.status(200).json",
+          "lineNumber": 41
+        },
+        {
+          "caller": "misCursos",
+          "callee": "response.status",
+          "lineNumber": 41
+        },
+        {
+          "caller": "metricas",
+          "callee": "obtenerMetricasCursos",
+          "lineNumber": 45
+        },
+        {
+          "caller": "metricas",
+          "callee": "response.status(200).json",
+          "lineNumber": 46
+        },
+        {
+          "caller": "metricas",
+          "callee": "response.status",
+          "lineNumber": 46
+        },
+        {
+          "caller": "analiticas",
+          "callee": "obtenerAnaliticasCurso",
+          "lineNumber": 50
+        },
+        {
+          "caller": "analiticas",
+          "callee": "response.status(200).json",
+          "lineNumber": 54
+        },
+        {
+          "caller": "analiticas",
+          "callee": "response.status",
+          "lineNumber": 54
+        },
+        {
+          "caller": "resumen",
+          "callee": "obtenerMetricaCurso",
+          "lineNumber": 59
+        },
+        {
+          "caller": "resumen",
+          "callee": "response.status(200).json",
+          "lineNumber": 63
+        },
+        {
+          "caller": "resumen",
+          "callee": "response.status",
+          "lineNumber": 63
+        },
+        {
+          "caller": "detallePropio",
+          "callee": "obtenerCursoPropio",
+          "lineNumber": 67
+        },
+        {
+          "caller": "detallePropio",
+          "callee": "listarLeccionesPropias",
+          "lineNumber": 71
+        },
+        {
+          "caller": "detallePropio",
+          "callee": "response.status(200).json",
+          "lineNumber": 75
+        },
+        {
+          "caller": "detallePropio",
+          "callee": "response.status",
+          "lineNumber": 75
+        },
+        {
+          "caller": "crear",
+          "callee": "crearCurso",
+          "lineNumber": 79
+        },
+        {
+          "caller": "crear",
+          "callee": "response.status(201).json",
+          "lineNumber": 80
+        },
+        {
+          "caller": "crear",
+          "callee": "response.status",
+          "lineNumber": 80
+        },
+        {
+          "caller": "actualizar",
+          "callee": "actualizarCursoPropio",
+          "lineNumber": 84
+        },
+        {
+          "caller": "actualizar",
+          "callee": "response.status(200).json",
+          "lineNumber": 89
+        },
+        {
+          "caller": "actualizar",
+          "callee": "response.status",
+          "lineNumber": 89
+        },
+        {
+          "caller": "publicar",
+          "callee": "publicarCursoPropio",
+          "lineNumber": 93
+        },
+        {
+          "caller": "publicar",
+          "callee": "response.status(200).json",
+          "lineNumber": 97
+        },
+        {
+          "caller": "publicar",
+          "callee": "response.status",
+          "lineNumber": 97
+        },
+        {
+          "caller": "archivar",
+          "callee": "archivarCursoPropio",
+          "lineNumber": 101
+        },
+        {
+          "caller": "archivar",
+          "callee": "response.status(200).json",
+          "lineNumber": 105
+        },
+        {
+          "caller": "archivar",
+          "callee": "response.status",
+          "lineNumber": 105
+        },
+        {
+          "caller": "actualizarEstado",
+          "callee": "publicarCursoPropio",
+          "lineNumber": 112
+        },
+        {
+          "caller": "actualizarEstado",
+          "callee": "archivarCursoPropio",
+          "lineNumber": 113
+        },
+        {
+          "caller": "actualizarEstado",
+          "callee": "response.status(200).json",
+          "lineNumber": 115
+        },
+        {
+          "caller": "actualizarEstado",
+          "callee": "response.status",
+          "lineNumber": 115
+        },
+        {
+          "caller": "eliminar",
+          "callee": "eliminarCursoPropio",
+          "lineNumber": 119
+        },
+        {
+          "caller": "eliminar",
+          "callee": "response.status(204).end",
+          "lineNumber": 123
+        },
+        {
+          "caller": "eliminar",
+          "callee": "response.status",
+          "lineNumber": 123
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 13,
+        "functionCount": 13,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/controllers/health.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 3,
+      "nonEmptyLines": 3,
+      "functions": [
+        {
+          "name": "getHealth",
+          "startLine": 1,
+          "endLine": 3,
+          "params": [
+            "_request",
+            "response"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "getHealth",
+          "line": 1,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getHealth",
+          "callee": "response.json",
+          "lineNumber": 2
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/controllers/inscripcion.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 44,
+      "nonEmptyLines": 39,
+      "functions": [
+        {
+          "name": "inscribir",
+          "startLine": 8,
+          "endLine": 14,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "listarMias",
+          "startLine": 16,
+          "endLine": 19,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "estudiantesCurso",
+          "startLine": 21,
+          "endLine": 27,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "obtenerTemario",
+          "startLine": 29,
+          "endLine": 35,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "obtenerProgreso",
+          "startLine": 38,
+          "endLine": 44,
+          "params": [
+            "request",
+            "response"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "inscribir",
+          "line": 8,
+          "isDefault": false
+        },
+        {
+          "name": "listarMias",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "estudiantesCurso",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "obtenerTemario",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "obtenerProgreso",
+          "line": 38,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "inscribir",
+          "callee": "inscribirEstudiante",
+          "lineNumber": 9
+        },
+        {
+          "caller": "inscribir",
+          "callee": "response.status(201).json",
+          "lineNumber": 13
+        },
+        {
+          "caller": "inscribir",
+          "callee": "response.status",
+          "lineNumber": 13
+        },
+        {
+          "caller": "listarMias",
+          "callee": "listarInscripcionesEstudiante",
+          "lineNumber": 17
+        },
+        {
+          "caller": "listarMias",
+          "callee": "response.status(200).json",
+          "lineNumber": 18
+        },
+        {
+          "caller": "listarMias",
+          "callee": "response.status",
+          "lineNumber": 18
+        },
+        {
+          "caller": "estudiantesCurso",
+          "callee": "listarEstudiantesCurso",
+          "lineNumber": 22
+        },
+        {
+          "caller": "estudiantesCurso",
+          "callee": "response.status(200).json",
+          "lineNumber": 26
+        },
+        {
+          "caller": "estudiantesCurso",
+          "callee": "response.status",
+          "lineNumber": 26
+        },
+        {
+          "caller": "obtenerTemario",
+          "callee": "obtenerTemarioEstudiante",
+          "lineNumber": 30
+        },
+        {
+          "caller": "obtenerTemario",
+          "callee": "response.status(200).json",
+          "lineNumber": 34
+        },
+        {
+          "caller": "obtenerTemario",
+          "callee": "response.status",
+          "lineNumber": 34
+        },
+        {
+          "caller": "obtenerProgreso",
+          "callee": "obtenerTemarioEstudiante",
+          "lineNumber": 39
+        },
+        {
+          "caller": "obtenerProgreso",
+          "callee": "response.status(200).json",
+          "lineNumber": 43
+        },
+        {
+          "caller": "obtenerProgreso",
+          "callee": "response.status",
+          "lineNumber": 43
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 5,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/controllers/intento.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 11,
+      "nonEmptyLines": 9,
+      "functions": [
+        {
+          "name": "registrar",
+          "startLine": 3,
+          "endLine": 11,
+          "params": [
+            "request",
+            "response"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "registrar",
+          "line": 3,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "registrar",
+          "callee": "registrarIntento",
+          "lineNumber": 4
+        },
+        {
+          "caller": "registrar",
+          "callee": "response.status(200).json",
+          "lineNumber": 10
+        },
+        {
+          "caller": "registrar",
+          "callee": "response.status",
+          "lineNumber": 10
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/controllers/leccion.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 69,
+      "nonEmptyLines": 62,
+      "functions": [
+        {
+          "name": "obtener",
+          "startLine": 11,
+          "endLine": 17,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "obtenerCuestionario",
+          "startLine": 19,
+          "endLine": 25,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "crear",
+          "startLine": 27,
+          "endLine": 34,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "actualizar",
+          "startLine": 36,
+          "endLine": 43,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "actualizarCuestionario",
+          "startLine": 45,
+          "endLine": 52,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "eliminar",
+          "startLine": 54,
+          "endLine": 60,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "reordenar",
+          "startLine": 62,
+          "endLine": 69,
+          "params": [
+            "request",
+            "response"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "obtener",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "obtenerCuestionario",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "crear",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "actualizar",
+          "line": 36,
+          "isDefault": false
+        },
+        {
+          "name": "actualizarCuestionario",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "eliminar",
+          "line": 54,
+          "isDefault": false
+        },
+        {
+          "name": "reordenar",
+          "line": 62,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "obtener",
+          "callee": "obtenerLeccionEstudiante",
+          "lineNumber": 12
+        },
+        {
+          "caller": "obtener",
+          "callee": "response.status(200).json",
+          "lineNumber": 16
+        },
+        {
+          "caller": "obtener",
+          "callee": "response.status",
+          "lineNumber": 16
+        },
+        {
+          "caller": "obtenerCuestionario",
+          "callee": "obtenerCuestionarioEstudiante",
+          "lineNumber": 20
+        },
+        {
+          "caller": "obtenerCuestionario",
+          "callee": "response.status(200).json",
+          "lineNumber": 24
+        },
+        {
+          "caller": "obtenerCuestionario",
+          "callee": "response.status",
+          "lineNumber": 24
+        },
+        {
+          "caller": "crear",
+          "callee": "crearLeccionPropia",
+          "lineNumber": 28
+        },
+        {
+          "caller": "crear",
+          "callee": "response.status(201).json",
+          "lineNumber": 33
+        },
+        {
+          "caller": "crear",
+          "callee": "response.status",
+          "lineNumber": 33
+        },
+        {
+          "caller": "actualizar",
+          "callee": "actualizarLeccionPropia",
+          "lineNumber": 37
+        },
+        {
+          "caller": "actualizar",
+          "callee": "response.status(200).json",
+          "lineNumber": 42
+        },
+        {
+          "caller": "actualizar",
+          "callee": "response.status",
+          "lineNumber": 42
+        },
+        {
+          "caller": "actualizarCuestionario",
+          "callee": "actualizarCuestionarioPropia",
+          "lineNumber": 46
+        },
+        {
+          "caller": "actualizarCuestionario",
+          "callee": "response.status(200).json",
+          "lineNumber": 51
+        },
+        {
+          "caller": "actualizarCuestionario",
+          "callee": "response.status",
+          "lineNumber": 51
+        },
+        {
+          "caller": "eliminar",
+          "callee": "eliminarLeccionPropia",
+          "lineNumber": 55
+        },
+        {
+          "caller": "eliminar",
+          "callee": "response.status(204).end",
+          "lineNumber": 59
+        },
+        {
+          "caller": "eliminar",
+          "callee": "response.status",
+          "lineNumber": 59
+        },
+        {
+          "caller": "reordenar",
+          "callee": "reordenarLeccionesPropias",
+          "lineNumber": 63
+        },
+        {
+          "caller": "reordenar",
+          "callee": "response.status(200).json",
+          "lineNumber": 68
+        },
+        {
+          "caller": "reordenar",
+          "callee": "response.status",
+          "lineNumber": 68
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 7,
+        "functionCount": 7,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/controllers/portada.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 19,
+      "functions": [
+        {
+          "name": "subir",
+          "startLine": 6,
+          "endLine": 13,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "eliminar",
+          "startLine": 15,
+          "endLine": 21,
+          "params": [
+            "request",
+            "response"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "subir",
+          "line": 6,
+          "isDefault": false
+        },
+        {
+          "name": "eliminar",
+          "line": 15,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "subir",
+          "callee": "guardarPortadaPropia",
+          "lineNumber": 7
+        },
+        {
+          "caller": "subir",
+          "callee": "response.status(200).json",
+          "lineNumber": 12
+        },
+        {
+          "caller": "subir",
+          "callee": "response.status",
+          "lineNumber": 12
+        },
+        {
+          "caller": "eliminar",
+          "callee": "eliminarPortadaPropia",
+          "lineNumber": 16
+        },
+        {
+          "caller": "eliminar",
+          "callee": "response.status(200).json",
+          "lineNumber": 20
+        },
+        {
+          "caller": "eliminar",
+          "callee": "response.status",
+          "lineNumber": 20
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/controllers/pregunta.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 31,
+      "nonEmptyLines": 28,
+      "functions": [
+        {
+          "name": "crear",
+          "startLine": 7,
+          "endLine": 14,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "actualizar",
+          "startLine": 16,
+          "endLine": 23,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "eliminar",
+          "startLine": 25,
+          "endLine": 31,
+          "params": [
+            "request",
+            "response"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "crear",
+          "line": 7,
+          "isDefault": false
+        },
+        {
+          "name": "actualizar",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "eliminar",
+          "line": 25,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "crear",
+          "callee": "crearPreguntaPropia",
+          "lineNumber": 8
+        },
+        {
+          "caller": "crear",
+          "callee": "response.status(201).json",
+          "lineNumber": 13
+        },
+        {
+          "caller": "crear",
+          "callee": "response.status",
+          "lineNumber": 13
+        },
+        {
+          "caller": "actualizar",
+          "callee": "actualizarPreguntaPropia",
+          "lineNumber": 17
+        },
+        {
+          "caller": "actualizar",
+          "callee": "response.status(200).json",
+          "lineNumber": 22
+        },
+        {
+          "caller": "actualizar",
+          "callee": "response.status",
+          "lineNumber": 22
+        },
+        {
+          "caller": "eliminar",
+          "callee": "eliminarPreguntaPropia",
+          "lineNumber": 26
+        },
+        {
+          "caller": "eliminar",
+          "callee": "response.status(204).end",
+          "lineNumber": 30
+        },
+        {
+          "caller": "eliminar",
+          "callee": "response.status",
+          "lineNumber": 30
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 3,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/controllers/progreso.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 9,
+      "nonEmptyLines": 8,
+      "functions": [
+        {
+          "name": "completar",
+          "startLine": 3,
+          "endLine": 9,
+          "params": [
+            "request",
+            "response"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "completar",
+          "line": 3,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "completar",
+          "callee": "marcarLeccionContenidoCompletada",
+          "lineNumber": 4
+        },
+        {
+          "caller": "completar",
+          "callee": "response.status(200).json",
+          "lineNumber": 8
+        },
+        {
+          "caller": "completar",
+          "callee": "response.status",
+          "lineNumber": 8
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/middlewares/auth.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 55,
+      "nonEmptyLines": 42,
+      "functions": [
+        {
+          "name": "extractBearerToken",
+          "startLine": 5,
+          "endLine": 14,
+          "params": [
+            "request"
+          ]
+        },
+        {
+          "name": "authenticate",
+          "startLine": 16,
+          "endLine": 41,
+          "params": [
+            "request",
+            "_response",
+            "next"
+          ]
+        },
+        {
+          "name": "authorize",
+          "startLine": 43,
+          "endLine": 55,
+          "params": [
+            "...roles"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "authenticate",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "authorize",
+          "line": 43,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "extractBearerToken",
+          "callee": "request.get",
+          "lineNumber": 6
+        },
+        {
+          "caller": "extractBearerToken",
+          "callee": "header.trim().split",
+          "lineNumber": 7
+        },
+        {
+          "caller": "extractBearerToken",
+          "callee": "header.trim",
+          "lineNumber": 7
+        },
+        {
+          "caller": "extractBearerToken",
+          "callee": "scheme?.toLowerCase",
+          "lineNumber": 9
+        },
+        {
+          "caller": "authenticate",
+          "callee": "extractBearerToken",
+          "lineNumber": 18
+        },
+        {
+          "caller": "authenticate",
+          "callee": "verifyAccessToken",
+          "lineNumber": 24
+        },
+        {
+          "caller": "authenticate",
+          "callee": "Usuario.findByPk",
+          "lineNumber": 30
+        },
+        {
+          "caller": "authenticate",
+          "callee": "next",
+          "lineNumber": 37
+        },
+        {
+          "caller": "authenticate",
+          "callee": "next",
+          "lineNumber": 39
+        },
+        {
+          "caller": "authorize",
+          "callee": "next",
+          "lineNumber": 46
+        },
+        {
+          "caller": "authorize",
+          "callee": "roles.includes",
+          "lineNumber": 49
+        },
+        {
+          "caller": "authorize",
+          "callee": "next",
+          "lineNumber": 50
+        },
+        {
+          "caller": "authorize",
+          "callee": "next",
+          "lineNumber": 53
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 2,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/middlewares/notFound.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 9,
+      "nonEmptyLines": 8,
+      "functions": [
+        {
+          "name": "notFoundHandler",
+          "startLine": 3,
+          "endLine": 9,
+          "params": [
+            "request",
+            "_response",
+            "next"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "notFoundHandler",
+          "line": 3,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "notFoundHandler",
+          "callee": "next",
+          "lineNumber": 4
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/middlewares/recurso.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 28,
+      "functions": [
+        {
+          "name": "exigirCursoPropio",
+          "startLine": 7,
+          "endLine": 11,
+          "params": [
+            "request",
+            "_response",
+            "next"
+          ]
+        },
+        {
+          "name": "validarImagenPortada",
+          "startLine": 13,
+          "endLine": 16,
+          "params": [
+            "request",
+            "_response",
+            "next"
+          ]
+        },
+        {
+          "name": "exigirLeccionPropia",
+          "startLine": 18,
+          "endLine": 21,
+          "params": [
+            "request",
+            "_response",
+            "next"
+          ]
+        },
+        {
+          "name": "exigirPreguntaPropia",
+          "startLine": 23,
+          "endLine": 26,
+          "params": [
+            "request",
+            "_response",
+            "next"
+          ]
+        },
+        {
+          "name": "exigirInscripcionEnLeccion",
+          "startLine": 28,
+          "endLine": 33,
+          "params": [
+            "accion"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "exigirCursoPropio",
+          "line": 7,
+          "isDefault": false
+        },
+        {
+          "name": "validarImagenPortada",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "exigirLeccionPropia",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "exigirPreguntaPropia",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "exigirInscripcionEnLeccion",
+          "line": 28,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "exigirCursoPropio",
+          "callee": "Curso.findByPk",
+          "lineNumber": 8
+        },
+        {
+          "caller": "exigirCursoPropio",
+          "callee": "asegurarPropiedadCurso",
+          "lineNumber": 9
+        },
+        {
+          "caller": "exigirCursoPropio",
+          "callee": "next",
+          "lineNumber": 10
+        },
+        {
+          "caller": "validarImagenPortada",
+          "callee": "validarFormatoPortada",
+          "lineNumber": 14
+        },
+        {
+          "caller": "validarImagenPortada",
+          "callee": "next",
+          "lineNumber": 15
+        },
+        {
+          "caller": "exigirLeccionPropia",
+          "callee": "obtenerLeccionPropia",
+          "lineNumber": 19
+        },
+        {
+          "caller": "exigirLeccionPropia",
+          "callee": "next",
+          "lineNumber": 20
+        },
+        {
+          "caller": "exigirPreguntaPropia",
+          "callee": "obtenerPreguntaPropia",
+          "lineNumber": 24
+        },
+        {
+          "caller": "exigirPreguntaPropia",
+          "callee": "next",
+          "lineNumber": 25
+        },
+        {
+          "caller": "exigirInscripcionEnLeccion",
+          "callee": "obtenerAccesoLeccion",
+          "lineNumber": 30
+        },
+        {
+          "caller": "exigirInscripcionEnLeccion",
+          "callee": "next",
+          "lineNumber": 31
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 5,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/models/index.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 22,
+      "exports": [
+        {
+          "name": "sequelize",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "Usuario",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "Curso",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "Leccion",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "Pregunta",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "Inscripcion",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "Progreso",
+          "line": 30,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 7,
+        "exportCount": 7,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/routes/cursos.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 183,
+      "nonEmptyLines": 179,
+      "metrics": {
+        "importCount": 9,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/routes/index.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 19,
+      "metrics": {
+        "importCount": 8,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/routes/inscripciones.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 9,
+      "nonEmptyLines": 6,
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/routes/instructor.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 21,
+      "nonEmptyLines": 17,
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/routes/lecciones.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 97,
+      "nonEmptyLines": 93,
+      "metrics": {
+        "importCount": 11,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/routes/preguntas.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 27,
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/schemas/curso.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 90,
+      "nonEmptyLines": 80,
+      "functions": [
+        {
+          "name": "textoOpcional",
+          "startLine": 3,
+          "endLine": 8,
+          "params": [
+            "maximo",
+            "mensaje"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "cursoIdParamsSchema",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "crearCursoSchema",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "actualizarCursoSchema",
+          "line": 51,
+          "isDefault": false
+        },
+        {
+          "name": "actualizarEstadoCursoSchema",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "catalogoQuerySchema",
+          "line": 73,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "textoOpcional",
+          "callee": "z\r\n  .string()\r\n  .trim()\r\n  .max(maximo, mensaje)\r\n  .optional()\r\n  .transform",
+          "lineNumber": 3
+        },
+        {
+          "caller": "textoOpcional",
+          "callee": "z\r\n  .string()\r\n  .trim()\r\n  .max(maximo, mensaje)\r\n  .optional",
+          "lineNumber": 3
+        },
+        {
+          "caller": "textoOpcional",
+          "callee": "z\r\n  .string()\r\n  .trim()\r\n  .max",
+          "lineNumber": 3
+        },
+        {
+          "caller": "textoOpcional",
+          "callee": "z\r\n  .string()\r\n  .trim",
+          "lineNumber": 3
+        },
+        {
+          "caller": "textoOpcional",
+          "callee": "z\r\n  .string",
+          "lineNumber": 3
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/schemas/intento.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 20,
+      "exports": [
+        {
+          "name": "crearIntentoBodySchema",
+          "line": 16,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/schemas/leccion.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 152,
+      "nonEmptyLines": 136,
+      "exports": [
+        {
+          "name": "leccionIdParamsSchema",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "crearLeccionSchema",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "actualizarLeccionSchema",
+          "line": 131,
+          "isDefault": false
+        },
+        {
+          "name": "reordenarLeccionesSchema",
+          "line": 143,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/schemas/pregunta.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 58,
+      "nonEmptyLines": 51,
+      "exports": [
+        {
+          "name": "preguntaIdParamsSchema",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "crearPreguntaSchema",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "actualizarPreguntaSchema",
+          "line": 48,
+          "isDefault": false
+        },
+        {
+          "name": "actualizarCuestionarioSchema",
+          "line": 50,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/services/acceso-leccion.service.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 26,
+      "nonEmptyLines": 20,
+      "functions": [
+        {
+          "name": "obtenerAccesoLeccion",
+          "startLine": 8,
+          "endLine": 26,
+          "params": [
+            "estudianteId",
+            "leccionId",
+            "accion",
+            "transaction"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ACCESO_LECCION",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "ACCESO_CUESTIONARIO",
+          "line": 5,
+          "isDefault": false
+        },
+        {
+          "name": "ACCESO_PROGRESO",
+          "line": 6,
+          "isDefault": false
+        },
+        {
+          "name": "obtenerAccesoLeccion",
+          "line": 8,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "obtenerAccesoLeccion",
+          "callee": "Leccion.findByPk",
+          "lineNumber": 10
+        },
+        {
+          "caller": "obtenerAccesoLeccion",
+          "callee": "Inscripcion.findOne",
+          "lineNumber": 16
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 4,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/services/curso.service.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 374,
+      "nonEmptyLines": 314,
+      "functions": [
+        {
+          "name": "escaparLike",
+          "startLine": 15,
+          "endLine": 17,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "construirFiltroCatalogo",
+          "startLine": 19,
+          "endLine": 35,
+          "params": []
+        },
+        {
+          "name": "construirPaginacion",
+          "startLine": 37,
+          "endLine": 44,
+          "params": [
+            "total",
+            "page",
+            "limit"
+          ]
+        },
+        {
+          "name": "toPublicCurso",
+          "startLine": 46,
+          "endLine": 68,
+          "params": [
+            "curso"
+          ]
+        },
+        {
+          "name": "toTemarioItem",
+          "startLine": 70,
+          "endLine": 86,
+          "params": [
+            "leccion"
+          ]
+        },
+        {
+          "name": "obtenerCursoPublicado",
+          "startLine": 88,
+          "endLine": 112,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "toInstructorCurso",
+          "startLine": 114,
+          "endLine": 141,
+          "params": [
+            "curso"
+          ]
+        },
+        {
+          "name": "asegurarPropiedadCurso",
+          "startLine": 143,
+          "endLine": 157,
+          "params": [
+            "curso",
+            "instructorId"
+          ]
+        },
+        {
+          "name": "contarRelacionadosPorCurso",
+          "startLine": 159,
+          "endLine": 177,
+          "params": [
+            "Modelo",
+            "cursoIds"
+          ]
+        },
+        {
+          "name": "contarRelacionadosCurso",
+          "startLine": 179,
+          "endLine": 186,
+          "params": [
+            "cursoId",
+            "transaction"
+          ]
+        },
+        {
+          "name": "listarCursosPropios",
+          "startLine": 188,
+          "endLine": 204,
+          "params": [
+            "instructorId"
+          ]
+        },
+        {
+          "name": "obtenerCursoPropio",
+          "startLine": 206,
+          "endLine": 211,
+          "params": [
+            "instructorId",
+            "cursoId"
+          ]
+        },
+        {
+          "name": "crearCurso",
+          "startLine": 213,
+          "endLine": 225,
+          "params": [
+            "instructorId",
+            "datos"
+          ]
+        },
+        {
+          "name": "actualizarCursoPropio",
+          "startLine": 227,
+          "endLine": 250,
+          "params": [
+            "instructorId",
+            "cursoId",
+            "cambios"
+          ]
+        },
+        {
+          "name": "obtenerCursoBloqueado",
+          "startLine": 252,
+          "endLine": 257,
+          "params": [
+            "cursoId",
+            "transaction"
+          ]
+        },
+        {
+          "name": "publicarCursoPropio",
+          "startLine": 259,
+          "endLine": 303,
+          "params": [
+            "instructorId",
+            "cursoId"
+          ]
+        },
+        {
+          "name": "archivarCursoPropio",
+          "startLine": 305,
+          "endLine": 326,
+          "params": [
+            "instructorId",
+            "cursoId"
+          ]
+        },
+        {
+          "name": "eliminarCursoPropio",
+          "startLine": 328,
+          "endLine": 354,
+          "params": [
+            "instructorId",
+            "cursoId"
+          ]
+        },
+        {
+          "name": "listarCursosPublicados",
+          "startLine": 356,
+          "endLine": 374,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "escaparLike",
+          "line": 15,
+          "isDefault": false
+        },
+        {
+          "name": "construirFiltroCatalogo",
+          "line": 19,
+          "isDefault": false
+        },
+        {
+          "name": "construirPaginacion",
+          "line": 37,
+          "isDefault": false
+        },
+        {
+          "name": "toPublicCurso",
+          "line": 46,
+          "isDefault": false
+        },
+        {
+          "name": "toTemarioItem",
+          "line": 70,
+          "isDefault": false
+        },
+        {
+          "name": "obtenerCursoPublicado",
+          "line": 88,
+          "isDefault": false
+        },
+        {
+          "name": "toInstructorCurso",
+          "line": 114,
+          "isDefault": false
+        },
+        {
+          "name": "asegurarPropiedadCurso",
+          "line": 143,
+          "isDefault": false
+        },
+        {
+          "name": "contarRelacionadosCurso",
+          "line": 179,
+          "isDefault": false
+        },
+        {
+          "name": "listarCursosPropios",
+          "line": 188,
+          "isDefault": false
+        },
+        {
+          "name": "obtenerCursoPropio",
+          "line": 206,
+          "isDefault": false
+        },
+        {
+          "name": "crearCurso",
+          "line": 213,
+          "isDefault": false
+        },
+        {
+          "name": "actualizarCursoPropio",
+          "line": 227,
+          "isDefault": false
+        },
+        {
+          "name": "obtenerCursoBloqueado",
+          "line": 252,
+          "isDefault": false
+        },
+        {
+          "name": "publicarCursoPropio",
+          "line": 259,
+          "isDefault": false
+        },
+        {
+          "name": "archivarCursoPropio",
+          "line": 305,
+          "isDefault": false
+        },
+        {
+          "name": "eliminarCursoPropio",
+          "line": 328,
+          "isDefault": false
+        },
+        {
+          "name": "listarCursosPublicados",
+          "line": 356,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "escaparLike",
+          "callee": "value.replace",
+          "lineNumber": 16
+        },
+        {
+          "caller": "construirFiltroCatalogo",
+          "callee": "escaparLike",
+          "lineNumber": 31
+        },
+        {
+          "caller": "construirPaginacion",
+          "callee": "Math.ceil",
+          "lineNumber": 42
+        },
+        {
+          "caller": "toPublicCurso",
+          "callee": "curso.get",
+          "lineNumber": 56
+        },
+        {
+          "caller": "toTemarioItem",
+          "callee": "leccion.get",
+          "lineNumber": 77
+        },
+        {
+          "caller": "obtenerCursoPublicado",
+          "callee": "Curso.findOne",
+          "lineNumber": 89
+        },
+        {
+          "caller": "obtenerCursoPublicado",
+          "callee": "Leccion.findAll",
+          "lineNumber": 102
+        },
+        {
+          "caller": "obtenerCursoPublicado",
+          "callee": "toPublicCurso",
+          "lineNumber": 109
+        },
+        {
+          "caller": "obtenerCursoPublicado",
+          "callee": "lecciones.map",
+          "lineNumber": 110
+        },
+        {
+          "caller": "toInstructorCurso",
+          "callee": "curso.get",
+          "lineNumber": 127
+        },
+        {
+          "caller": "contarRelacionadosPorCurso",
+          "callee": "Modelo.findAll",
+          "lineNumber": 164
+        },
+        {
+          "caller": "contarRelacionadosPorCurso",
+          "callee": "col",
+          "lineNumber": 166
+        },
+        {
+          "caller": "contarRelacionadosPorCurso",
+          "callee": "fn",
+          "lineNumber": 167
+        },
+        {
+          "caller": "contarRelacionadosPorCurso",
+          "callee": "col",
+          "lineNumber": 167
+        },
+        {
+          "caller": "contarRelacionadosPorCurso",
+          "callee": "col",
+          "lineNumber": 170
+        },
+        {
+          "caller": "contarRelacionadosPorCurso",
+          "callee": "filas.map",
+          "lineNumber": 175
+        },
+        {
+          "caller": "contarRelacionadosPorCurso",
+          "callee": "Number",
+          "lineNumber": 175
+        },
+        {
+          "caller": "contarRelacionadosPorCurso",
+          "callee": "Number",
+          "lineNumber": 175
+        },
+        {
+          "caller": "contarRelacionadosCurso",
+          "callee": "Promise.all",
+          "lineNumber": 180
+        },
+        {
+          "caller": "contarRelacionadosCurso",
+          "callee": "Leccion.count",
+          "lineNumber": 181
+        },
+        {
+          "caller": "contarRelacionadosCurso",
+          "callee": "Inscripcion.count",
+          "lineNumber": 182
+        },
+        {
+          "caller": "listarCursosPropios",
+          "callee": "Curso.findAll",
+          "lineNumber": 189
+        },
+        {
+          "caller": "listarCursosPropios",
+          "callee": "cursos.map",
+          "lineNumber": 194
+        },
+        {
+          "caller": "listarCursosPropios",
+          "callee": "Promise.all",
+          "lineNumber": 195
+        },
+        {
+          "caller": "listarCursosPropios",
+          "callee": "contarRelacionadosPorCurso",
+          "lineNumber": 196
+        },
+        {
+          "caller": "listarCursosPropios",
+          "callee": "contarRelacionadosPorCurso",
+          "lineNumber": 197
+        },
+        {
+          "caller": "listarCursosPropios",
+          "callee": "cursos.map",
+          "lineNumber": 200
+        },
+        {
+          "caller": "listarCursosPropios",
+          "callee": "toInstructorCurso",
+          "lineNumber": 200
+        },
+        {
+          "caller": "listarCursosPropios",
+          "callee": "lecciones.get",
+          "lineNumber": 201
+        },
+        {
+          "caller": "listarCursosPropios",
+          "callee": "inscripciones.get",
+          "lineNumber": 202
+        },
+        {
+          "caller": "obtenerCursoPropio",
+          "callee": "Curso.findByPk",
+          "lineNumber": 207
+        },
+        {
+          "caller": "obtenerCursoPropio",
+          "callee": "asegurarPropiedadCurso",
+          "lineNumber": 208
+        },
+        {
+          "caller": "obtenerCursoPropio",
+          "callee": "toInstructorCurso",
+          "lineNumber": 210
+        },
+        {
+          "caller": "obtenerCursoPropio",
+          "callee": "contarRelacionadosCurso",
+          "lineNumber": 210
+        },
+        {
+          "caller": "crearCurso",
+          "callee": "Curso.create",
+          "lineNumber": 214
+        },
+        {
+          "caller": "crearCurso",
+          "callee": "toInstructorCurso",
+          "lineNumber": 224
+        },
+        {
+          "caller": "actualizarCursoPropio",
+          "callee": "Curso.findByPk",
+          "lineNumber": 228
+        },
+        {
+          "caller": "actualizarCursoPropio",
+          "callee": "asegurarPropiedadCurso",
+          "lineNumber": 229
+        },
+        {
+          "caller": "actualizarCursoPropio",
+          "callee": "curso.save",
+          "lineNumber": 247
+        },
+        {
+          "caller": "actualizarCursoPropio",
+          "callee": "toInstructorCurso",
+          "lineNumber": 249
+        },
+        {
+          "caller": "actualizarCursoPropio",
+          "callee": "contarRelacionadosCurso",
+          "lineNumber": 249
+        },
+        {
+          "caller": "obtenerCursoBloqueado",
+          "callee": "Curso.findByPk",
+          "lineNumber": 253
+        },
+        {
+          "caller": "publicarCursoPropio",
+          "callee": "sequelize.transaction",
+          "lineNumber": 260
+        },
+        {
+          "caller": "publicarCursoPropio",
+          "callee": "obtenerCursoBloqueado",
+          "lineNumber": 261
+        },
+        {
+          "caller": "publicarCursoPropio",
+          "callee": "asegurarPropiedadCurso",
+          "lineNumber": 262
+        },
+        {
+          "caller": "publicarCursoPropio",
+          "callee": "Leccion.count",
+          "lineNumber": 281
+        },
+        {
+          "caller": "publicarCursoPropio",
+          "callee": "curso.save",
+          "lineNumber": 295
+        },
+        {
+          "caller": "publicarCursoPropio",
+          "callee": "Inscripcion.count",
+          "lineNumber": 297
+        },
+        {
+          "caller": "publicarCursoPropio",
+          "callee": "toInstructorCurso",
+          "lineNumber": 301
+        },
+        {
+          "caller": "archivarCursoPropio",
+          "callee": "sequelize.transaction",
+          "lineNumber": 306
+        },
+        {
+          "caller": "archivarCursoPropio",
+          "callee": "obtenerCursoBloqueado",
+          "lineNumber": 307
+        },
+        {
+          "caller": "archivarCursoPropio",
+          "callee": "asegurarPropiedadCurso",
+          "lineNumber": 308
+        },
+        {
+          "caller": "archivarCursoPropio",
+          "callee": "curso.save",
+          "lineNumber": 319
+        },
+        {
+          "caller": "archivarCursoPropio",
+          "callee": "toInstructorCurso",
+          "lineNumber": 321
+        },
+        {
+          "caller": "archivarCursoPropio",
+          "callee": "contarRelacionadosCurso",
+          "lineNumber": 323
+        },
+        {
+          "caller": "eliminarCursoPropio",
+          "callee": "sequelize.transaction",
+          "lineNumber": 331
+        },
+        {
+          "caller": "eliminarCursoPropio",
+          "callee": "obtenerCursoBloqueado",
+          "lineNumber": 332
+        },
+        {
+          "caller": "eliminarCursoPropio",
+          "callee": "asegurarPropiedadCurso",
+          "lineNumber": 333
+        },
+        {
+          "caller": "eliminarCursoPropio",
+          "callee": "Inscripcion.count",
+          "lineNumber": 336
+        },
+        {
+          "caller": "eliminarCursoPropio",
+          "callee": "curso.destroy",
+          "lineNumber": 350
+        },
+        {
+          "caller": "eliminarCursoPropio",
+          "callee": "borrarArchivoPortada",
+          "lineNumber": 353
+        },
+        {
+          "caller": "listarCursosPublicados",
+          "callee": "Curso.findAndCountAll",
+          "lineNumber": 357
+        },
+        {
+          "caller": "listarCursosPublicados",
+          "callee": "construirFiltroCatalogo",
+          "lineNumber": 358
+        },
+        {
+          "caller": "listarCursosPublicados",
+          "callee": "rows.map",
+          "lineNumber": 371
+        },
+        {
+          "caller": "listarCursosPublicados",
+          "callee": "construirPaginacion",
+          "lineNumber": 372
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 18,
+        "functionCount": 19,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/services/inscripcion.service.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 296,
+      "nonEmptyLines": 257,
+      "functions": [
+        {
+          "name": "toInscripcion",
+          "startLine": 35,
+          "endLine": 49,
+          "params": [
+            "inscripcion"
+          ]
+        },
+        {
+          "name": "agruparPor",
+          "startLine": 51,
+          "endLine": 65,
+          "params": [
+            "items",
+            "obtenerClave"
+          ]
+        },
+        {
+          "name": "toInscripcionConAvance",
+          "startLine": 67,
+          "endLine": 85,
+          "params": [
+            "inscripcion",
+            "lecciones",
+            "progresos"
+          ]
+        },
+        {
+          "name": "progresoDeLeccion",
+          "startLine": 87,
+          "endLine": 89,
+          "params": [
+            "progresosPorLeccion",
+            "leccion"
+          ]
+        },
+        {
+          "name": "estadoDeLeccion",
+          "startLine": 94,
+          "endLine": 109,
+          "params": [
+            "leccion",
+            "indice",
+            "lecciones",
+            "progresosPorLeccion"
+          ]
+        },
+        {
+          "name": "construirTemarioEstudiante",
+          "startLine": 111,
+          "endLine": 120,
+          "params": [
+            "lecciones",
+            "progresos"
+          ]
+        },
+        {
+          "name": "obtenerTemarioEstudiante",
+          "startLine": 122,
+          "endLine": 165,
+          "params": [
+            "estudianteId",
+            "cursoId"
+          ]
+        },
+        {
+          "name": "listarInscripcionesEstudiante",
+          "startLine": 167,
+          "endLine": 215,
+          "params": [
+            "estudianteId"
+          ]
+        },
+        {
+          "name": "listarEstudiantesCurso",
+          "startLine": 217,
+          "endLine": 245,
+          "params": [
+            "instructorId",
+            "cursoId"
+          ]
+        },
+        {
+          "name": "inscribirEstudiante",
+          "startLine": 247,
+          "endLine": 296,
+          "params": [
+            "estudianteId",
+            "cursoId"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "toInscripcion",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "toInscripcionConAvance",
+          "line": 67,
+          "isDefault": false
+        },
+        {
+          "name": "construirTemarioEstudiante",
+          "line": 111,
+          "isDefault": false
+        },
+        {
+          "name": "obtenerTemarioEstudiante",
+          "line": 122,
+          "isDefault": false
+        },
+        {
+          "name": "listarInscripcionesEstudiante",
+          "line": 167,
+          "isDefault": false
+        },
+        {
+          "name": "listarEstudiantesCurso",
+          "line": 217,
+          "isDefault": false
+        },
+        {
+          "name": "inscribirEstudiante",
+          "line": 247,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "toInscripcion",
+          "callee": "inscripcion.get",
+          "lineNumber": 41
+        },
+        {
+          "caller": "agruparPor",
+          "callee": "Number",
+          "lineNumber": 55
+        },
+        {
+          "caller": "agruparPor",
+          "callee": "obtenerClave",
+          "lineNumber": 55
+        },
+        {
+          "caller": "agruparPor",
+          "callee": "grupos.has",
+          "lineNumber": 57
+        },
+        {
+          "caller": "agruparPor",
+          "callee": "grupos.set",
+          "lineNumber": 58
+        },
+        {
+          "caller": "agruparPor",
+          "callee": "grupos.get(clave).push",
+          "lineNumber": 61
+        },
+        {
+          "caller": "agruparPor",
+          "callee": "grupos.get",
+          "lineNumber": 61
+        },
+        {
+          "caller": "toInscripcionConAvance",
+          "callee": "inscripcion.get",
+          "lineNumber": 72
+        },
+        {
+          "caller": "toInscripcionConAvance",
+          "callee": "calcularAvanceCurso",
+          "lineNumber": 73
+        },
+        {
+          "caller": "toInscripcionConAvance",
+          "callee": "toPublicCurso",
+          "lineNumber": 83
+        },
+        {
+          "caller": "progresoDeLeccion",
+          "callee": "progresosPorLeccion.get",
+          "lineNumber": 88
+        },
+        {
+          "caller": "progresoDeLeccion",
+          "callee": "Number",
+          "lineNumber": 88
+        },
+        {
+          "caller": "estadoDeLeccion",
+          "callee": "progresoDeLeccion",
+          "lineNumber": 95
+        },
+        {
+          "caller": "estadoDeLeccion",
+          "callee": "leccionAprobada",
+          "lineNumber": 97
+        },
+        {
+          "caller": "estadoDeLeccion",
+          "callee": "progresoDeLeccion",
+          "lineNumber": 106
+        },
+        {
+          "caller": "estadoDeLeccion",
+          "callee": "leccionAprobada",
+          "lineNumber": 108
+        },
+        {
+          "caller": "construirTemarioEstudiante",
+          "callee": "progresos.map",
+          "lineNumber": 113
+        },
+        {
+          "caller": "construirTemarioEstudiante",
+          "callee": "Number",
+          "lineNumber": 113
+        },
+        {
+          "caller": "construirTemarioEstudiante",
+          "callee": "lecciones.map",
+          "lineNumber": 116
+        },
+        {
+          "caller": "construirTemarioEstudiante",
+          "callee": "toTemarioItem",
+          "lineNumber": 117
+        },
+        {
+          "caller": "construirTemarioEstudiante",
+          "callee": "estadoDeLeccion",
+          "lineNumber": 118
+        },
+        {
+          "caller": "obtenerTemarioEstudiante",
+          "callee": "Curso.findByPk",
+          "lineNumber": 123
+        },
+        {
+          "caller": "obtenerTemarioEstudiante",
+          "callee": "Inscripcion.findOne",
+          "lineNumber": 135
+        },
+        {
+          "caller": "obtenerTemarioEstudiante",
+          "callee": "Promise.all",
+          "lineNumber": 147
+        },
+        {
+          "caller": "obtenerTemarioEstudiante",
+          "callee": "Leccion.findAll",
+          "lineNumber": 148
+        },
+        {
+          "caller": "obtenerTemarioEstudiante",
+          "callee": "Progreso.findAll",
+          "lineNumber": 153
+        },
+        {
+          "caller": "obtenerTemarioEstudiante",
+          "callee": "toPublicCurso",
+          "lineNumber": 160
+        },
+        {
+          "caller": "obtenerTemarioEstudiante",
+          "callee": "toInscripcion",
+          "lineNumber": 161
+        },
+        {
+          "caller": "obtenerTemarioEstudiante",
+          "callee": "construirTemarioEstudiante",
+          "lineNumber": 162
+        },
+        {
+          "caller": "obtenerTemarioEstudiante",
+          "callee": "calcularAvanceCurso",
+          "lineNumber": 163
+        },
+        {
+          "caller": "listarInscripcionesEstudiante",
+          "callee": "Inscripcion.findAll",
+          "lineNumber": 169
+        },
+        {
+          "caller": "listarInscripcionesEstudiante",
+          "callee": "inscripciones.map",
+          "lineNumber": 188
+        },
+        {
+          "caller": "listarInscripcionesEstudiante",
+          "callee": "Number",
+          "lineNumber": 188
+        },
+        {
+          "caller": "listarInscripcionesEstudiante",
+          "callee": "inscripciones.map",
+          "lineNumber": 190
+        },
+        {
+          "caller": "listarInscripcionesEstudiante",
+          "callee": "Number",
+          "lineNumber": 191
+        },
+        {
+          "caller": "listarInscripcionesEstudiante",
+          "callee": "Promise.all",
+          "lineNumber": 193
+        },
+        {
+          "caller": "listarInscripcionesEstudiante",
+          "callee": "Leccion.findAll",
+          "lineNumber": 194
+        },
+        {
+          "caller": "listarInscripcionesEstudiante",
+          "callee": "Progreso.findAll",
+          "lineNumber": 198
+        },
+        {
+          "caller": "listarInscripcionesEstudiante",
+          "callee": "agruparPor",
+          "lineNumber": 204
+        },
+        {
+          "caller": "listarInscripcionesEstudiante",
+          "callee": "agruparPor",
+          "lineNumber": 205
+        },
+        {
+          "caller": "listarInscripcionesEstudiante",
+          "callee": "inscripciones.map",
+          "lineNumber": 210
+        },
+        {
+          "caller": "listarInscripcionesEstudiante",
+          "callee": "toInscripcionConAvance",
+          "lineNumber": 210
+        },
+        {
+          "caller": "listarInscripcionesEstudiante",
+          "callee": "leccionesPorCurso.get",
+          "lineNumber": 212
+        },
+        {
+          "caller": "listarInscripcionesEstudiante",
+          "callee": "Number",
+          "lineNumber": 212
+        },
+        {
+          "caller": "listarInscripcionesEstudiante",
+          "callee": "progresosPorInscripcion.get",
+          "lineNumber": 213
+        },
+        {
+          "caller": "listarInscripcionesEstudiante",
+          "callee": "Number",
+          "lineNumber": 213
+        },
+        {
+          "caller": "listarEstudiantesCurso",
+          "callee": "Curso.findByPk",
+          "lineNumber": 218
+        },
+        {
+          "caller": "listarEstudiantesCurso",
+          "callee": "asegurarPropiedadCurso",
+          "lineNumber": 219
+        },
+        {
+          "caller": "listarEstudiantesCurso",
+          "callee": "Inscripcion.findAll",
+          "lineNumber": 221
+        },
+        {
+          "caller": "listarEstudiantesCurso",
+          "callee": "Number",
+          "lineNumber": 233
+        },
+        {
+          "caller": "listarEstudiantesCurso",
+          "callee": "inscripciones.map",
+          "lineNumber": 237
+        },
+        {
+          "caller": "listarEstudiantesCurso",
+          "callee": "Number",
+          "lineNumber": 238
+        },
+        {
+          "caller": "listarEstudiantesCurso",
+          "callee": "Number",
+          "lineNumber": 239
+        },
+        {
+          "caller": "inscribirEstudiante",
+          "callee": "sequelize.transaction",
+          "lineNumber": 248
+        },
+        {
+          "caller": "inscribirEstudiante",
+          "callee": "Curso.findByPk",
+          "lineNumber": 250
+        },
+        {
+          "caller": "inscribirEstudiante",
+          "callee": "Inscripcion.findOne",
+          "lineNumber": 263
+        },
+        {
+          "caller": "inscribirEstudiante",
+          "callee": "Inscripcion.create",
+          "lineNumber": 277
+        },
+        {
+          "caller": "inscribirEstudiante",
+          "callee": "toInscripcion",
+          "lineNumber": 282
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 7,
+        "functionCount": 10,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/services/intento.service.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 211,
+      "nonEmptyLines": 180,
+      "functions": [
+        {
+          "name": "validarRespuestas",
+          "startLine": 15,
+          "endLine": 74,
+          "params": [
+            "preguntas",
+            "respuestas"
+          ]
+        },
+        {
+          "name": "calificarRespuestas",
+          "startLine": 76,
+          "endLine": 103,
+          "params": [
+            "preguntas",
+            "respuestas"
+          ]
+        },
+        {
+          "name": "toIntentoEstado",
+          "startLine": 105,
+          "endLine": 122,
+          "params": [
+            "progreso",
+            "leccion"
+          ]
+        },
+        {
+          "name": "toIntentoResultado",
+          "startLine": 124,
+          "endLine": 129,
+          "params": [
+            "progreso",
+            "leccion",
+            "nota"
+          ]
+        },
+        {
+          "name": "registrarIntento",
+          "startLine": 131,
+          "endLine": 211,
+          "params": [
+            "estudianteId",
+            "leccionId",
+            "respuestas"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "INTENTOS_MAXIMOS",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "calificarRespuestas",
+          "line": 76,
+          "isDefault": false
+        },
+        {
+          "name": "toIntentoEstado",
+          "line": 105,
+          "isDefault": false
+        },
+        {
+          "name": "toIntentoResultado",
+          "line": 124,
+          "isDefault": false
+        },
+        {
+          "name": "registrarIntento",
+          "line": 131,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "validarRespuestas",
+          "callee": "preguntas.map",
+          "lineNumber": 17
+        },
+        {
+          "caller": "validarRespuestas",
+          "callee": "Number",
+          "lineNumber": 17
+        },
+        {
+          "caller": "validarRespuestas",
+          "callee": "respuestas.forEach",
+          "lineNumber": 22
+        },
+        {
+          "caller": "validarRespuestas",
+          "callee": "Number",
+          "lineNumber": 23
+        },
+        {
+          "caller": "validarRespuestas",
+          "callee": "preguntasPorId.get",
+          "lineNumber": 24
+        },
+        {
+          "caller": "validarRespuestas",
+          "callee": "detalles.push",
+          "lineNumber": 27
+        },
+        {
+          "caller": "validarRespuestas",
+          "callee": "respondidas.has",
+          "lineNumber": 34
+        },
+        {
+          "caller": "validarRespuestas",
+          "callee": "detalles.push",
+          "lineNumber": 35
+        },
+        {
+          "caller": "validarRespuestas",
+          "callee": "respondidas.add",
+          "lineNumber": 42
+        },
+        {
+          "caller": "validarRespuestas",
+          "callee": "Number",
+          "lineNumber": 44
+        },
+        {
+          "caller": "validarRespuestas",
+          "callee": "Array.isArray",
+          "lineNumber": 45
+        },
+        {
+          "caller": "validarRespuestas",
+          "callee": "Number.isInteger",
+          "lineNumber": 47
+        },
+        {
+          "caller": "validarRespuestas",
+          "callee": "detalles.push",
+          "lineNumber": 48
+        },
+        {
+          "caller": "validarRespuestas",
+          "callee": "preguntas.filter",
+          "lineNumber": 55
+        },
+        {
+          "caller": "validarRespuestas",
+          "callee": "respondidas.has",
+          "lineNumber": 56
+        },
+        {
+          "caller": "validarRespuestas",
+          "callee": "Number",
+          "lineNumber": 56
+        },
+        {
+          "caller": "validarRespuestas",
+          "callee": "detalles.push",
+          "lineNumber": 60
+        },
+        {
+          "caller": "calificarRespuestas",
+          "callee": "respuestas.map",
+          "lineNumber": 78
+        },
+        {
+          "caller": "calificarRespuestas",
+          "callee": "Number",
+          "lineNumber": 79
+        },
+        {
+          "caller": "calificarRespuestas",
+          "callee": "Number",
+          "lineNumber": 80
+        },
+        {
+          "caller": "calificarRespuestas",
+          "callee": "preguntas.reduce",
+          "lineNumber": 89
+        },
+        {
+          "caller": "calificarRespuestas",
+          "callee": "respuestasPorPregunta.get",
+          "lineNumber": 90
+        },
+        {
+          "caller": "calificarRespuestas",
+          "callee": "Number",
+          "lineNumber": 90
+        },
+        {
+          "caller": "calificarRespuestas",
+          "callee": "Number",
+          "lineNumber": 91
+        },
+        {
+          "caller": "calificarRespuestas",
+          "callee": "Math.round",
+          "lineNumber": 101
+        },
+        {
+          "caller": "toIntentoEstado",
+          "callee": "Number",
+          "lineNumber": 106
+        },
+        {
+          "caller": "toIntentoEstado",
+          "callee": "Number",
+          "lineNumber": 110
+        },
+        {
+          "caller": "toIntentoEstado",
+          "callee": "Number",
+          "lineNumber": 111
+        },
+        {
+          "caller": "toIntentoEstado",
+          "callee": "leccionAprobada",
+          "lineNumber": 116
+        },
+        {
+          "caller": "toIntentoEstado",
+          "callee": "Math.max",
+          "lineNumber": 120
+        },
+        {
+          "caller": "toIntentoResultado",
+          "callee": "toIntentoEstado",
+          "lineNumber": 127
+        },
+        {
+          "caller": "registrarIntento",
+          "callee": "obtenerAccesoLeccion",
+          "lineNumber": 132
+        },
+        {
+          "caller": "registrarIntento",
+          "callee": "asegurarLeccionDesbloqueada",
+          "lineNumber": 146
+        },
+        {
+          "caller": "registrarIntento",
+          "callee": "Pregunta.findAll",
+          "lineNumber": 148
+        },
+        {
+          "caller": "registrarIntento",
+          "callee": "validarRespuestas",
+          "lineNumber": 161
+        },
+        {
+          "caller": "registrarIntento",
+          "callee": "calificarRespuestas",
+          "lineNumber": 162
+        },
+        {
+          "caller": "registrarIntento",
+          "callee": "sequelize.transaction",
+          "lineNumber": 164
+        },
+        {
+          "caller": "registrarIntento",
+          "callee": "Progreso.findOrCreate",
+          "lineNumber": 165
+        },
+        {
+          "caller": "registrarIntento",
+          "callee": "Progreso.findOne",
+          "lineNumber": 178
+        },
+        {
+          "caller": "registrarIntento",
+          "callee": "Number",
+          "lineNumber": 187
+        },
+        {
+          "caller": "registrarIntento",
+          "callee": "Number",
+          "lineNumber": 200
+        },
+        {
+          "caller": "registrarIntento",
+          "callee": "Math.max",
+          "lineNumber": 203
+        },
+        {
+          "caller": "registrarIntento",
+          "callee": "progreso.save",
+          "lineNumber": 207
+        },
+        {
+          "caller": "registrarIntento",
+          "callee": "toIntentoResultado",
+          "lineNumber": 209
+        }
+      ],
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 5,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/services/leccion.service.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 326,
+      "nonEmptyLines": 275,
+      "functions": [
+        {
+          "name": "toLeccionDetalle",
+          "startLine": 21,
+          "endLine": 51,
+          "params": [
+            "leccion"
+          ]
+        },
+        {
+          "name": "toLeccionEstudiante",
+          "startLine": 53,
+          "endLine": 77,
+          "params": [
+            "leccion"
+          ]
+        },
+        {
+          "name": "listarLeccionesDeCurso",
+          "startLine": 79,
+          "endLine": 88,
+          "params": [
+            "cursoId",
+            "transaction"
+          ]
+        },
+        {
+          "name": "listarLeccionesPropias",
+          "startLine": 90,
+          "endLine": 95,
+          "params": [
+            "instructorId",
+            "cursoId"
+          ]
+        },
+        {
+          "name": "obtenerLeccionEstudiante",
+          "startLine": 97,
+          "endLine": 106,
+          "params": [
+            "estudianteId",
+            "leccionId"
+          ]
+        },
+        {
+          "name": "obtenerCuestionarioEstudiante",
+          "startLine": 108,
+          "endLine": 147,
+          "params": [
+            "estudianteId",
+            "leccionId"
+          ]
+        },
+        {
+          "name": "crearLeccionPropia",
+          "startLine": 149,
+          "endLine": 195,
+          "params": [
+            "instructorId",
+            "cursoId",
+            "datos"
+          ]
+        },
+        {
+          "name": "actualizarLeccionPropia",
+          "startLine": 197,
+          "endLine": 232,
+          "params": [
+            "instructorId",
+            "leccionId",
+            "cambios"
+          ]
+        },
+        {
+          "name": "actualizarCuestionarioPropia",
+          "startLine": 234,
+          "endLine": 256,
+          "params": [
+            "instructorId",
+            "leccionId"
+          ]
+        },
+        {
+          "name": "eliminarLeccionPropia",
+          "startLine": 258,
+          "endLine": 284,
+          "params": [
+            "instructorId",
+            "leccionId"
+          ]
+        },
+        {
+          "name": "reordenarLeccionesPropias",
+          "startLine": 286,
+          "endLine": 326,
+          "params": [
+            "instructorId",
+            "cursoId",
+            "ordenIds"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "toLeccionDetalle",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "toLeccionEstudiante",
+          "line": 53,
+          "isDefault": false
+        },
+        {
+          "name": "listarLeccionesPropias",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "obtenerLeccionEstudiante",
+          "line": 97,
+          "isDefault": false
+        },
+        {
+          "name": "obtenerCuestionarioEstudiante",
+          "line": 108,
+          "isDefault": false
+        },
+        {
+          "name": "crearLeccionPropia",
+          "line": 149,
+          "isDefault": false
+        },
+        {
+          "name": "actualizarLeccionPropia",
+          "line": 197,
+          "isDefault": false
+        },
+        {
+          "name": "actualizarCuestionarioPropia",
+          "line": 234,
+          "isDefault": false
+        },
+        {
+          "name": "eliminarLeccionPropia",
+          "line": 258,
+          "isDefault": false
+        },
+        {
+          "name": "reordenarLeccionesPropias",
+          "line": 286,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "toLeccionDetalle",
+          "callee": "leccion.get",
+          "lineNumber": 32
+        },
+        {
+          "caller": "toLeccionDetalle",
+          "callee": "Array.isArray",
+          "lineNumber": 43
+        },
+        {
+          "caller": "toLeccionDetalle",
+          "callee": "[...preguntas]\r\n          .sort((a, b) => Number(a.id) - Number(b.id))\r\n          .map",
+          "lineNumber": 45
+        },
+        {
+          "caller": "toLeccionDetalle",
+          "callee": "[...preguntas]\r\n          .sort",
+          "lineNumber": 45
+        },
+        {
+          "caller": "toLeccionDetalle",
+          "callee": "Number",
+          "lineNumber": 46
+        },
+        {
+          "caller": "toLeccionDetalle",
+          "callee": "Number",
+          "lineNumber": 46
+        },
+        {
+          "caller": "toLeccionEstudiante",
+          "callee": "leccion.get",
+          "lineNumber": 63
+        },
+        {
+          "caller": "listarLeccionesDeCurso",
+          "callee": "Leccion.findAll",
+          "lineNumber": 80
+        },
+        {
+          "caller": "listarLeccionesDeCurso",
+          "callee": "lecciones.map",
+          "lineNumber": 87
+        },
+        {
+          "caller": "listarLeccionesPropias",
+          "callee": "Curso.findByPk",
+          "lineNumber": 91
+        },
+        {
+          "caller": "listarLeccionesPropias",
+          "callee": "asegurarPropiedadCurso",
+          "lineNumber": 92
+        },
+        {
+          "caller": "listarLeccionesPropias",
+          "callee": "listarLeccionesDeCurso",
+          "lineNumber": 94
+        },
+        {
+          "caller": "obtenerLeccionEstudiante",
+          "callee": "obtenerAccesoLeccion",
+          "lineNumber": 98
+        },
+        {
+          "caller": "obtenerLeccionEstudiante",
+          "callee": "asegurarLeccionDesbloqueada",
+          "lineNumber": 103
+        },
+        {
+          "caller": "obtenerLeccionEstudiante",
+          "callee": "toLeccionEstudiante",
+          "lineNumber": 105
+        },
+        {
+          "caller": "obtenerCuestionarioEstudiante",
+          "callee": "obtenerAccesoLeccion",
+          "lineNumber": 109
+        },
+        {
+          "caller": "obtenerCuestionarioEstudiante",
+          "callee": "asegurarLeccionDesbloqueada",
+          "lineNumber": 123
+        },
+        {
+          "caller": "obtenerCuestionarioEstudiante",
+          "callee": "Promise.all",
+          "lineNumber": 125
+        },
+        {
+          "caller": "obtenerCuestionarioEstudiante",
+          "callee": "Pregunta.findAll",
+          "lineNumber": 126
+        },
+        {
+          "caller": "obtenerCuestionarioEstudiante",
+          "callee": "Progreso.findOne",
+          "lineNumber": 132
+        },
+        {
+          "caller": "obtenerCuestionarioEstudiante",
+          "callee": "toLeccionEstudiante",
+          "lineNumber": 142
+        },
+        {
+          "caller": "obtenerCuestionarioEstudiante",
+          "callee": "preguntas.map",
+          "lineNumber": 143
+        },
+        {
+          "caller": "obtenerCuestionarioEstudiante",
+          "callee": "toIntentoEstado",
+          "lineNumber": 145
+        },
+        {
+          "caller": "crearLeccionPropia",
+          "callee": "sequelize.transaction",
+          "lineNumber": 150
+        },
+        {
+          "caller": "crearLeccionPropia",
+          "callee": "obtenerCursoBloqueado",
+          "lineNumber": 151
+        },
+        {
+          "caller": "crearLeccionPropia",
+          "callee": "asegurarPropiedadCurso",
+          "lineNumber": 152
+        },
+        {
+          "caller": "crearLeccionPropia",
+          "callee": "Leccion.max",
+          "lineNumber": 154
+        },
+        {
+          "caller": "crearLeccionPropia",
+          "callee": "Leccion.create",
+          "lineNumber": 161
+        },
+        {
+          "caller": "crearLeccionPropia",
+          "callee": "Number",
+          "lineNumber": 168
+        },
+        {
+          "caller": "crearLeccionPropia",
+          "callee": "toLeccionDetalle",
+          "lineNumber": 175
+        },
+        {
+          "caller": "crearLeccionPropia",
+          "callee": "Pregunta.bulkCreate",
+          "lineNumber": 180
+        },
+        {
+          "caller": "crearLeccionPropia",
+          "callee": "datos.preguntas.map",
+          "lineNumber": 181
+        },
+        {
+          "caller": "crearLeccionPropia",
+          "callee": "toLeccionDetalle",
+          "lineNumber": 191
+        },
+        {
+          "caller": "crearLeccionPropia",
+          "callee": "preguntas.map",
+          "lineNumber": 192
+        },
+        {
+          "caller": "actualizarLeccionPropia",
+          "callee": "Leccion.findByPk",
+          "lineNumber": 198
+        },
+        {
+          "caller": "actualizarLeccionPropia",
+          "callee": "Curso.findByPk",
+          "lineNumber": 204
+        },
+        {
+          "caller": "actualizarLeccionPropia",
+          "callee": "asegurarPropiedadCurso",
+          "lineNumber": 205
+        },
+        {
+          "caller": "actualizarLeccionPropia",
+          "callee": "leccion.save",
+          "lineNumber": 229
+        },
+        {
+          "caller": "actualizarLeccionPropia",
+          "callee": "toLeccionDetalle",
+          "lineNumber": 231
+        },
+        {
+          "caller": "actualizarCuestionarioPropia",
+          "callee": "Leccion.findByPk",
+          "lineNumber": 235
+        },
+        {
+          "caller": "actualizarCuestionarioPropia",
+          "callee": "Curso.findByPk",
+          "lineNumber": 241
+        },
+        {
+          "caller": "actualizarCuestionarioPropia",
+          "callee": "asegurarPropiedadCurso",
+          "lineNumber": 242
+        },
+        {
+          "caller": "actualizarCuestionarioPropia",
+          "callee": "leccion.save",
+          "lineNumber": 253
+        },
+        {
+          "caller": "actualizarCuestionarioPropia",
+          "callee": "toLeccionDetalle",
+          "lineNumber": 255
+        },
+        {
+          "caller": "eliminarLeccionPropia",
+          "callee": "Leccion.findByPk",
+          "lineNumber": 259
+        },
+        {
+          "caller": "eliminarLeccionPropia",
+          "callee": "sequelize.transaction",
+          "lineNumber": 267
+        },
+        {
+          "caller": "eliminarLeccionPropia",
+          "callee": "obtenerCursoBloqueado",
+          "lineNumber": 270
+        },
+        {
+          "caller": "eliminarLeccionPropia",
+          "callee": "asegurarPropiedadCurso",
+          "lineNumber": 271
+        },
+        {
+          "caller": "eliminarLeccionPropia",
+          "callee": "Leccion.findByPk",
+          "lineNumber": 273
+        },
+        {
+          "caller": "eliminarLeccionPropia",
+          "callee": "leccion.destroy",
+          "lineNumber": 282
+        },
+        {
+          "caller": "reordenarLeccionesPropias",
+          "callee": "sequelize.transaction",
+          "lineNumber": 287
+        },
+        {
+          "caller": "reordenarLeccionesPropias",
+          "callee": "obtenerCursoBloqueado",
+          "lineNumber": 288
+        },
+        {
+          "caller": "reordenarLeccionesPropias",
+          "callee": "asegurarPropiedadCurso",
+          "lineNumber": 289
+        },
+        {
+          "caller": "reordenarLeccionesPropias",
+          "callee": "Leccion.findAll",
+          "lineNumber": 291
+        },
+        {
+          "caller": "reordenarLeccionesPropias",
+          "callee": "actuales.map",
+          "lineNumber": 297
+        },
+        {
+          "caller": "reordenarLeccionesPropias",
+          "callee": "Number",
+          "lineNumber": 297
+        },
+        {
+          "caller": "reordenarLeccionesPropias",
+          "callee": "ordenIds.map",
+          "lineNumber": 298
+        },
+        {
+          "caller": "reordenarLeccionesPropias",
+          "callee": "idsRecibidos.some",
+          "lineNumber": 303
+        },
+        {
+          "caller": "reordenarLeccionesPropias",
+          "callee": "idsActuales.has",
+          "lineNumber": 303
+        },
+        {
+          "caller": "reordenarLeccionesPropias",
+          "callee": "idsRecibidos.entries",
+          "lineNumber": 313
+        },
+        {
+          "caller": "reordenarLeccionesPropias",
+          "callee": "Leccion.update",
+          "lineNumber": 318
+        },
+        {
+          "caller": "reordenarLeccionesPropias",
+          "callee": "listarLeccionesDeCurso",
+          "lineNumber": 324
+        }
+      ],
+      "metrics": {
+        "importCount": 7,
+        "exportCount": 10,
+        "functionCount": 11,
+        "classCount": 0
+      }
+    }
+  ]
+}

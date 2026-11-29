@@ -1,0 +1,1760 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/src/services/auth.service.js",
+      "type": "file",
+      "name": "auth.service.js",
+      "filePath": "web/src/services/auth.service.js",
+      "summary": "Maps authentication and profile form actions onto REST requests.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/auth.service.js:loginRequest",
+      "type": "function",
+      "name": "loginRequest",
+      "filePath": "web/src/services/auth.service.js",
+      "lineRange": [
+        3,
+        8
+      ],
+      "summary": "loginRequest supports this workflow. Maps authentication and profile form actions onto REST requests.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/auth.service.js:registerRequest",
+      "type": "function",
+      "name": "registerRequest",
+      "filePath": "web/src/services/auth.service.js",
+      "lineRange": [
+        10,
+        15
+      ],
+      "summary": "registerRequest supports this workflow. Maps authentication and profile form actions onto REST requests.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/auth.service.js:fetchCurrentUser",
+      "type": "function",
+      "name": "fetchCurrentUser",
+      "filePath": "web/src/services/auth.service.js",
+      "lineRange": [
+        17,
+        19
+      ],
+      "summary": "fetchCurrentUser supports this workflow. Maps authentication and profile form actions onto REST requests.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/auth.service.js:updateCurrentUser",
+      "type": "function",
+      "name": "updateCurrentUser",
+      "filePath": "web/src/services/auth.service.js",
+      "lineRange": [
+        21,
+        27
+      ],
+      "summary": "updateCurrentUser supports this workflow. Maps authentication and profile form actions onto REST requests.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "file:web/src/services/inscripcion.service.js",
+      "type": "file",
+      "name": "inscripcion.service.js",
+      "filePath": "web/src/services/inscripcion.service.js",
+      "summary": "Requests enrollments and instructor rosters, and normalizes enrollment and progress data for the UI.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/inscripcion.service.js:inscribirCurso",
+      "type": "function",
+      "name": "inscribirCurso",
+      "filePath": "web/src/services/inscripcion.service.js",
+      "lineRange": [
+        3,
+        8
+      ],
+      "summary": "inscribirCurso supports this workflow. Requests enrollments and instructor rosters, and normalizes enrollment and progress data for the UI.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/inscripcion.service.js:listarMisInscripciones",
+      "type": "function",
+      "name": "listarMisInscripciones",
+      "filePath": "web/src/services/inscripcion.service.js",
+      "lineRange": [
+        10,
+        13
+      ],
+      "summary": "List mis inscripciones for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/inscripcion.service.js:listarEstudiantesCurso",
+      "type": "function",
+      "name": "listarEstudiantesCurso",
+      "filePath": "web/src/services/inscripcion.service.js",
+      "lineRange": [
+        15,
+        19
+      ],
+      "summary": "List estudiantes curso for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/inscripcion.service.js:esInscripcionDuplicada",
+      "type": "function",
+      "name": "esInscripcionDuplicada",
+      "filePath": "web/src/services/inscripcion.service.js",
+      "lineRange": [
+        21,
+        23
+      ],
+      "summary": "esInscripcionDuplicada supports this workflow. Requests enrollments and instructor rosters, and normalizes enrollment and progress data for the UI.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/inscripcion.service.js:normalizarInscripciones",
+      "type": "function",
+      "name": "normalizarInscripciones",
+      "filePath": "web/src/services/inscripcion.service.js",
+      "lineRange": [
+        25,
+        53
+      ],
+      "summary": "Normalize inscripciones for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/inscripcion.service.js:estaInscritoEn",
+      "type": "function",
+      "name": "estaInscritoEn",
+      "filePath": "web/src/services/inscripcion.service.js",
+      "lineRange": [
+        55,
+        59
+      ],
+      "summary": "estaInscritoEn supports this workflow. Requests enrollments and instructor rosters, and normalizes enrollment and progress data for the UI.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/inscripcion.service.js:porcentajeAvanceInscripcion",
+      "type": "function",
+      "name": "porcentajeAvanceInscripcion",
+      "filePath": "web/src/services/inscripcion.service.js",
+      "lineRange": [
+        61,
+        69
+      ],
+      "summary": "porcentajeAvanceInscripcion supports this workflow. Requests enrollments and instructor rosters, and normalizes enrollment and progress data for the UI.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "file:web/src/services/leccion.service.js",
+      "type": "file",
+      "name": "leccion.service.js",
+      "filePath": "web/src/services/leccion.service.js",
+      "summary": "Requests lessons, outlines, quiz attempts, completion, and instructor lesson edits.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/leccion.service.js:obtenerLeccion",
+      "type": "function",
+      "name": "obtenerLeccion",
+      "filePath": "web/src/services/leccion.service.js",
+      "lineRange": [
+        3,
+        5
+      ],
+      "summary": "Load leccion for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/leccion.service.js:obtenerCuestionarioEstudiante",
+      "type": "function",
+      "name": "obtenerCuestionarioEstudiante",
+      "filePath": "web/src/services/leccion.service.js",
+      "lineRange": [
+        7,
+        11
+      ],
+      "summary": "Load cuestionario estudiante for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/leccion.service.js:enviarIntento",
+      "type": "function",
+      "name": "enviarIntento",
+      "filePath": "web/src/services/leccion.service.js",
+      "lineRange": [
+        13,
+        19
+      ],
+      "summary": "Send intento for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/leccion.service.js:obtenerTemarioEstudiante",
+      "type": "function",
+      "name": "obtenerTemarioEstudiante",
+      "filePath": "web/src/services/leccion.service.js",
+      "lineRange": [
+        21,
+        25
+      ],
+      "summary": "Load temario estudiante for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/leccion.service.js:completarLeccion",
+      "type": "function",
+      "name": "completarLeccion",
+      "filePath": "web/src/services/leccion.service.js",
+      "lineRange": [
+        27,
+        32
+      ],
+      "summary": "Complete leccion for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/leccion.service.js:crearLeccion",
+      "type": "function",
+      "name": "crearLeccion",
+      "filePath": "web/src/services/leccion.service.js",
+      "lineRange": [
+        34,
+        40
+      ],
+      "summary": "Create leccion for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/leccion.service.js:actualizarLeccion",
+      "type": "function",
+      "name": "actualizarLeccion",
+      "filePath": "web/src/services/leccion.service.js",
+      "lineRange": [
+        42,
+        48
+      ],
+      "summary": "Update leccion for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/leccion.service.js:eliminarLeccion",
+      "type": "function",
+      "name": "eliminarLeccion",
+      "filePath": "web/src/services/leccion.service.js",
+      "lineRange": [
+        50,
+        55
+      ],
+      "summary": "Remove leccion for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/leccion.service.js:reordenarLecciones",
+      "type": "function",
+      "name": "reordenarLecciones",
+      "filePath": "web/src/services/leccion.service.js",
+      "lineRange": [
+        57,
+        63
+      ],
+      "summary": "Sends the ordered lesson identifiers for a course to the instructor endpoint.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "file:web/src/services/pregunta.service.js",
+      "type": "file",
+      "name": "pregunta.service.js",
+      "filePath": "web/src/services/pregunta.service.js",
+      "summary": "Sends instructor actions for questions and quiz configuration to the API.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/pregunta.service.js:crearPregunta",
+      "type": "function",
+      "name": "crearPregunta",
+      "filePath": "web/src/services/pregunta.service.js",
+      "lineRange": [
+        3,
+        9
+      ],
+      "summary": "Create pregunta for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/pregunta.service.js:actualizarPregunta",
+      "type": "function",
+      "name": "actualizarPregunta",
+      "filePath": "web/src/services/pregunta.service.js",
+      "lineRange": [
+        11,
+        17
+      ],
+      "summary": "Update pregunta for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/pregunta.service.js:eliminarPregunta",
+      "type": "function",
+      "name": "eliminarPregunta",
+      "filePath": "web/src/services/pregunta.service.js",
+      "lineRange": [
+        19,
+        24
+      ],
+      "summary": "Remove pregunta for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/pregunta.service.js:actualizarCuestionario",
+      "type": "function",
+      "name": "actualizarCuestionario",
+      "filePath": "web/src/services/pregunta.service.js",
+      "lineRange": [
+        26,
+        32
+      ],
+      "summary": "Update cuestionario for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "file:web/src/utils/courseError.js",
+      "type": "file",
+      "name": "courseError.js",
+      "filePath": "web/src/utils/courseError.js",
+      "summary": "Translates course API errors into messages suitable for course workflows.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/courseError.js:mensajeErrorCurso",
+      "type": "function",
+      "name": "mensajeErrorCurso",
+      "filePath": "web/src/utils/courseError.js",
+      "lineRange": [
+        3,
+        9
+      ],
+      "summary": "mensajeErrorCurso supports this workflow. Translates course API errors into messages suitable for course workflows.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "file:web/src/utils/initials.js",
+      "type": "file",
+      "name": "initials.js",
+      "filePath": "web/src/utils/initials.js",
+      "summary": "Derives display initials from names for avatar fallbacks.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/initials.js:getInitials",
+      "type": "function",
+      "name": "getInitials",
+      "filePath": "web/src/utils/initials.js",
+      "lineRange": [
+        1,
+        9
+      ],
+      "summary": "getInitials supports this workflow. Derives display initials from names for avatar fallbacks.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "file:web/src/utils/lessonState.js",
+      "type": "file",
+      "name": "lessonState.js",
+      "filePath": "web/src/utils/lessonState.js",
+      "summary": "Normalizes lesson state, maps blocked or unenrolled errors, and identifies lesson navigation targets.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/lessonState.js:normalizarEstadoLeccion",
+      "type": "function",
+      "name": "normalizarEstadoLeccion",
+      "filePath": "web/src/utils/lessonState.js",
+      "lineRange": [
+        11,
+        13
+      ],
+      "summary": "Normalize estado leccion for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/lessonState.js:puedeAbrirLeccion",
+      "type": "function",
+      "name": "puedeAbrirLeccion",
+      "filePath": "web/src/utils/lessonState.js",
+      "lineRange": [
+        15,
+        19
+      ],
+      "summary": "puedeAbrirLeccion supports this workflow. Normalizes lesson state, maps blocked or unenrolled errors, and identifies lesson navigation targets.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/lessonState.js:esLeccionBloqueada",
+      "type": "function",
+      "name": "esLeccionBloqueada",
+      "filePath": "web/src/utils/lessonState.js",
+      "lineRange": [
+        21,
+        23
+      ],
+      "summary": "esLeccionBloqueada supports this workflow. Normalizes lesson state, maps blocked or unenrolled errors, and identifies lesson navigation targets.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/lessonState.js:esNoInscrito",
+      "type": "function",
+      "name": "esNoInscrito",
+      "filePath": "web/src/utils/lessonState.js",
+      "lineRange": [
+        25,
+        27
+      ],
+      "summary": "esNoInscrito supports this workflow. Normalizes lesson state, maps blocked or unenrolled errors, and identifies lesson navigation targets.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/lessonState.js:clasificarErrorLeccion",
+      "type": "function",
+      "name": "clasificarErrorLeccion",
+      "filePath": "web/src/utils/lessonState.js",
+      "lineRange": [
+        29,
+        59
+      ],
+      "summary": "clasificarErrorLeccion supports this workflow. Normalizes lesson state, maps blocked or unenrolled errors, and identifies lesson navigation targets.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/lessonState.js:rutaLeccion",
+      "type": "function",
+      "name": "rutaLeccion",
+      "filePath": "web/src/utils/lessonState.js",
+      "lineRange": [
+        61,
+        63
+      ],
+      "summary": "rutaLeccion supports this workflow. Normalizes lesson state, maps blocked or unenrolled errors, and identifies lesson navigation targets.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/lessonState.js:siguienteLeccion",
+      "type": "function",
+      "name": "siguienteLeccion",
+      "filePath": "web/src/utils/lessonState.js",
+      "lineRange": [
+        65,
+        73
+      ],
+      "summary": "siguienteLeccion supports this workflow. Normalizes lesson state, maps blocked or unenrolled errors, and identifies lesson navigation targets.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/lessonState.js:siguienteLeccionDespuesDe",
+      "type": "function",
+      "name": "siguienteLeccionDespuesDe",
+      "filePath": "web/src/utils/lessonState.js",
+      "lineRange": [
+        78,
+        88
+      ],
+      "summary": "siguienteLeccionDespuesDe supports this workflow. Normalizes lesson state, maps blocked or unenrolled errors, and identifies lesson navigation targets.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "file:web/src/utils/media.js",
+      "type": "file",
+      "name": "media.js",
+      "filePath": "web/src/utils/media.js",
+      "summary": "Normalizes API-hosted asset URLs and classifies supported video sources.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/media.js:resolverRecurso",
+      "type": "function",
+      "name": "resolverRecurso",
+      "filePath": "web/src/utils/media.js",
+      "lineRange": [
+        13,
+        23
+      ],
+      "summary": "Resolve recurso for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/media.js:obtenerFuenteVideo",
+      "type": "function",
+      "name": "obtenerFuenteVideo",
+      "filePath": "web/src/utils/media.js",
+      "lineRange": [
+        29,
+        54
+      ],
+      "summary": "Load fuente video for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "file:web/src/utils/quizState.js",
+      "type": "file",
+      "name": "quizState.js",
+      "filePath": "web/src/utils/quizState.js",
+      "summary": "Normalizes server attempt data and converts UI answer selection into the attempt payload.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/quizState.js:normalizarIntento",
+      "type": "function",
+      "name": "normalizarIntento",
+      "filePath": "web/src/utils/quizState.js",
+      "lineRange": [
+        15,
+        26
+      ],
+      "summary": "Coerces fields in the attempt payload and preserves current and best grade separately.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/quizState.js:totalIntentos",
+      "type": "function",
+      "name": "totalIntentos",
+      "filePath": "web/src/utils/quizState.js",
+      "lineRange": [
+        28,
+        30
+      ],
+      "summary": "totalIntentos supports this workflow. Normalizes server attempt data and converts UI answer selection into the attempt payload.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/quizState.js:crearSeleccionInicial",
+      "type": "function",
+      "name": "crearSeleccionInicial",
+      "filePath": "web/src/utils/quizState.js",
+      "lineRange": [
+        32,
+        37
+      ],
+      "summary": "Create seleccion inicial for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/quizState.js:respuestaSeleccionada",
+      "type": "function",
+      "name": "respuestaSeleccionada",
+      "filePath": "web/src/utils/quizState.js",
+      "lineRange": [
+        39,
+        42
+      ],
+      "summary": "respuestaSeleccionada supports this workflow. Normalizes server attempt data and converts UI answer selection into the attempt payload.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/quizState.js:respuestasPendientes",
+      "type": "function",
+      "name": "respuestasPendientes",
+      "filePath": "web/src/utils/quizState.js",
+      "lineRange": [
+        44,
+        48
+      ],
+      "summary": "respuestasPendientes supports this workflow. Normalizes server attempt data and converts UI answer selection into the attempt payload.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/quizState.js:aRespuestas",
+      "type": "function",
+      "name": "aRespuestas",
+      "filePath": "web/src/utils/quizState.js",
+      "lineRange": [
+        50,
+        55
+      ],
+      "summary": "aRespuestas supports this workflow. Normalizes server attempt data and converts UI answer selection into the attempt payload.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "file:web/test/auth-api.test.js",
+      "type": "file",
+      "name": "auth-api.test.js",
+      "filePath": "web/test/auth-api.test.js",
+      "summary": "Tests REST client calls for login, registration, profile updates, and authentication error handling.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "testing",
+        "verification"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/src/services/auth.service.js",
+      "target": "function:web/src/services/auth.service.js:loginRequest",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/auth.service.js",
+      "target": "function:web/src/services/auth.service.js:loginRequest",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/auth.service.js",
+      "target": "function:web/src/services/auth.service.js:registerRequest",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/auth.service.js",
+      "target": "function:web/src/services/auth.service.js:registerRequest",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/auth.service.js",
+      "target": "function:web/src/services/auth.service.js:fetchCurrentUser",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/auth.service.js",
+      "target": "function:web/src/services/auth.service.js:fetchCurrentUser",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/auth.service.js",
+      "target": "function:web/src/services/auth.service.js:updateCurrentUser",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/auth.service.js",
+      "target": "function:web/src/services/auth.service.js:updateCurrentUser",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/auth.service.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "function:web/src/services/inscripcion.service.js:inscribirCurso",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "function:web/src/services/inscripcion.service.js:inscribirCurso",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "function:web/src/services/inscripcion.service.js:listarMisInscripciones",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "function:web/src/services/inscripcion.service.js:listarMisInscripciones",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "function:web/src/services/inscripcion.service.js:listarEstudiantesCurso",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "function:web/src/services/inscripcion.service.js:listarEstudiantesCurso",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "function:web/src/services/inscripcion.service.js:esInscripcionDuplicada",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "function:web/src/services/inscripcion.service.js:esInscripcionDuplicada",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "function:web/src/services/inscripcion.service.js:normalizarInscripciones",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "function:web/src/services/inscripcion.service.js:normalizarInscripciones",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "function:web/src/services/inscripcion.service.js:estaInscritoEn",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "function:web/src/services/inscripcion.service.js:estaInscritoEn",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "function:web/src/services/inscripcion.service.js:porcentajeAvanceInscripcion",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "function:web/src/services/inscripcion.service.js:porcentajeAvanceInscripcion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:obtenerLeccion",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:obtenerLeccion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:obtenerCuestionarioEstudiante",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:obtenerCuestionarioEstudiante",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:enviarIntento",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:enviarIntento",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:obtenerTemarioEstudiante",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:obtenerTemarioEstudiante",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:completarLeccion",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:completarLeccion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:crearLeccion",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:crearLeccion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:actualizarLeccion",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:actualizarLeccion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:eliminarLeccion",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:eliminarLeccion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:reordenarLecciones",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "function:web/src/services/leccion.service.js:reordenarLecciones",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/pregunta.service.js",
+      "target": "function:web/src/services/pregunta.service.js:crearPregunta",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/pregunta.service.js",
+      "target": "function:web/src/services/pregunta.service.js:crearPregunta",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/pregunta.service.js",
+      "target": "function:web/src/services/pregunta.service.js:actualizarPregunta",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/pregunta.service.js",
+      "target": "function:web/src/services/pregunta.service.js:actualizarPregunta",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/pregunta.service.js",
+      "target": "function:web/src/services/pregunta.service.js:eliminarPregunta",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/pregunta.service.js",
+      "target": "function:web/src/services/pregunta.service.js:eliminarPregunta",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/pregunta.service.js",
+      "target": "function:web/src/services/pregunta.service.js:actualizarCuestionario",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/pregunta.service.js",
+      "target": "function:web/src/services/pregunta.service.js:actualizarCuestionario",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/pregunta.service.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/courseError.js",
+      "target": "function:web/src/utils/courseError.js:mensajeErrorCurso",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/courseError.js",
+      "target": "function:web/src/utils/courseError.js:mensajeErrorCurso",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/initials.js",
+      "target": "function:web/src/utils/initials.js:getInitials",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/initials.js",
+      "target": "function:web/src/utils/initials.js:getInitials",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "function:web/src/utils/lessonState.js:normalizarEstadoLeccion",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "function:web/src/utils/lessonState.js:normalizarEstadoLeccion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "function:web/src/utils/lessonState.js:puedeAbrirLeccion",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "function:web/src/utils/lessonState.js:puedeAbrirLeccion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "function:web/src/utils/lessonState.js:esLeccionBloqueada",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "function:web/src/utils/lessonState.js:esLeccionBloqueada",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "function:web/src/utils/lessonState.js:esNoInscrito",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "function:web/src/utils/lessonState.js:esNoInscrito",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "function:web/src/utils/lessonState.js:clasificarErrorLeccion",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "function:web/src/utils/lessonState.js:clasificarErrorLeccion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "function:web/src/utils/lessonState.js:rutaLeccion",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "function:web/src/utils/lessonState.js:rutaLeccion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "function:web/src/utils/lessonState.js:siguienteLeccion",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "function:web/src/utils/lessonState.js:siguienteLeccion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "function:web/src/utils/lessonState.js:siguienteLeccionDespuesDe",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "function:web/src/utils/lessonState.js:siguienteLeccionDespuesDe",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/media.js",
+      "target": "function:web/src/utils/media.js:resolverRecurso",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/media.js",
+      "target": "function:web/src/utils/media.js:resolverRecurso",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/media.js",
+      "target": "function:web/src/utils/media.js:obtenerFuenteVideo",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/media.js",
+      "target": "function:web/src/utils/media.js:obtenerFuenteVideo",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/media.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/quizState.js",
+      "target": "function:web/src/utils/quizState.js:normalizarIntento",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/quizState.js",
+      "target": "function:web/src/utils/quizState.js:normalizarIntento",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/quizState.js",
+      "target": "function:web/src/utils/quizState.js:totalIntentos",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/quizState.js",
+      "target": "function:web/src/utils/quizState.js:totalIntentos",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/quizState.js",
+      "target": "function:web/src/utils/quizState.js:crearSeleccionInicial",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/quizState.js",
+      "target": "function:web/src/utils/quizState.js:crearSeleccionInicial",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/quizState.js",
+      "target": "function:web/src/utils/quizState.js:respuestaSeleccionada",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/quizState.js",
+      "target": "function:web/src/utils/quizState.js:respuestaSeleccionada",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/quizState.js",
+      "target": "function:web/src/utils/quizState.js:respuestasPendientes",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/quizState.js",
+      "target": "function:web/src/utils/quizState.js:respuestasPendientes",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/quizState.js",
+      "target": "function:web/src/utils/quizState.js:aRespuestas",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/quizState.js",
+      "target": "function:web/src/utils/quizState.js:aRespuestas",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/auth-api.test.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/auth-api.test.js",
+      "target": "file:web/src/services/auth.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/auth.service.js",
+      "target": "file:web/test/auth-api.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/courseError.js",
+      "target": "file:web/test/course-error.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "file:web/test/course-students.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/inscripcion.service.js",
+      "target": "file:web/test/inscripciones-frontend.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "file:web/test/instructor-lessons.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/pregunta.service.js",
+      "target": "file:web/test/instructor-questions.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "file:web/test/lesson-view.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/lessonState.js",
+      "target": "file:web/test/lesson-view.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/leccion.service.js",
+      "target": "file:web/test/quiz-attempt.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/quizState.js",
+      "target": "file:web/test/quiz-attempt.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/auth.service.js:loginRequest",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/auth.service.js:registerRequest",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/auth.service.js:fetchCurrentUser",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/auth.service.js:updateCurrentUser",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/inscripcion.service.js:inscribirCurso",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/inscripcion.service.js:listarMisInscripciones",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/inscripcion.service.js:listarEstudiantesCurso",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/inscripcion.service.js:estaInscritoEn",
+      "target": "function:web/src/services/inscripcion.service.js:normalizarInscripciones",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/leccion.service.js:obtenerLeccion",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/leccion.service.js:obtenerCuestionarioEstudiante",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/leccion.service.js:enviarIntento",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/leccion.service.js:obtenerTemarioEstudiante",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/leccion.service.js:completarLeccion",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/leccion.service.js:crearLeccion",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/leccion.service.js:actualizarLeccion",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/leccion.service.js:eliminarLeccion",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/leccion.service.js:reordenarLecciones",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/pregunta.service.js:crearPregunta",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/pregunta.service.js:actualizarPregunta",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/pregunta.service.js:eliminarPregunta",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/pregunta.service.js:actualizarCuestionario",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/utils/lessonState.js:puedeAbrirLeccion",
+      "target": "function:web/src/utils/lessonState.js:normalizarEstadoLeccion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/utils/lessonState.js:clasificarErrorLeccion",
+      "target": "function:web/src/utils/lessonState.js:esLeccionBloqueada",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/utils/lessonState.js:clasificarErrorLeccion",
+      "target": "function:web/src/utils/lessonState.js:esNoInscrito",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/utils/lessonState.js:siguienteLeccion",
+      "target": "function:web/src/utils/lessonState.js:normalizarEstadoLeccion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/utils/lessonState.js:siguienteLeccionDespuesDe",
+      "target": "function:web/src/utils/lessonState.js:normalizarEstadoLeccion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/utils/media.js:obtenerFuenteVideo",
+      "target": "function:web/src/utils/media.js:resolverRecurso",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/utils/quizState.js:respuestasPendientes",
+      "target": "function:web/src/utils/quizState.js:respuestaSeleccionada",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/utils/quizState.js:aRespuestas",
+      "target": "function:web/src/utils/quizState.js:respuestaSeleccionada",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    }
+  ]
+}

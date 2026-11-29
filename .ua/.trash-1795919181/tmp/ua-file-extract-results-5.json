@@ -1,0 +1,4804 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 28,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 28,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 28,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "web/src/pages/instructor/AnalyticsOverview.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 296,
+      "nonEmptyLines": 281,
+      "functions": [
+        {
+          "name": "ResumenAnaliticas",
+          "startLine": 20,
+          "endLine": 42,
+          "params": []
+        },
+        {
+          "name": "EmbudoRetencion",
+          "startLine": 44,
+          "endLine": 140,
+          "params": []
+        },
+        {
+          "name": "DistribucionProgreso",
+          "startLine": 142,
+          "endLine": 183,
+          "params": []
+        },
+        {
+          "name": "EstudiantesInscritos",
+          "startLine": 185,
+          "endLine": 241,
+          "params": []
+        },
+        {
+          "name": "DesempenoCuestionario",
+          "startLine": 243,
+          "endLine": 296,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ResumenAnaliticas",
+          "line": 20,
+          "isDefault": false
+        },
+        {
+          "name": "EmbudoRetencion",
+          "line": 44,
+          "isDefault": false
+        },
+        {
+          "name": "DistribucionProgreso",
+          "line": 142,
+          "isDefault": false
+        },
+        {
+          "name": "EstudiantesInscritos",
+          "line": 185,
+          "isDefault": false
+        },
+        {
+          "name": "DesempenoCuestionario",
+          "line": 243,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "ResumenAnaliticas",
+          "callee": "tarjetasAnaliticas(curso).map",
+          "lineNumber": 23
+        },
+        {
+          "caller": "ResumenAnaliticas",
+          "callee": "tarjetasAnaliticas",
+          "lineNumber": 23
+        },
+        {
+          "caller": "EmbudoRetencion",
+          "callee": "describirMayorDesercion",
+          "lineNumber": 45
+        },
+        {
+          "caller": "EmbudoRetencion",
+          "callee": "embudo.map",
+          "lineNumber": 72
+        },
+        {
+          "caller": "EmbudoRetencion",
+          "callee": "Number",
+          "lineNumber": 73
+        },
+        {
+          "caller": "EmbudoRetencion",
+          "callee": "Number",
+          "lineNumber": 74
+        },
+        {
+          "caller": "EmbudoRetencion",
+          "callee": "Number",
+          "lineNumber": 75
+        },
+        {
+          "caller": "EmbudoRetencion",
+          "callee": "formatearPorcentaje",
+          "lineNumber": 105
+        },
+        {
+          "caller": "EmbudoRetencion",
+          "callee": "formatearPorcentaje",
+          "lineNumber": 111
+        },
+        {
+          "caller": "EmbudoRetencion",
+          "callee": "anchoBarra",
+          "lineNumber": 118
+        },
+        {
+          "caller": "DistribucionProgreso",
+          "callee": "distribucion.map",
+          "lineNumber": 155
+        },
+        {
+          "caller": "DistribucionProgreso",
+          "callee": "formatearPorcentaje",
+          "lineNumber": 162
+        },
+        {
+          "caller": "DistribucionProgreso",
+          "callee": "formatearPorcentaje",
+          "lineNumber": 168
+        },
+        {
+          "caller": "DistribucionProgreso",
+          "callee": "anchoBarra",
+          "lineNumber": 175
+        },
+        {
+          "caller": "DesempenoCuestionario",
+          "callee": "cuestionario.intentos.map",
+          "lineNumber": 266
+        },
+        {
+          "caller": "DesempenoCuestionario",
+          "callee": "formatearNota",
+          "lineNumber": 276
+        }
+      ],
+      "metrics": {
+        "importCount": 6,
+        "exportCount": 5,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/pages/instructor/AnalyticsPage.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 213,
+      "nonEmptyLines": 195,
+      "functions": [
+        {
+          "name": "AnalyticsPage",
+          "startLine": 27,
+          "endLine": 213,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "AnalyticsPage",
+          "line": 27,
+          "isDefault": true
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "AnalyticsPage",
+          "callee": "useFetch",
+          "lineNumber": 28
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "useSearchParams",
+          "lineNumber": 30
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "useState",
+          "lineNumber": 31
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "searchParams.get",
+          "lineNumber": 32
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "useEffect",
+          "lineNumber": 35
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "cursos.some",
+          "lineNumber": 40
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "String",
+          "lineNumber": 40
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "setCursoId",
+          "lineNumber": 43
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "String",
+          "lineNumber": 43
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "useFetch",
+          "lineNumber": 47
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "obtenerAnaliticasCurso",
+          "lineNumber": 48
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "Promise.resolve",
+          "lineNumber": 48
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "useFetch",
+          "lineNumber": 51
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "listarEstudiantesCurso",
+          "lineNumber": 52
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "Promise.resolve",
+          "lineNumber": 52
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "cursos.find",
+          "lineNumber": 58
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "String",
+          "lineNumber": 58
+        },
+        {
+          "caller": "seleccionarCurso",
+          "callee": "String",
+          "lineNumber": 63
+        },
+        {
+          "caller": "seleccionarCurso",
+          "callee": "setCursoId",
+          "lineNumber": 65
+        },
+        {
+          "caller": "seleccionarCurso",
+          "callee": "setSearchParams",
+          "lineNumber": 66
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "seleccionarCurso",
+          "lineNumber": 125
+        },
+        {
+          "caller": "AnalyticsPage",
+          "callee": "cursos.map",
+          "lineNumber": 128
+        }
+      ],
+      "metrics": {
+        "importCount": 8,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/pages/instructor/CourseEditorPage.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 422,
+      "nonEmptyLines": 382,
+      "functions": [
+        {
+          "name": "CourseForm",
+          "startLine": 30,
+          "endLine": 364,
+          "params": []
+        },
+        {
+          "name": "ExistingCourse",
+          "startLine": 366,
+          "endLine": 399,
+          "params": []
+        },
+        {
+          "name": "CourseEditorPage",
+          "startLine": 401,
+          "endLine": 422,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "CourseEditorPage",
+          "line": 401,
+          "isDefault": true
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CourseForm",
+          "callee": "useNavigate",
+          "lineNumber": 31
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "useState",
+          "lineNumber": 32
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "useState",
+          "lineNumber": 33
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "useState",
+          "lineNumber": 34
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "useState",
+          "lineNumber": 35
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "useState",
+          "lineNumber": 36
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "useState",
+          "lineNumber": 37
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "useState",
+          "lineNumber": 38
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "useState",
+          "lineNumber": 39
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "useState",
+          "lineNumber": 40
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "useRef",
+          "lineNumber": 41
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "useEffect",
+          "lineNumber": 56
+        },
+        {
+          "caller": "warnUnsaved",
+          "callee": "event.preventDefault",
+          "lineNumber": 60
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "window.addEventListener",
+          "lineNumber": 64
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "window.removeEventListener",
+          "lineNumber": 65
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "useEffect",
+          "lineNumber": 68
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "URL.revokeObjectURL",
+          "lineNumber": 70
+        },
+        {
+          "caller": "limpiarPreviewTemporal",
+          "callee": "URL.revokeObjectURL",
+          "lineNumber": 76
+        },
+        {
+          "caller": "field",
+          "callee": "setValues",
+          "lineNumber": 88
+        },
+        {
+          "caller": "field",
+          "callee": "setErrors",
+          "lineNumber": 89
+        },
+        {
+          "caller": "field",
+          "callee": "setNotice",
+          "lineNumber": 90
+        },
+        {
+          "caller": "field",
+          "callee": "setDirty",
+          "lineNumber": 91
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "validarArchivoPortada",
+          "lineNumber": 101
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setErrors",
+          "lineNumber": 103
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setNotice",
+          "lineNumber": 104
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "limpiarPreviewTemporal",
+          "lineNumber": 108
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "URL.createObjectURL",
+          "lineNumber": 109
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setPreviewPortada",
+          "lineNumber": 111
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setArchivoPortada",
+          "lineNumber": 112
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setNombrePortada",
+          "lineNumber": 113
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setErrors",
+          "lineNumber": 114
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setNotice",
+          "lineNumber": 115
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setDirty",
+          "lineNumber": 116
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setUploading",
+          "lineNumber": 120
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "subirPortada",
+          "lineNumber": 122
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setValues",
+          "lineNumber": 123
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setPreviewPortada",
+          "lineNumber": 124
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setArchivoPortada",
+          "lineNumber": 125
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setNombrePortada",
+          "lineNumber": 126
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "limpiarPreviewTemporal",
+          "lineNumber": 127
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setNotice",
+          "lineNumber": 128
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "limpiarPreviewTemporal",
+          "lineNumber": 130
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setPreviewPortada",
+          "lineNumber": 131
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setArchivoPortada",
+          "lineNumber": 132
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setNombrePortada",
+          "lineNumber": 133
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setErrors",
+          "lineNumber": 134
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setNotice",
+          "lineNumber": 135
+        },
+        {
+          "caller": "procesarPortada",
+          "callee": "setUploading",
+          "lineNumber": 137
+        },
+        {
+          "caller": "rechazarPortada",
+          "callee": "setErrors",
+          "lineNumber": 145
+        },
+        {
+          "caller": "rechazarPortada",
+          "callee": "setNotice",
+          "lineNumber": 146
+        },
+        {
+          "caller": "quitarPortada",
+          "callee": "setNotice",
+          "lineNumber": 152
+        },
+        {
+          "caller": "quitarPortada",
+          "callee": "limpiarPreviewTemporal",
+          "lineNumber": 155
+        },
+        {
+          "caller": "quitarPortada",
+          "callee": "setArchivoPortada",
+          "lineNumber": 156
+        },
+        {
+          "caller": "quitarPortada",
+          "callee": "setNombrePortada",
+          "lineNumber": 157
+        },
+        {
+          "caller": "quitarPortada",
+          "callee": "setPreviewPortada",
+          "lineNumber": 158
+        },
+        {
+          "caller": "quitarPortada",
+          "callee": "setErrors",
+          "lineNumber": 159
+        },
+        {
+          "caller": "quitarPortada",
+          "callee": "setPreviewPortada",
+          "lineNumber": 164
+        },
+        {
+          "caller": "quitarPortada",
+          "callee": "setUploading",
+          "lineNumber": 168
+        },
+        {
+          "caller": "quitarPortada",
+          "callee": "eliminarPortada",
+          "lineNumber": 170
+        },
+        {
+          "caller": "quitarPortada",
+          "callee": "setValues",
+          "lineNumber": 171
+        },
+        {
+          "caller": "quitarPortada",
+          "callee": "setPreviewPortada",
+          "lineNumber": 172
+        },
+        {
+          "caller": "quitarPortada",
+          "callee": "setNotice",
+          "lineNumber": 173
+        },
+        {
+          "caller": "quitarPortada",
+          "callee": "setNotice",
+          "lineNumber": 175
+        },
+        {
+          "caller": "quitarPortada",
+          "callee": "setUploading",
+          "lineNumber": 177
+        },
+        {
+          "caller": "save",
+          "callee": "event.preventDefault",
+          "lineNumber": 182
+        },
+        {
+          "caller": "save",
+          "callee": "validarCurso",
+          "lineNumber": 184
+        },
+        {
+          "caller": "save",
+          "callee": "setErrors",
+          "lineNumber": 185
+        },
+        {
+          "caller": "save",
+          "callee": "setNotice",
+          "lineNumber": 186
+        },
+        {
+          "caller": "save",
+          "callee": "Object.keys",
+          "lineNumber": 187
+        },
+        {
+          "caller": "save",
+          "callee": "setSaving",
+          "lineNumber": 189
+        },
+        {
+          "caller": "save",
+          "callee": "actualizarCurso",
+          "lineNumber": 192
+        },
+        {
+          "caller": "save",
+          "callee": "setValues",
+          "lineNumber": 193
+        },
+        {
+          "caller": "save",
+          "callee": "setPreviewPortada",
+          "lineNumber": 194
+        },
+        {
+          "caller": "save",
+          "callee": "setNotice",
+          "lineNumber": 195
+        },
+        {
+          "caller": "save",
+          "callee": "setDirty",
+          "lineNumber": 196
+        },
+        {
+          "caller": "save",
+          "callee": "crearCurso",
+          "lineNumber": 200
+        },
+        {
+          "caller": "save",
+          "callee": "subirPortada",
+          "lineNumber": 204
+        },
+        {
+          "caller": "save",
+          "callee": "navigate",
+          "lineNumber": 206
+        },
+        {
+          "caller": "save",
+          "callee": "navigate",
+          "lineNumber": 219
+        },
+        {
+          "caller": "save",
+          "callee": "setErrors",
+          "lineNumber": 221
+        },
+        {
+          "caller": "save",
+          "callee": "toFieldErrors",
+          "lineNumber": 221
+        },
+        {
+          "caller": "save",
+          "callee": "setNotice",
+          "lineNumber": 222
+        },
+        {
+          "caller": "save",
+          "callee": "setSaving",
+          "lineNumber": 224
+        },
+        {
+          "caller": "publicar",
+          "callee": "setSaving",
+          "lineNumber": 231
+        },
+        {
+          "caller": "publicar",
+          "callee": "setNotice",
+          "lineNumber": 232
+        },
+        {
+          "caller": "publicar",
+          "callee": "publicarCurso",
+          "lineNumber": 234
+        },
+        {
+          "caller": "publicar",
+          "callee": "setValues",
+          "lineNumber": 235
+        },
+        {
+          "caller": "publicar",
+          "callee": "setNotice",
+          "lineNumber": 236
+        },
+        {
+          "caller": "publicar",
+          "callee": "setDirty",
+          "lineNumber": 237
+        },
+        {
+          "caller": "publicar",
+          "callee": "setNotice",
+          "lineNumber": 239
+        },
+        {
+          "caller": "publicar",
+          "callee": "setSaving",
+          "lineNumber": 241
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "field",
+          "lineNumber": 281
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "field",
+          "lineNumber": 291
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "Boolean",
+          "lineNumber": 292
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "field",
+          "lineNumber": 303
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "field",
+          "lineNumber": 311
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "Boolean",
+          "lineNumber": 312
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "Object.entries(niveles).map",
+          "lineNumber": 315
+        },
+        {
+          "caller": "CourseForm",
+          "callee": "Object.entries",
+          "lineNumber": 315
+        },
+        {
+          "caller": "ExistingCourse",
+          "callee": "useLocation",
+          "lineNumber": 367
+        },
+        {
+          "caller": "ExistingCourse",
+          "callee": "useFetch",
+          "lineNumber": 368
+        },
+        {
+          "caller": "ExistingCourse",
+          "callee": "obtenerCursoPropio",
+          "lineNumber": 368
+        },
+        {
+          "caller": "ExistingCourse",
+          "callee": "useState",
+          "lineNumber": 370
+        },
+        {
+          "caller": "ExistingCourse",
+          "callee": "[403, 404, 422].includes",
+          "lineNumber": 377
+        },
+        {
+          "caller": "CourseEditorPage",
+          "callee": "useParams",
+          "lineNumber": 402
+        }
+      ],
+      "metrics": {
+        "importCount": 12,
+        "exportCount": 1,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/pages/instructor/CoverField.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 195,
+      "nonEmptyLines": 174,
+      "functions": [
+        {
+          "name": "CoverField",
+          "startLine": 18,
+          "endLine": 195,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "CoverField",
+          "line": 18,
+          "isDefault": true
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "CoverField",
+          "callee": "useId",
+          "lineNumber": 29
+        },
+        {
+          "caller": "CoverField",
+          "callee": "useState",
+          "lineNumber": 32
+        },
+        {
+          "caller": "CoverField",
+          "callee": "useState",
+          "lineNumber": 33
+        },
+        {
+          "caller": "CoverField",
+          "callee": "Boolean",
+          "lineNumber": 34
+        },
+        {
+          "caller": "resaltar",
+          "callee": "esArrastreDeArchivos",
+          "lineNumber": 37
+        },
+        {
+          "caller": "resaltar",
+          "callee": "event.preventDefault",
+          "lineNumber": 41
+        },
+        {
+          "caller": "resaltar",
+          "callee": "setArrastrando",
+          "lineNumber": 45
+        },
+        {
+          "caller": "handleDragLeave",
+          "callee": "event.currentTarget.contains",
+          "lineNumber": 49
+        },
+        {
+          "caller": "handleDragLeave",
+          "callee": "setArrastrando",
+          "lineNumber": 53
+        },
+        {
+          "caller": "handleDrop",
+          "callee": "event.preventDefault",
+          "lineNumber": 58
+        },
+        {
+          "caller": "handleDrop",
+          "callee": "setArrastrando",
+          "lineNumber": 59
+        },
+        {
+          "caller": "handleDrop",
+          "callee": "esArrastreDeArchivos",
+          "lineNumber": 61
+        },
+        {
+          "caller": "handleDrop",
+          "callee": "analizarArchivosSoltados",
+          "lineNumber": 65
+        },
+        {
+          "caller": "handleDrop",
+          "callee": "onError",
+          "lineNumber": 70
+        },
+        {
+          "caller": "handleDrop",
+          "callee": "onFile",
+          "lineNumber": 74
+        },
+        {
+          "caller": "handleInputChange",
+          "callee": "onFile",
+          "lineNumber": 85
+        },
+        {
+          "caller": "CoverField",
+          "callee": "PORTADA_TIPOS.join",
+          "lineNumber": 95
+        },
+        {
+          "caller": "CoverField",
+          "callee": "[tienePreview ? null : hintId, error ? errorId : null]\r\n            .filter(Boolean)\r\n            .join",
+          "lineNumber": 101
+        },
+        {
+          "caller": "CoverField",
+          "callee": "[tienePreview ? null : hintId, error ? errorId : null]\r\n            .filter",
+          "lineNumber": 101
+        },
+        {
+          "caller": "CoverField",
+          "callee": "setConfirmandoBorrado",
+          "lineNumber": 156
+        },
+        {
+          "caller": "CoverField",
+          "callee": "setConfirmandoBorrado",
+          "lineNumber": 187
+        },
+        {
+          "caller": "CoverField",
+          "callee": "setConfirmandoBorrado",
+          "lineNumber": 189
+        },
+        {
+          "caller": "CoverField",
+          "callee": "onRemove",
+          "lineNumber": 190
+        }
+      ],
+      "metrics": {
+        "importCount": 5,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/pages/instructor/InstructorMetrics.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 118,
+      "nonEmptyLines": 113,
+      "functions": [
+        {
+          "name": "tarjetasResumen",
+          "startLine": 9,
+          "endLine": 38,
+          "params": [
+            "resumen"
+          ]
+        },
+        {
+          "name": "ResumenMetricas",
+          "startLine": 40,
+          "endLine": 64,
+          "params": []
+        },
+        {
+          "name": "MetricasCurso",
+          "startLine": 66,
+          "endLine": 118,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ResumenMetricas",
+          "line": 40,
+          "isDefault": false
+        },
+        {
+          "name": "MetricasCurso",
+          "line": 66,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "tarjetasResumen",
+          "callee": "formatearEntero",
+          "lineNumber": 14
+        },
+        {
+          "caller": "tarjetasResumen",
+          "callee": "formatearEntero",
+          "lineNumber": 21
+        },
+        {
+          "caller": "tarjetasResumen",
+          "callee": "formatearPorcentaje",
+          "lineNumber": 28
+        },
+        {
+          "caller": "tarjetasResumen",
+          "callee": "formatearNota",
+          "lineNumber": 35
+        },
+        {
+          "caller": "ResumenMetricas",
+          "callee": "tarjetasResumen(resumen).map",
+          "lineNumber": 43
+        },
+        {
+          "caller": "ResumenMetricas",
+          "callee": "tarjetasResumen",
+          "lineNumber": 43
+        },
+        {
+          "caller": "MetricasCurso",
+          "callee": "formatearEntero",
+          "lineNumber": 78
+        },
+        {
+          "caller": "MetricasCurso",
+          "callee": "formatearPorcentaje",
+          "lineNumber": 83
+        },
+        {
+          "caller": "MetricasCurso",
+          "callee": "formatearNota",
+          "lineNumber": 88
+        },
+        {
+          "caller": "MetricasCurso",
+          "callee": "describirDesercion",
+          "lineNumber": 93
+        },
+        {
+          "caller": "MetricasCurso",
+          "callee": "datos.map",
+          "lineNumber": 104
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 2,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/pages/instructor/LessonEditor.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 778,
+      "nonEmptyLines": 713,
+      "functions": [
+        {
+          "name": "LessonForm",
+          "startLine": 36,
+          "endLine": 97,
+          "params": []
+        },
+        {
+          "name": "QuizForm",
+          "startLine": 99,
+          "endLine": 176,
+          "params": []
+        },
+        {
+          "name": "LessonRow",
+          "startLine": 178,
+          "endLine": 310,
+          "params": []
+        },
+        {
+          "name": "LessonEditor",
+          "startLine": 312,
+          "endLine": 778,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "LessonEditor",
+          "line": 312,
+          "isDefault": true
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "field",
+          "callee": "onChange",
+          "lineNumber": 41
+        },
+        {
+          "caller": "LessonForm",
+          "callee": "field",
+          "lineNumber": 56
+        },
+        {
+          "caller": "LessonForm",
+          "callee": "field",
+          "lineNumber": 67
+        },
+        {
+          "caller": "LessonForm",
+          "callee": "Boolean",
+          "lineNumber": 68
+        },
+        {
+          "caller": "LessonForm",
+          "callee": "field",
+          "lineNumber": 84
+        },
+        {
+          "caller": "QuizForm",
+          "callee": "onChange",
+          "lineNumber": 131
+        },
+        {
+          "caller": "QuizForm",
+          "callee": "onChange",
+          "lineNumber": 144
+        },
+        {
+          "caller": "LessonRow",
+          "callee": "Array.isArray",
+          "lineNumber": 196
+        },
+        {
+          "caller": "LessonRow",
+          "callee": "leccion.contenido.slice",
+          "lineNumber": 198
+        },
+        {
+          "caller": "LessonRow",
+          "callee": "onEditQuestions",
+          "lineNumber": 264
+        },
+        {
+          "caller": "LessonRow",
+          "callee": "onEdit",
+          "lineNumber": 274
+        },
+        {
+          "caller": "LessonRow",
+          "callee": "onMove",
+          "lineNumber": 287
+        },
+        {
+          "caller": "LessonRow",
+          "callee": "onMove",
+          "lineNumber": 293
+        },
+        {
+          "caller": "LessonRow",
+          "callee": "onDelete",
+          "lineNumber": 302
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useState",
+          "lineNumber": 313
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useState",
+          "lineNumber": 314
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useState",
+          "lineNumber": 315
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useState",
+          "lineNumber": 316
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useState",
+          "lineNumber": 317
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useState",
+          "lineNumber": 318
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useState",
+          "lineNumber": 319
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useState",
+          "lineNumber": 320
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useState",
+          "lineNumber": 321
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useState",
+          "lineNumber": 322
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useState",
+          "lineNumber": 323
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useState",
+          "lineNumber": 324
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useState",
+          "lineNumber": 325
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useState",
+          "lineNumber": 326
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useState",
+          "lineNumber": 327
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useState",
+          "lineNumber": 328
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useRef",
+          "lineNumber": 329
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useRef",
+          "lineNumber": 330
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useRef",
+          "lineNumber": 331
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useEffect",
+          "lineNumber": 333
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "setItems",
+          "lineNumber": 334
+        },
+        {
+          "caller": "capturarPosiciones",
+          "callee": "[...lista.querySelectorAll('[data-lesson-id]')].map",
+          "lineNumber": 342
+        },
+        {
+          "caller": "capturarPosiciones",
+          "callee": "lista.querySelectorAll",
+          "lineNumber": 342
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useLayoutEffect",
+          "lineNumber": 352
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "window.matchMedia",
+          "lineNumber": 359
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "lista.querySelectorAll('[data-lesson-id]').forEach",
+          "lineNumber": 367
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "lista.querySelectorAll",
+          "lineNumber": 367
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "anteriores.get",
+          "lineNumber": 368
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "Math.abs",
+          "lineNumber": 372
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "nodo.animate",
+          "lineNumber": 374
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "useEffect",
+          "lineNumber": 384
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "onCountChange",
+          "lineNumber": 385
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "items.find",
+          "lineNumber": 388
+        },
+        {
+          "caller": "actualizarCuestionarioEnLista",
+          "callee": "setItems",
+          "lineNumber": 393
+        },
+        {
+          "caller": "actualizarCuestionarioEnLista",
+          "callee": "previous.map",
+          "lineNumber": 393
+        },
+        {
+          "caller": "abrirNueva",
+          "callee": "setEditingId",
+          "lineNumber": 399
+        },
+        {
+          "caller": "abrirNueva",
+          "callee": "setValues",
+          "lineNumber": 400
+        },
+        {
+          "caller": "abrirNueva",
+          "callee": "setErrors",
+          "lineNumber": 401
+        },
+        {
+          "caller": "abrirNueva",
+          "callee": "setQuizFormOpen",
+          "lineNumber": 402
+        },
+        {
+          "caller": "abrirNueva",
+          "callee": "setNotice",
+          "lineNumber": 403
+        },
+        {
+          "caller": "abrirNueva",
+          "callee": "setFormOpen",
+          "lineNumber": 404
+        },
+        {
+          "caller": "abrirNuevoCuestionario",
+          "callee": "setEditingId",
+          "lineNumber": 408
+        },
+        {
+          "caller": "abrirNuevoCuestionario",
+          "callee": "setFormOpen",
+          "lineNumber": 409
+        },
+        {
+          "caller": "abrirNuevoCuestionario",
+          "callee": "setQuizId",
+          "lineNumber": 410
+        },
+        {
+          "caller": "abrirNuevoCuestionario",
+          "callee": "setQuizValues",
+          "lineNumber": 411
+        },
+        {
+          "caller": "abrirNuevoCuestionario",
+          "callee": "setQuizErrors",
+          "lineNumber": 412
+        },
+        {
+          "caller": "abrirNuevoCuestionario",
+          "callee": "setNotice",
+          "lineNumber": 413
+        },
+        {
+          "caller": "abrirNuevoCuestionario",
+          "callee": "setQuizFormOpen",
+          "lineNumber": 414
+        },
+        {
+          "caller": "cerrarFormularioCuestionario",
+          "callee": "setQuizFormOpen",
+          "lineNumber": 419
+        },
+        {
+          "caller": "cerrarFormularioCuestionario",
+          "callee": "setQuizValues",
+          "lineNumber": 420
+        },
+        {
+          "caller": "cerrarFormularioCuestionario",
+          "callee": "setQuizErrors",
+          "lineNumber": 421
+        },
+        {
+          "caller": "cambiarCampoCuestionario",
+          "callee": "setQuizValues",
+          "lineNumber": 425
+        },
+        {
+          "caller": "cambiarCampoCuestionario",
+          "callee": "setQuizErrors",
+          "lineNumber": 426
+        },
+        {
+          "caller": "cambiarCampoCuestionario",
+          "callee": "setNotice",
+          "lineNumber": 427
+        },
+        {
+          "caller": "cambiarOpcionCuestionario",
+          "callee": "setQuizValues",
+          "lineNumber": 431
+        },
+        {
+          "caller": "cambiarOpcionCuestionario",
+          "callee": "previous.opciones.map",
+          "lineNumber": 433
+        },
+        {
+          "caller": "cambiarOpcionCuestionario",
+          "callee": "setQuizErrors",
+          "lineNumber": 437
+        },
+        {
+          "caller": "cambiarOpcionCuestionario",
+          "callee": "setNotice",
+          "lineNumber": 438
+        },
+        {
+          "caller": "agregarOpcionCuestionario",
+          "callee": "setQuizValues",
+          "lineNumber": 442
+        },
+        {
+          "caller": "agregarOpcionCuestionario",
+          "callee": "setNotice",
+          "lineNumber": 446
+        },
+        {
+          "caller": "eliminarOpcionCuestionario",
+          "callee": "setQuizValues",
+          "lineNumber": 450
+        },
+        {
+          "caller": "eliminarOpcionCuestionario",
+          "callee": "quitarOpcion",
+          "lineNumber": 452
+        },
+        {
+          "caller": "eliminarOpcionCuestionario",
+          "callee": "setQuizErrors",
+          "lineNumber": 454
+        },
+        {
+          "caller": "eliminarOpcionCuestionario",
+          "callee": "setNotice",
+          "lineNumber": 459
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "event.preventDefault",
+          "lineNumber": 463
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "validarQuiz",
+          "lineNumber": 466
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "validarPregunta",
+          "lineNumber": 470
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "setQuizErrors",
+          "lineNumber": 472
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "setNotice",
+          "lineNumber": 473
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "Object.keys",
+          "lineNumber": 475
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "setSavingQuiz",
+          "lineNumber": 477
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "crearLeccion",
+          "lineNumber": 479
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "setItems",
+          "lineNumber": 485
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "[...previous, result.leccion].sort",
+          "lineNumber": 485
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "setQuizFormOpen",
+          "lineNumber": 488
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "setQuizValues",
+          "lineNumber": 489
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "setQuizErrors",
+          "lineNumber": 490
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "setQuizId",
+          "lineNumber": 491
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "setNotice",
+          "lineNumber": 492
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "setQuizErrors",
+          "lineNumber": 497
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "toQuizErrors",
+          "lineNumber": 497
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "setNotice",
+          "lineNumber": 498
+        },
+        {
+          "caller": "guardarCuestionario",
+          "callee": "setSavingQuiz",
+          "lineNumber": 500
+        },
+        {
+          "caller": "abrirEdicion",
+          "callee": "setEditingId",
+          "lineNumber": 505
+        },
+        {
+          "caller": "abrirEdicion",
+          "callee": "setQuizFormOpen",
+          "lineNumber": 506
+        },
+        {
+          "caller": "abrirEdicion",
+          "callee": "setValues",
+          "lineNumber": 507
+        },
+        {
+          "caller": "abrirEdicion",
+          "callee": "setErrors",
+          "lineNumber": 512
+        },
+        {
+          "caller": "abrirEdicion",
+          "callee": "setNotice",
+          "lineNumber": 513
+        },
+        {
+          "caller": "abrirEdicion",
+          "callee": "setFormOpen",
+          "lineNumber": 514
+        },
+        {
+          "caller": "cerrarFormulario",
+          "callee": "setFormOpen",
+          "lineNumber": 519
+        },
+        {
+          "caller": "cerrarFormulario",
+          "callee": "setEditingId",
+          "lineNumber": 520
+        },
+        {
+          "caller": "cerrarFormulario",
+          "callee": "setValues",
+          "lineNumber": 521
+        },
+        {
+          "caller": "cerrarFormulario",
+          "callee": "setErrors",
+          "lineNumber": 522
+        },
+        {
+          "caller": "cambiarCampo",
+          "callee": "setValues",
+          "lineNumber": 526
+        },
+        {
+          "caller": "cambiarCampo",
+          "callee": "setErrors",
+          "lineNumber": 527
+        },
+        {
+          "caller": "cambiarCampo",
+          "callee": "setNotice",
+          "lineNumber": 528
+        },
+        {
+          "caller": "guardar",
+          "callee": "event.preventDefault",
+          "lineNumber": 532
+        },
+        {
+          "caller": "guardar",
+          "callee": "validarLeccion",
+          "lineNumber": 535
+        },
+        {
+          "caller": "guardar",
+          "callee": "setErrors",
+          "lineNumber": 536
+        },
+        {
+          "caller": "guardar",
+          "callee": "setNotice",
+          "lineNumber": 537
+        },
+        {
+          "caller": "guardar",
+          "callee": "Object.keys",
+          "lineNumber": 539
+        },
+        {
+          "caller": "guardar",
+          "callee": "setSaving",
+          "lineNumber": 541
+        },
+        {
+          "caller": "guardar",
+          "callee": "actualizarLeccion",
+          "lineNumber": 544
+        },
+        {
+          "caller": "guardar",
+          "callee": "setItems",
+          "lineNumber": 545
+        },
+        {
+          "caller": "guardar",
+          "callee": "previous.map",
+          "lineNumber": 545
+        },
+        {
+          "caller": "guardar",
+          "callee": "setNotice",
+          "lineNumber": 548
+        },
+        {
+          "caller": "guardar",
+          "callee": "crearLeccion",
+          "lineNumber": 550
+        },
+        {
+          "caller": "guardar",
+          "callee": "setItems",
+          "lineNumber": 551
+        },
+        {
+          "caller": "guardar",
+          "callee": "[...previous, result.leccion].sort",
+          "lineNumber": 551
+        },
+        {
+          "caller": "guardar",
+          "callee": "setNotice",
+          "lineNumber": 554
+        },
+        {
+          "caller": "guardar",
+          "callee": "setFormOpen",
+          "lineNumber": 557
+        },
+        {
+          "caller": "guardar",
+          "callee": "setEditingId",
+          "lineNumber": 558
+        },
+        {
+          "caller": "guardar",
+          "callee": "setValues",
+          "lineNumber": 559
+        },
+        {
+          "caller": "guardar",
+          "callee": "setErrors",
+          "lineNumber": 560
+        },
+        {
+          "caller": "guardar",
+          "callee": "setErrors",
+          "lineNumber": 562
+        },
+        {
+          "caller": "guardar",
+          "callee": "toFieldErrors",
+          "lineNumber": 562
+        },
+        {
+          "caller": "guardar",
+          "callee": "setNotice",
+          "lineNumber": 563
+        },
+        {
+          "caller": "guardar",
+          "callee": "setSaving",
+          "lineNumber": 565
+        },
+        {
+          "caller": "pedirBorrado",
+          "callee": "setLeccionAEliminar",
+          "lineNumber": 571
+        },
+        {
+          "caller": "borrar",
+          "callee": "setPending",
+          "lineNumber": 577
+        },
+        {
+          "caller": "borrar",
+          "callee": "setNotice",
+          "lineNumber": 578
+        },
+        {
+          "caller": "borrar",
+          "callee": "eliminarLeccion",
+          "lineNumber": 580
+        },
+        {
+          "caller": "borrar",
+          "callee": "capturarPosiciones",
+          "lineNumber": 581
+        },
+        {
+          "caller": "borrar",
+          "callee": "setItems",
+          "lineNumber": 582
+        },
+        {
+          "caller": "borrar",
+          "callee": "previous.filter",
+          "lineNumber": 582
+        },
+        {
+          "caller": "borrar",
+          "callee": "setQuizId",
+          "lineNumber": 584
+        },
+        {
+          "caller": "borrar",
+          "callee": "setNotice",
+          "lineNumber": 586
+        },
+        {
+          "caller": "borrar",
+          "callee": "setNotice",
+          "lineNumber": 588
+        },
+        {
+          "caller": "borrar",
+          "callee": "setPending",
+          "lineNumber": 590
+        },
+        {
+          "caller": "guardarOrden",
+          "callee": "capturarPosiciones",
+          "lineNumber": 596
+        },
+        {
+          "caller": "guardarOrden",
+          "callee": "setPending",
+          "lineNumber": 597
+        },
+        {
+          "caller": "guardarOrden",
+          "callee": "setNotice",
+          "lineNumber": 598
+        },
+        {
+          "caller": "guardarOrden",
+          "callee": "setItems",
+          "lineNumber": 599
+        },
+        {
+          "caller": "guardarOrden",
+          "callee": "reordenarLecciones",
+          "lineNumber": 602
+        },
+        {
+          "caller": "guardarOrden",
+          "callee": "next.map",
+          "lineNumber": 604
+        },
+        {
+          "caller": "guardarOrden",
+          "callee": "setItems",
+          "lineNumber": 606
+        },
+        {
+          "caller": "guardarOrden",
+          "callee": "setNotice",
+          "lineNumber": 607
+        },
+        {
+          "caller": "guardarOrden",
+          "callee": "capturarPosiciones",
+          "lineNumber": 609
+        },
+        {
+          "caller": "guardarOrden",
+          "callee": "setItems",
+          "lineNumber": 610
+        },
+        {
+          "caller": "guardarOrden",
+          "callee": "setNotice",
+          "lineNumber": 611
+        },
+        {
+          "caller": "guardarOrden",
+          "callee": "setPending",
+          "lineNumber": 613
+        },
+        {
+          "caller": "mover",
+          "callee": "moverLeccion",
+          "lineNumber": 619
+        },
+        {
+          "caller": "mover",
+          "callee": "guardarOrden",
+          "lineNumber": 622
+        },
+        {
+          "caller": "soltar",
+          "callee": "setDraggingIndex",
+          "lineNumber": 629
+        },
+        {
+          "caller": "soltar",
+          "callee": "setDragOverIndex",
+          "lineNumber": 630
+        },
+        {
+          "caller": "soltar",
+          "callee": "reordenarLista",
+          "lineNumber": 634
+        },
+        {
+          "caller": "soltar",
+          "callee": "guardarOrden",
+          "lineNumber": 637
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "Boolean",
+          "lineNumber": 695
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "items.map",
+          "lineNumber": 712
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "setNotice",
+          "lineNumber": 723
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "setQuizFormOpen",
+          "lineNumber": 724
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "setQuizId",
+          "lineNumber": 725
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "setDraggingIndex",
+          "lineNumber": 731
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "event.preventDefault",
+          "lineNumber": 735
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "setDragOverIndex",
+          "lineNumber": 738
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "event.preventDefault",
+          "lineNumber": 742
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "soltar",
+          "lineNumber": 743
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "setDraggingIndex",
+          "lineNumber": 747
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "setDragOverIndex",
+          "lineNumber": 748
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "setQuizId",
+          "lineNumber": 760
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "Boolean",
+          "lineNumber": 765
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "setLeccionAEliminar",
+          "lineNumber": 769
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "setLeccionAEliminar",
+          "lineNumber": 772
+        },
+        {
+          "caller": "LessonEditor",
+          "callee": "borrar",
+          "lineNumber": 773
+        }
+      ],
+      "metrics": {
+        "importCount": 13,
+        "exportCount": 1,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/pages/instructor/MyCoursesPage.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 370,
+      "nonEmptyLines": 345,
+      "functions": [
+        {
+          "name": "MyCoursesPage",
+          "startLine": 59,
+          "endLine": 370,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "MyCoursesPage",
+          "line": 59,
+          "isDefault": true
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "MyCoursesPage",
+          "callee": "useFetch",
+          "lineNumber": 60
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "useFetch",
+          "lineNumber": 61
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "useState",
+          "lineNumber": 62
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "useState",
+          "lineNumber": 63
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "useState",
+          "lineNumber": 64
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "useState",
+          "lineNumber": 65
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "useRef",
+          "lineNumber": 66
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "useState",
+          "lineNumber": 67
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "useState",
+          "lineNumber": 68
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "cursos.filter",
+          "lineNumber": 71
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "cursos.filter",
+          "lineNumber": 72
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "cursos.filter",
+          "lineNumber": 73
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "paginarCursos",
+          "lineNumber": 74
+        },
+        {
+          "caller": "contar",
+          "callee": "cursos.filter",
+          "lineNumber": 78
+        },
+        {
+          "caller": "run",
+          "callee": "setConfirmacion",
+          "lineNumber": 85
+        },
+        {
+          "caller": "run",
+          "callee": "ejecutar",
+          "lineNumber": 88
+        },
+        {
+          "caller": "ejecutar",
+          "callee": "setPending",
+          "lineNumber": 94
+        },
+        {
+          "caller": "ejecutar",
+          "callee": "setNotice",
+          "lineNumber": 95
+        },
+        {
+          "caller": "ejecutar",
+          "callee": "operation.request",
+          "lineNumber": 97
+        },
+        {
+          "caller": "ejecutar",
+          "callee": "setNotice",
+          "lineNumber": 98
+        },
+        {
+          "caller": "ejecutar",
+          "callee": "setNotice",
+          "lineNumber": 100
+        },
+        {
+          "caller": "ejecutar",
+          "callee": "refetch",
+          "lineNumber": 102
+        },
+        {
+          "caller": "ejecutar",
+          "callee": "setPending",
+          "lineNumber": 103
+        },
+        {
+          "caller": "confirmar",
+          "callee": "setConfirmBusy",
+          "lineNumber": 111
+        },
+        {
+          "caller": "confirmar",
+          "callee": "ejecutar",
+          "lineNumber": 112
+        },
+        {
+          "caller": "confirmar",
+          "callee": "setConfirmBusy",
+          "lineNumber": 113
+        },
+        {
+          "caller": "confirmar",
+          "callee": "setConfirmacion",
+          "lineNumber": 114
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "filtros.map",
+          "lineNumber": 193
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "setFiltro",
+          "lineNumber": 201
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "setPage",
+          "lineNumber": 202
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "contar",
+          "lineNumber": 211
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "pagina.items.map",
+          "lineNumber": 224
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "accionesCurso",
+          "lineNumber": 225
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "busy",
+          "lineNumber": 300
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "run",
+          "lineNumber": 302
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "busy",
+          "lineNumber": 311
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "run",
+          "lineNumber": 313
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "busy",
+          "lineNumber": 322
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "run",
+          "lineNumber": 324
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "setPage",
+          "lineNumber": 346
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "headingRef.current?.focus",
+          "lineNumber": 347
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "Boolean",
+          "lineNumber": 354
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "operations[confirmacion.action].confirm",
+          "lineNumber": 355
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "setConfirmacion",
+          "lineNumber": 364
+        }
+      ],
+      "metrics": {
+        "importCount": 10,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/pages/instructor/QuestionEditor.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 486,
+      "nonEmptyLines": 448,
+      "functions": [
+        {
+          "name": "QuestionFields",
+          "startLine": 26,
+          "endLine": 112,
+          "params": []
+        },
+        {
+          "name": "QuestionForm",
+          "startLine": 114,
+          "endLine": 151,
+          "params": []
+        },
+        {
+          "name": "QuestionEditor",
+          "startLine": 153,
+          "endLine": 486,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "QuestionFields",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "QuestionEditor",
+          "line": 153,
+          "isDefault": true
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "QuestionFields",
+          "callee": "onChange",
+          "lineNumber": 42
+        },
+        {
+          "caller": "QuestionFields",
+          "callee": "values.opciones.map",
+          "lineNumber": 50
+        },
+        {
+          "caller": "QuestionFields",
+          "callee": "onChange",
+          "lineNumber": 64
+        },
+        {
+          "caller": "QuestionFields",
+          "callee": "onChangeOpcion",
+          "lineNumber": 72
+        },
+        {
+          "caller": "QuestionFields",
+          "callee": "onRemoveOpcion",
+          "lineNumber": 78
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "useState",
+          "lineNumber": 154
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "useState",
+          "lineNumber": 155
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "useState",
+          "lineNumber": 156
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "String",
+          "lineNumber": 156
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "useState",
+          "lineNumber": 157
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "useState",
+          "lineNumber": 158
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "useState",
+          "lineNumber": 159
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "useState",
+          "lineNumber": 160
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "useState",
+          "lineNumber": 161
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "useState",
+          "lineNumber": 162
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "useState",
+          "lineNumber": 163
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "useState",
+          "lineNumber": 164
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "useState",
+          "lineNumber": 165
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "useState",
+          "lineNumber": 166
+        },
+        {
+          "caller": "notificar",
+          "callee": "onUpdate",
+          "lineNumber": 169
+        },
+        {
+          "caller": "abrirNueva",
+          "callee": "setEditingId",
+          "lineNumber": 173
+        },
+        {
+          "caller": "abrirNueva",
+          "callee": "setValues",
+          "lineNumber": 174
+        },
+        {
+          "caller": "abrirNueva",
+          "callee": "setErrors",
+          "lineNumber": 175
+        },
+        {
+          "caller": "abrirNueva",
+          "callee": "setNotice",
+          "lineNumber": 176
+        },
+        {
+          "caller": "abrirNueva",
+          "callee": "setFormOpen",
+          "lineNumber": 177
+        },
+        {
+          "caller": "abrirEdicion",
+          "callee": "setEditingId",
+          "lineNumber": 181
+        },
+        {
+          "caller": "abrirEdicion",
+          "callee": "setValues",
+          "lineNumber": 182
+        },
+        {
+          "caller": "abrirEdicion",
+          "callee": "setErrors",
+          "lineNumber": 187
+        },
+        {
+          "caller": "abrirEdicion",
+          "callee": "setNotice",
+          "lineNumber": 188
+        },
+        {
+          "caller": "abrirEdicion",
+          "callee": "setFormOpen",
+          "lineNumber": 189
+        },
+        {
+          "caller": "cerrarFormulario",
+          "callee": "setFormOpen",
+          "lineNumber": 194
+        },
+        {
+          "caller": "cerrarFormulario",
+          "callee": "setEditingId",
+          "lineNumber": 195
+        },
+        {
+          "caller": "cerrarFormulario",
+          "callee": "setValues",
+          "lineNumber": 196
+        },
+        {
+          "caller": "cerrarFormulario",
+          "callee": "setErrors",
+          "lineNumber": 197
+        },
+        {
+          "caller": "cambiarCampo",
+          "callee": "setValues",
+          "lineNumber": 201
+        },
+        {
+          "caller": "cambiarCampo",
+          "callee": "setErrors",
+          "lineNumber": 202
+        },
+        {
+          "caller": "cambiarCampo",
+          "callee": "setNotice",
+          "lineNumber": 203
+        },
+        {
+          "caller": "cambiarOpcion",
+          "callee": "setValues",
+          "lineNumber": 207
+        },
+        {
+          "caller": "cambiarOpcion",
+          "callee": "previous.opciones.map",
+          "lineNumber": 209
+        },
+        {
+          "caller": "cambiarOpcion",
+          "callee": "setErrors",
+          "lineNumber": 213
+        },
+        {
+          "caller": "cambiarOpcion",
+          "callee": "setNotice",
+          "lineNumber": 214
+        },
+        {
+          "caller": "agregarOpcion",
+          "callee": "setValues",
+          "lineNumber": 218
+        },
+        {
+          "caller": "agregarOpcion",
+          "callee": "setNotice",
+          "lineNumber": 222
+        },
+        {
+          "caller": "eliminarOpcion",
+          "callee": "setValues",
+          "lineNumber": 226
+        },
+        {
+          "caller": "eliminarOpcion",
+          "callee": "quitarOpcion",
+          "lineNumber": 228
+        },
+        {
+          "caller": "eliminarOpcion",
+          "callee": "setErrors",
+          "lineNumber": 230
+        },
+        {
+          "caller": "eliminarOpcion",
+          "callee": "setNotice",
+          "lineNumber": 231
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "event.preventDefault",
+          "lineNumber": 235
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "validarPregunta",
+          "lineNumber": 238
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "setErrors",
+          "lineNumber": 239
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "setNotice",
+          "lineNumber": 240
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "Object.keys",
+          "lineNumber": 242
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "setSaving",
+          "lineNumber": 244
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "actualizarPregunta",
+          "lineNumber": 247
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "crearPregunta",
+          "lineNumber": 248
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "preguntas.map",
+          "lineNumber": 251
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "setPreguntas",
+          "lineNumber": 254
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "notificar",
+          "lineNumber": 255
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "setNotice",
+          "lineNumber": 256
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "setFormOpen",
+          "lineNumber": 260
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "setEditingId",
+          "lineNumber": 261
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "setValues",
+          "lineNumber": 262
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "setErrors",
+          "lineNumber": 263
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "setErrors",
+          "lineNumber": 265
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "toPreguntaErrors",
+          "lineNumber": 265
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "setNotice",
+          "lineNumber": 266
+        },
+        {
+          "caller": "guardarPregunta",
+          "callee": "setSaving",
+          "lineNumber": 268
+        },
+        {
+          "caller": "pedirBorradoPregunta",
+          "callee": "setPreguntaAEliminar",
+          "lineNumber": 274
+        },
+        {
+          "caller": "borrarPregunta",
+          "callee": "setPending",
+          "lineNumber": 280
+        },
+        {
+          "caller": "borrarPregunta",
+          "callee": "setNotice",
+          "lineNumber": 281
+        },
+        {
+          "caller": "borrarPregunta",
+          "callee": "eliminarPregunta",
+          "lineNumber": 283
+        },
+        {
+          "caller": "borrarPregunta",
+          "callee": "preguntas.filter",
+          "lineNumber": 284
+        },
+        {
+          "caller": "borrarPregunta",
+          "callee": "setPreguntas",
+          "lineNumber": 285
+        },
+        {
+          "caller": "borrarPregunta",
+          "callee": "notificar",
+          "lineNumber": 286
+        },
+        {
+          "caller": "borrarPregunta",
+          "callee": "setFormOpen",
+          "lineNumber": 288
+        },
+        {
+          "caller": "borrarPregunta",
+          "callee": "setEditingId",
+          "lineNumber": 289
+        },
+        {
+          "caller": "borrarPregunta",
+          "callee": "setValues",
+          "lineNumber": 290
+        },
+        {
+          "caller": "borrarPregunta",
+          "callee": "setErrors",
+          "lineNumber": 291
+        },
+        {
+          "caller": "borrarPregunta",
+          "callee": "setNotice",
+          "lineNumber": 293
+        },
+        {
+          "caller": "borrarPregunta",
+          "callee": "setNotice",
+          "lineNumber": 295
+        },
+        {
+          "caller": "borrarPregunta",
+          "callee": "setPending",
+          "lineNumber": 297
+        },
+        {
+          "caller": "guardarNota",
+          "callee": "event.preventDefault",
+          "lineNumber": 302
+        },
+        {
+          "caller": "guardarNota",
+          "callee": "validarNotaMinima",
+          "lineNumber": 305
+        },
+        {
+          "caller": "guardarNota",
+          "callee": "setNotaError",
+          "lineNumber": 306
+        },
+        {
+          "caller": "guardarNota",
+          "callee": "setNotice",
+          "lineNumber": 307
+        },
+        {
+          "caller": "guardarNota",
+          "callee": "setSavingNota",
+          "lineNumber": 311
+        },
+        {
+          "caller": "guardarNota",
+          "callee": "actualizarCuestionario",
+          "lineNumber": 313
+        },
+        {
+          "caller": "guardarNota",
+          "callee": "setNota",
+          "lineNumber": 314
+        },
+        {
+          "caller": "guardarNota",
+          "callee": "setNotaInput",
+          "lineNumber": 315
+        },
+        {
+          "caller": "guardarNota",
+          "callee": "String",
+          "lineNumber": 315
+        },
+        {
+          "caller": "guardarNota",
+          "callee": "onUpdate",
+          "lineNumber": 316
+        },
+        {
+          "caller": "guardarNota",
+          "callee": "setNotice",
+          "lineNumber": 317
+        },
+        {
+          "caller": "guardarNota",
+          "callee": "toFieldErrors",
+          "lineNumber": 319
+        },
+        {
+          "caller": "guardarNota",
+          "callee": "setNotaError",
+          "lineNumber": 320
+        },
+        {
+          "caller": "guardarNota",
+          "callee": "setNotice",
+          "lineNumber": 321
+        },
+        {
+          "caller": "guardarNota",
+          "callee": "setSavingNota",
+          "lineNumber": 323
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "setNotaInput",
+          "lineNumber": 371
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "setNotaError",
+          "lineNumber": 372
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "setNotice",
+          "lineNumber": 373
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "Boolean",
+          "lineNumber": 386
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "preguntas.map",
+          "lineNumber": 415
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "pregunta.opciones.map",
+          "lineNumber": 425
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "abrirEdicion",
+          "lineNumber": 448
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "pedirBorradoPregunta",
+          "lineNumber": 458
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "Boolean",
+          "lineNumber": 473
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "setPreguntaAEliminar",
+          "lineNumber": 477
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "setPreguntaAEliminar",
+          "lineNumber": 480
+        },
+        {
+          "caller": "QuestionEditor",
+          "callee": "borrarPregunta",
+          "lineNumber": 481
+        }
+      ],
+      "metrics": {
+        "importCount": 10,
+        "exportCount": 2,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/pages/instructor/analytics.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 73,
+      "nonEmptyLines": 64,
+      "functions": [
+        {
+          "name": "anchoBarra",
+          "startLine": 13,
+          "endLine": 25,
+          "params": [
+            "porcentaje"
+          ]
+        },
+        {
+          "name": "describirMayorDesercion",
+          "startLine": 27,
+          "endLine": 38,
+          "params": [
+            "leccion"
+          ]
+        },
+        {
+          "name": "tarjetasAnaliticas",
+          "startLine": 40,
+          "endLine": 73,
+          "params": [
+            "curso"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "etiquetasIntento",
+          "line": 7,
+          "isDefault": false
+        },
+        {
+          "name": "anchoBarra",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "describirMayorDesercion",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "tarjetasAnaliticas",
+          "line": 40,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "anchoBarra",
+          "callee": "Number",
+          "lineNumber": 18
+        },
+        {
+          "caller": "anchoBarra",
+          "callee": "Number.isNaN",
+          "lineNumber": 20
+        },
+        {
+          "caller": "anchoBarra",
+          "callee": "Math.min",
+          "lineNumber": 24
+        },
+        {
+          "caller": "anchoBarra",
+          "callee": "Math.max",
+          "lineNumber": 24
+        },
+        {
+          "caller": "describirMayorDesercion",
+          "callee": "Number",
+          "lineNumber": 32
+        },
+        {
+          "caller": "tarjetasAnaliticas",
+          "callee": "formatearEntero",
+          "lineNumber": 46
+        },
+        {
+          "caller": "tarjetasAnaliticas",
+          "callee": "formatearPorcentaje",
+          "lineNumber": 53
+        },
+        {
+          "caller": "tarjetasAnaliticas",
+          "callee": "formatearNota",
+          "lineNumber": 60
+        },
+        {
+          "caller": "tarjetasAnaliticas",
+          "callee": "formatearEntero",
+          "lineNumber": 67
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/pages/instructor/courseForm.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 79,
+      "nonEmptyLines": 64,
+      "functions": [
+        {
+          "name": "accionesCurso",
+          "startLine": 4,
+          "endLine": 10,
+          "params": []
+        },
+        {
+          "name": "esArrastreDeArchivos",
+          "startLine": 16,
+          "endLine": 18,
+          "params": [
+            "dataTransfer"
+          ]
+        },
+        {
+          "name": "analizarArchivosSoltados",
+          "startLine": 21,
+          "endLine": 39,
+          "params": [
+            "files"
+          ]
+        },
+        {
+          "name": "validarArchivoPortada",
+          "startLine": 41,
+          "endLine": 58,
+          "params": [
+            "archivo"
+          ]
+        },
+        {
+          "name": "validarCurso",
+          "startLine": 60,
+          "endLine": 79,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "niveles",
+          "line": 1,
+          "isDefault": false
+        },
+        {
+          "name": "estados",
+          "line": 2,
+          "isDefault": false
+        },
+        {
+          "name": "accionesCurso",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "PORTADA_TIPOS",
+          "line": 12,
+          "isDefault": false
+        },
+        {
+          "name": "PORTADA_MAX_BYTES",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "esArrastreDeArchivos",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "analizarArchivosSoltados",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "validarArchivoPortada",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "validarCurso",
+          "line": 60,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "esArrastreDeArchivos",
+          "callee": "Array.from(dataTransfer?.types ?? []).includes",
+          "lineNumber": 17
+        },
+        {
+          "caller": "esArrastreDeArchivos",
+          "callee": "Array.from",
+          "lineNumber": 17
+        },
+        {
+          "caller": "analizarArchivosSoltados",
+          "callee": "Array.from",
+          "lineNumber": 22
+        },
+        {
+          "caller": "validarArchivoPortada",
+          "callee": "archivo.name?.split('.').pop()?.toLowerCase",
+          "lineNumber": 46
+        },
+        {
+          "caller": "validarArchivoPortada",
+          "callee": "archivo.name?.split('.').pop",
+          "lineNumber": 46
+        },
+        {
+          "caller": "validarArchivoPortada",
+          "callee": "archivo.name?.split",
+          "lineNumber": 46
+        },
+        {
+          "caller": "validarArchivoPortada",
+          "callee": "['png', 'jpg', 'jpeg', 'webp'].includes",
+          "lineNumber": 47
+        },
+        {
+          "caller": "validarArchivoPortada",
+          "callee": "PORTADA_TIPOS.includes",
+          "lineNumber": 49
+        },
+        {
+          "caller": "validarCurso",
+          "callee": "titulo.trim",
+          "lineNumber": 62
+        },
+        {
+          "caller": "validarCurso",
+          "callee": "descripcion.trim",
+          "lineNumber": 63
+        },
+        {
+          "caller": "validarCurso",
+          "callee": "categoria.trim",
+          "lineNumber": 64
+        },
+        {
+          "caller": "validarCurso",
+          "callee": "Object.hasOwn",
+          "lineNumber": 76
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 9,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/pages/instructor/panelMetrics.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 17,
+      "functions": [
+        {
+          "name": "formatearPorcentaje",
+          "startLine": 1,
+          "endLine": 3,
+          "params": [
+            "valor"
+          ]
+        },
+        {
+          "name": "formatearNota",
+          "startLine": 5,
+          "endLine": 7,
+          "params": [
+            "valor"
+          ]
+        },
+        {
+          "name": "formatearEntero",
+          "startLine": 9,
+          "endLine": 11,
+          "params": [
+            "valor"
+          ]
+        },
+        {
+          "name": "describirDesercion",
+          "startLine": 13,
+          "endLine": 22,
+          "params": [
+            "leccion"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "formatearPorcentaje",
+          "line": 1,
+          "isDefault": false
+        },
+        {
+          "name": "formatearNota",
+          "line": 5,
+          "isDefault": false
+        },
+        {
+          "name": "formatearEntero",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "describirDesercion",
+          "line": 13,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "formatearEntero",
+          "callee": "String",
+          "lineNumber": 10
+        },
+        {
+          "caller": "describirDesercion",
+          "callee": "Number",
+          "lineNumber": 18
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/pages/instructor/quizForm.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 129,
+      "nonEmptyLines": 102,
+      "functions": [
+        {
+          "name": "validarPregunta",
+          "startLine": 5,
+          "endLine": 30,
+          "params": []
+        },
+        {
+          "name": "validarNotaMinima",
+          "startLine": 32,
+          "endLine": 43,
+          "params": [
+            "valor"
+          ]
+        },
+        {
+          "name": "validarQuiz",
+          "startLine": 45,
+          "endLine": 62,
+          "params": []
+        },
+        {
+          "name": "toPreguntaErrors",
+          "startLine": 64,
+          "endLine": 80,
+          "params": [
+            "details"
+          ]
+        },
+        {
+          "name": "toQuizErrors",
+          "startLine": 83,
+          "endLine": 112,
+          "params": [
+            "details"
+          ]
+        },
+        {
+          "name": "quitarOpcion",
+          "startLine": 114,
+          "endLine": 129,
+          "params": [
+            "opciones",
+            "indiceCorrecto",
+            "indice"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "NOTA_MINIMA_POR_DEFECTO",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "validarPregunta",
+          "line": 5,
+          "isDefault": false
+        },
+        {
+          "name": "validarNotaMinima",
+          "line": 32,
+          "isDefault": false
+        },
+        {
+          "name": "validarQuiz",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "toPreguntaErrors",
+          "line": 64,
+          "isDefault": false
+        },
+        {
+          "name": "toQuizErrors",
+          "line": 83,
+          "isDefault": false
+        },
+        {
+          "name": "quitarOpcion",
+          "line": 114,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "validarPregunta",
+          "callee": "enunciado.trim",
+          "lineNumber": 7
+        },
+        {
+          "caller": "validarPregunta",
+          "callee": "opciones.map",
+          "lineNumber": 8
+        },
+        {
+          "caller": "validarPregunta",
+          "callee": "opcion.trim",
+          "lineNumber": 8
+        },
+        {
+          "caller": "validarPregunta",
+          "callee": "datos.opciones.some",
+          "lineNumber": 19
+        },
+        {
+          "caller": "validarPregunta",
+          "callee": "Number.isInteger",
+          "lineNumber": 22
+        },
+        {
+          "caller": "validarNotaMinima",
+          "callee": "Number",
+          "lineNumber": 33
+        },
+        {
+          "caller": "validarNotaMinima",
+          "callee": "Number.isInteger",
+          "lineNumber": 35
+        },
+        {
+          "caller": "validarQuiz",
+          "callee": "validarNotaMinima",
+          "lineNumber": 46
+        },
+        {
+          "caller": "validarQuiz",
+          "callee": "titulo.trim",
+          "lineNumber": 48
+        },
+        {
+          "caller": "toPreguntaErrors",
+          "callee": "toFieldErrors",
+          "lineNumber": 65
+        },
+        {
+          "caller": "toPreguntaErrors",
+          "callee": "Array.isArray",
+          "lineNumber": 67
+        },
+        {
+          "caller": "toPreguntaErrors",
+          "callee": "details.find",
+          "lineNumber": 68
+        },
+        {
+          "caller": "toPreguntaErrors",
+          "callee": "detalle.campo.startsWith",
+          "lineNumber": 70
+        },
+        {
+          "caller": "toQuizErrors",
+          "callee": "toFieldErrors",
+          "lineNumber": 84
+        },
+        {
+          "caller": "toQuizErrors",
+          "callee": "Array.isArray",
+          "lineNumber": 86
+        },
+        {
+          "caller": "toQuizErrors",
+          "callee": "detalle.campo.startsWith",
+          "lineNumber": 95
+        },
+        {
+          "caller": "toQuizErrors",
+          "callee": "detalle.campo.slice",
+          "lineNumber": 101
+        },
+        {
+          "caller": "toQuizErrors",
+          "callee": "['enunciado', 'opciones', 'indiceCorrecto'].includes",
+          "lineNumber": 104
+        },
+        {
+          "caller": "quitarOpcion",
+          "callee": "opciones.filter",
+          "lineNumber": 119
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 7,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/pages/student/DashboardPage.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 276,
+      "nonEmptyLines": 260,
+      "functions": [
+        {
+          "name": "DashboardPage",
+          "startLine": 16,
+          "endLine": 276,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "DashboardPage",
+          "line": 16,
+          "isDefault": true
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "DashboardPage",
+          "callee": "useAuth",
+          "lineNumber": 17
+        },
+        {
+          "caller": "DashboardPage",
+          "callee": "useLocation",
+          "lineNumber": 18
+        },
+        {
+          "caller": "DashboardPage",
+          "callee": "useFetch",
+          "lineNumber": 19
+        },
+        {
+          "caller": "DashboardPage",
+          "callee": "listarCursos",
+          "lineNumber": 20
+        },
+        {
+          "caller": "DashboardPage",
+          "callee": "useFetch",
+          "lineNumber": 27
+        },
+        {
+          "caller": "DashboardPage",
+          "callee": "usuario?.nombre?.trim().split",
+          "lineNumber": 29
+        },
+        {
+          "caller": "DashboardPage",
+          "callee": "usuario?.nombre?.trim",
+          "lineNumber": 29
+        },
+        {
+          "caller": "DashboardPage",
+          "callee": "Array.isArray",
+          "lineNumber": 30
+        },
+        {
+          "caller": "DashboardPage",
+          "callee": "calcularResumenAprendizaje",
+          "lineNumber": 32
+        },
+        {
+          "caller": "DashboardPage",
+          "callee": "normalizarInscripciones",
+          "lineNumber": 33
+        },
+        {
+          "caller": "DashboardPage",
+          "callee": "stats.map",
+          "lineNumber": 140
+        }
+      ],
+      "metrics": {
+        "importCount": 10,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/pages/student/MyCoursesPage.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 281,
+      "nonEmptyLines": 259,
+      "functions": [
+        {
+          "name": "formatearFecha",
+          "startLine": 25,
+          "endLine": 33,
+          "params": [
+            "valor"
+          ]
+        },
+        {
+          "name": "cargarMisInscripciones",
+          "startLine": 35,
+          "endLine": 66,
+          "params": []
+        },
+        {
+          "name": "MyCoursesPage",
+          "startLine": 68,
+          "endLine": 281,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "MyCoursesPage",
+          "line": 68,
+          "isDefault": true
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "formatearFecha",
+          "callee": "Number.isNaN",
+          "lineNumber": 28
+        },
+        {
+          "caller": "formatearFecha",
+          "callee": "fecha.getTime",
+          "lineNumber": 28
+        },
+        {
+          "caller": "formatearFecha",
+          "callee": "new Intl.DateTimeFormat('es', { dateStyle: 'medium' }).format",
+          "lineNumber": 32
+        },
+        {
+          "caller": "cargarMisInscripciones",
+          "callee": "listarMisInscripciones",
+          "lineNumber": 36
+        },
+        {
+          "caller": "cargarMisInscripciones",
+          "callee": "normalizarInscripciones",
+          "lineNumber": 37
+        },
+        {
+          "caller": "cargarMisInscripciones",
+          "callee": "Promise.allSettled",
+          "lineNumber": 39
+        },
+        {
+          "caller": "cargarMisInscripciones",
+          "callee": "inscripciones.map",
+          "lineNumber": 40
+        },
+        {
+          "caller": "cargarMisInscripciones",
+          "callee": "obtenerCurso",
+          "lineNumber": 52
+        },
+        {
+          "caller": "cargarMisInscripciones",
+          "callee": "resultados\r\n      .filter((resultado) => resultado.status === 'fulfilled')\r\n      .map",
+          "lineNumber": 62
+        },
+        {
+          "caller": "cargarMisInscripciones",
+          "callee": "resultados\r\n      .filter",
+          "lineNumber": 62
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "useFetch",
+          "lineNumber": 69
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "useState",
+          "lineNumber": 70
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "useRef",
+          "lineNumber": 71
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "paginarCursos",
+          "lineNumber": 73
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "inscripciones.filter",
+          "lineNumber": 74
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "porcentajeAvanceInscripcion",
+          "lineNumber": 75
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "pagina.items.map",
+          "lineNumber": 175
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "formatearFecha",
+          "lineNumber": 178
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "porcentajeAvanceInscripcion",
+          "lineNumber": 180
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "setPage",
+          "lineNumber": 271
+        },
+        {
+          "caller": "MyCoursesPage",
+          "callee": "headingRef.current?.focus",
+          "lineNumber": 272
+        }
+      ],
+      "metrics": {
+        "importCount": 11,
+        "exportCount": 1,
+        "functionCount": 3,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/pages/student/RecommendedCourses.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 124,
+      "nonEmptyLines": 115,
+      "functions": [
+        {
+          "name": "RecommendedCourses",
+          "startLine": 12,
+          "endLine": 124,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "RecommendedCourses",
+          "line": 12,
+          "isDefault": true
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "RecommendedCourses",
+          "callee": "useRef",
+          "lineNumber": 13
+        },
+        {
+          "caller": "RecommendedCourses",
+          "callee": "useState",
+          "lineNumber": 14
+        },
+        {
+          "caller": "RecommendedCourses",
+          "callee": "useEffect",
+          "lineNumber": 16
+        },
+        {
+          "caller": "updateEdges",
+          "callee": "setEdges",
+          "lineNumber": 22
+        },
+        {
+          "caller": "RecommendedCourses",
+          "callee": "updateEdges",
+          "lineNumber": 27
+        },
+        {
+          "caller": "RecommendedCourses",
+          "callee": "track.addEventListener",
+          "lineNumber": 28
+        },
+        {
+          "caller": "RecommendedCourses",
+          "callee": "observer.observe",
+          "lineNumber": 30
+        },
+        {
+          "caller": "RecommendedCourses",
+          "callee": "track.removeEventListener",
+          "lineNumber": 32
+        },
+        {
+          "caller": "RecommendedCourses",
+          "callee": "observer.disconnect",
+          "lineNumber": 33
+        },
+        {
+          "caller": "move",
+          "callee": "window.matchMedia",
+          "lineNumber": 39
+        },
+        {
+          "caller": "move",
+          "callee": "track.scrollBy",
+          "lineNumber": 40
+        },
+        {
+          "caller": "RecommendedCourses",
+          "callee": "cursos.map",
+          "lineNumber": 52
+        },
+        {
+          "caller": "RecommendedCourses",
+          "callee": "move",
+          "lineNumber": 107
+        },
+        {
+          "caller": "RecommendedCourses",
+          "callee": "move",
+          "lineNumber": 117
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/routes/AppRoutes.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 55,
+      "nonEmptyLines": 53,
+      "functions": [
+        {
+          "name": "AppRoutes",
+          "startLine": 19,
+          "endLine": 55,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "AppRoutes",
+          "line": 19,
+          "isDefault": true
+        }
+      ],
+      "metrics": {
+        "importCount": 16,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/routes/guards.jsx",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 50,
+      "nonEmptyLines": 40,
+      "functions": [
+        {
+          "name": "RequireAuth",
+          "startLine": 4,
+          "endLine": 19,
+          "params": []
+        },
+        {
+          "name": "RequireInstructor",
+          "startLine": 21,
+          "endLine": 24,
+          "params": []
+        },
+        {
+          "name": "RequireStudent",
+          "startLine": 26,
+          "endLine": 39,
+          "params": []
+        },
+        {
+          "name": "GuestOnly",
+          "startLine": 41,
+          "endLine": 50,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "RequireAuth",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "RequireInstructor",
+          "line": 21,
+          "isDefault": false
+        },
+        {
+          "name": "RequireStudent",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "GuestOnly",
+          "line": 41,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "RequireAuth",
+          "callee": "useAuth",
+          "lineNumber": 5
+        },
+        {
+          "caller": "RequireAuth",
+          "callee": "useLocation",
+          "lineNumber": 6
+        },
+        {
+          "caller": "RequireInstructor",
+          "callee": "useAuth",
+          "lineNumber": 22
+        },
+        {
+          "caller": "RequireStudent",
+          "callee": "useAuth",
+          "lineNumber": 27
+        },
+        {
+          "caller": "GuestOnly",
+          "callee": "useAuth",
+          "lineNumber": 42
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/services/curso.service.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 104,
+      "nonEmptyLines": 83,
+      "functions": [
+        {
+          "name": "construirQuery",
+          "startLine": 3,
+          "endLine": 24,
+          "params": []
+        },
+        {
+          "name": "listarCursos",
+          "startLine": 26,
+          "endLine": 39,
+          "params": [
+            "...args"
+          ]
+        },
+        {
+          "name": "sugerirCursos",
+          "startLine": 41,
+          "endLine": 45,
+          "params": [
+            "signal"
+          ]
+        },
+        {
+          "name": "obtenerCurso",
+          "startLine": 47,
+          "endLine": 55,
+          "params": [
+            "...args"
+          ]
+        },
+        {
+          "name": "listarCursosPropios",
+          "startLine": 57,
+          "endLine": 59,
+          "params": []
+        },
+        {
+          "name": "obtenerMetricasPanel",
+          "startLine": 61,
+          "endLine": 63,
+          "params": []
+        },
+        {
+          "name": "obtenerCursoPropio",
+          "startLine": 65,
+          "endLine": 67,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "obtenerAnaliticasCurso",
+          "startLine": 69,
+          "endLine": 71,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "crearCurso",
+          "startLine": 73,
+          "endLine": 75,
+          "params": [
+            "body"
+          ]
+        },
+        {
+          "name": "actualizarCurso",
+          "startLine": 77,
+          "endLine": 79,
+          "params": [
+            "id",
+            "body"
+          ]
+        },
+        {
+          "name": "subirPortada",
+          "startLine": 81,
+          "endLine": 88,
+          "params": [
+            "id",
+            "archivo"
+          ]
+        },
+        {
+          "name": "eliminarPortada",
+          "startLine": 90,
+          "endLine": 92,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "publicarCurso",
+          "startLine": 94,
+          "endLine": 96,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "archivarCurso",
+          "startLine": 98,
+          "endLine": 100,
+          "params": [
+            "id"
+          ]
+        },
+        {
+          "name": "eliminarCurso",
+          "startLine": 102,
+          "endLine": 104,
+          "params": [
+            "id"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "listarCursos",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "sugerirCursos",
+          "line": 41,
+          "isDefault": false
+        },
+        {
+          "name": "obtenerCurso",
+          "line": 47,
+          "isDefault": false
+        },
+        {
+          "name": "listarCursosPropios",
+          "line": 57,
+          "isDefault": false
+        },
+        {
+          "name": "obtenerMetricasPanel",
+          "line": 61,
+          "isDefault": false
+        },
+        {
+          "name": "obtenerCursoPropio",
+          "line": 65,
+          "isDefault": false
+        },
+        {
+          "name": "obtenerAnaliticasCurso",
+          "line": 69,
+          "isDefault": false
+        },
+        {
+          "name": "crearCurso",
+          "line": 73,
+          "isDefault": false
+        },
+        {
+          "name": "actualizarCurso",
+          "line": 77,
+          "isDefault": false
+        },
+        {
+          "name": "subirPortada",
+          "line": 81,
+          "isDefault": false
+        },
+        {
+          "name": "eliminarPortada",
+          "line": 90,
+          "isDefault": false
+        },
+        {
+          "name": "publicarCurso",
+          "line": 94,
+          "isDefault": false
+        },
+        {
+          "name": "archivarCurso",
+          "line": 98,
+          "isDefault": false
+        },
+        {
+          "name": "eliminarCurso",
+          "line": 102,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "construirQuery",
+          "callee": "searchParams.set",
+          "lineNumber": 7
+        },
+        {
+          "caller": "construirQuery",
+          "callee": "searchParams.set",
+          "lineNumber": 10
+        },
+        {
+          "caller": "construirQuery",
+          "callee": "searchParams.set",
+          "lineNumber": 13
+        },
+        {
+          "caller": "construirQuery",
+          "callee": "searchParams.set",
+          "lineNumber": 16
+        },
+        {
+          "caller": "construirQuery",
+          "callee": "searchParams.set",
+          "lineNumber": 19
+        },
+        {
+          "caller": "construirQuery",
+          "callee": "searchParams.toString",
+          "lineNumber": 22
+        },
+        {
+          "caller": "listarCursos",
+          "callee": "apiRequest",
+          "lineNumber": 38
+        },
+        {
+          "caller": "listarCursos",
+          "callee": "construirQuery",
+          "lineNumber": 38
+        },
+        {
+          "caller": "sugerirCursos",
+          "callee": "construirQuery",
+          "lineNumber": 42
+        },
+        {
+          "caller": "sugerirCursos",
+          "callee": "apiRequest",
+          "lineNumber": 43
+        },
+        {
+          "caller": "sugerirCursos",
+          "callee": "Array.isArray",
+          "lineNumber": 44
+        },
+        {
+          "caller": "obtenerCurso",
+          "callee": "apiRequest",
+          "lineNumber": 54
+        },
+        {
+          "caller": "listarCursosPropios",
+          "callee": "apiRequest",
+          "lineNumber": 58
+        },
+        {
+          "caller": "obtenerMetricasPanel",
+          "callee": "apiRequest",
+          "lineNumber": 62
+        },
+        {
+          "caller": "obtenerCursoPropio",
+          "callee": "apiRequest",
+          "lineNumber": 66
+        },
+        {
+          "caller": "obtenerCursoPropio",
+          "callee": "encodeURIComponent",
+          "lineNumber": 66
+        },
+        {
+          "caller": "obtenerAnaliticasCurso",
+          "callee": "apiRequest",
+          "lineNumber": 70
+        },
+        {
+          "caller": "obtenerAnaliticasCurso",
+          "callee": "encodeURIComponent",
+          "lineNumber": 70
+        },
+        {
+          "caller": "crearCurso",
+          "callee": "apiRequest",
+          "lineNumber": 74
+        },
+        {
+          "caller": "actualizarCurso",
+          "callee": "apiRequest",
+          "lineNumber": 78
+        },
+        {
+          "caller": "actualizarCurso",
+          "callee": "encodeURIComponent",
+          "lineNumber": 78
+        },
+        {
+          "caller": "subirPortada",
+          "callee": "apiRequest",
+          "lineNumber": 82
+        },
+        {
+          "caller": "subirPortada",
+          "callee": "encodeURIComponent",
+          "lineNumber": 82
+        },
+        {
+          "caller": "eliminarPortada",
+          "callee": "apiRequest",
+          "lineNumber": 91
+        },
+        {
+          "caller": "eliminarPortada",
+          "callee": "encodeURIComponent",
+          "lineNumber": 91
+        },
+        {
+          "caller": "publicarCurso",
+          "callee": "apiRequest",
+          "lineNumber": 95
+        },
+        {
+          "caller": "publicarCurso",
+          "callee": "encodeURIComponent",
+          "lineNumber": 95
+        },
+        {
+          "caller": "archivarCurso",
+          "callee": "apiRequest",
+          "lineNumber": 99
+        },
+        {
+          "caller": "archivarCurso",
+          "callee": "encodeURIComponent",
+          "lineNumber": 99
+        },
+        {
+          "caller": "eliminarCurso",
+          "callee": "apiRequest",
+          "lineNumber": 103
+        },
+        {
+          "caller": "eliminarCurso",
+          "callee": "encodeURIComponent",
+          "lineNumber": 103
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 14,
+        "functionCount": 15,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/services/session.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 66,
+      "functions": [
+        {
+          "name": "getStorage",
+          "startLine": 5,
+          "endLine": 11,
+          "params": []
+        },
+        {
+          "name": "isValidUsuario",
+          "startLine": 13,
+          "endLine": 21,
+          "params": [
+            "usuario"
+          ]
+        },
+        {
+          "name": "readSession",
+          "startLine": 23,
+          "endLine": 50,
+          "params": []
+        },
+        {
+          "name": "writeSession",
+          "startLine": 52,
+          "endLine": 64,
+          "params": []
+        },
+        {
+          "name": "clearSession",
+          "startLine": 66,
+          "endLine": 77,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SESSION_STORAGE_KEY",
+          "line": 1,
+          "isDefault": false
+        },
+        {
+          "name": "readSession",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "writeSession",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "clearSession",
+          "line": 66,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "isValidUsuario",
+          "callee": "ROLES.has",
+          "lineNumber": 19
+        },
+        {
+          "caller": "readSession",
+          "callee": "getStorage",
+          "lineNumber": 24
+        },
+        {
+          "caller": "readSession",
+          "callee": "storage.getItem",
+          "lineNumber": 30
+        },
+        {
+          "caller": "readSession",
+          "callee": "JSON.parse",
+          "lineNumber": 35
+        },
+        {
+          "caller": "readSession",
+          "callee": "isValidUsuario",
+          "lineNumber": 41
+        },
+        {
+          "caller": "writeSession",
+          "callee": "getStorage",
+          "lineNumber": 53
+        },
+        {
+          "caller": "writeSession",
+          "callee": "storage.setItem",
+          "lineNumber": 59
+        },
+        {
+          "caller": "writeSession",
+          "callee": "JSON.stringify",
+          "lineNumber": 59
+        },
+        {
+          "caller": "clearSession",
+          "callee": "getStorage",
+          "lineNumber": 67
+        },
+        {
+          "caller": "clearSession",
+          "callee": "storage.removeItem",
+          "lineNumber": 73
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 5,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/utils/catalogParams.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 26,
+      "nonEmptyLines": 22,
+      "functions": [
+        {
+          "name": "construirParamsCatalogo",
+          "startLine": 1,
+          "endLine": 18,
+          "params": []
+        },
+        {
+          "name": "paginaDentroDeRango",
+          "startLine": 20,
+          "endLine": 26,
+          "params": [
+            "page",
+            "totalPages"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "construirParamsCatalogo",
+          "line": 1,
+          "isDefault": false
+        },
+        {
+          "name": "paginaDentroDeRango",
+          "line": 20,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "construirParamsCatalogo",
+          "callee": "params.set",
+          "lineNumber": 5
+        },
+        {
+          "caller": "construirParamsCatalogo",
+          "callee": "params.set",
+          "lineNumber": 8
+        },
+        {
+          "caller": "construirParamsCatalogo",
+          "callee": "params.set",
+          "lineNumber": 11
+        },
+        {
+          "caller": "construirParamsCatalogo",
+          "callee": "params.set",
+          "lineNumber": 14
+        },
+        {
+          "caller": "construirParamsCatalogo",
+          "callee": "String",
+          "lineNumber": 14
+        },
+        {
+          "caller": "paginaDentroDeRango",
+          "callee": "Math.min",
+          "lineNumber": 25
+        },
+        {
+          "caller": "paginaDentroDeRango",
+          "callee": "Math.max",
+          "lineNumber": 25
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/utils/catalogParams.test.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 34,
+      "nonEmptyLines": 29,
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/utils/coursePagination.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 15,
+      "nonEmptyLines": 12,
+      "functions": [
+        {
+          "name": "paginarCursos",
+          "startLine": 5,
+          "endLine": 15,
+          "params": [
+            "cursos",
+            "requestedPage"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "COURSES_PER_PAGE",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "paginarCursos",
+          "line": 5,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "paginarCursos",
+          "callee": "Math.ceil",
+          "lineNumber": 6
+        },
+        {
+          "caller": "paginarCursos",
+          "callee": "paginaDentroDeRango",
+          "lineNumber": 7
+        },
+        {
+          "caller": "paginarCursos",
+          "callee": "cursos.slice",
+          "lineNumber": 11
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/src/utils/validation.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 83,
+      "nonEmptyLines": 63,
+      "functions": [
+        {
+          "name": "normalizeEmail",
+          "startLine": 3,
+          "endLine": 5,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "passwordBytes",
+          "startLine": 7,
+          "endLine": 9,
+          "params": [
+            "value"
+          ]
+        },
+        {
+          "name": "validateEmail",
+          "startLine": 11,
+          "endLine": 27,
+          "params": [
+            "email"
+          ]
+        },
+        {
+          "name": "validatePassword",
+          "startLine": 29,
+          "endLine": 43,
+          "params": [
+            "password"
+          ]
+        },
+        {
+          "name": "validateName",
+          "startLine": 45,
+          "endLine": 61,
+          "params": [
+            "nombre"
+          ]
+        },
+        {
+          "name": "toFieldErrors",
+          "startLine": 63,
+          "endLine": 83,
+          "params": [
+            "details",
+            "allowedFields"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "EMAIL_PATTERN",
+          "line": 1,
+          "isDefault": false
+        },
+        {
+          "name": "normalizeEmail",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "validateEmail",
+          "line": 11,
+          "isDefault": false
+        },
+        {
+          "name": "validatePassword",
+          "line": 29,
+          "isDefault": false
+        },
+        {
+          "name": "validateName",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "toFieldErrors",
+          "line": 63,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "normalizeEmail",
+          "callee": "value.trim().toLowerCase",
+          "lineNumber": 4
+        },
+        {
+          "caller": "normalizeEmail",
+          "callee": "value.trim",
+          "lineNumber": 4
+        },
+        {
+          "caller": "passwordBytes",
+          "callee": "new TextEncoder().encode",
+          "lineNumber": 8
+        },
+        {
+          "caller": "validateEmail",
+          "callee": "normalizeEmail",
+          "lineNumber": 12
+        },
+        {
+          "caller": "validateEmail",
+          "callee": "EMAIL_PATTERN.test",
+          "lineNumber": 22
+        },
+        {
+          "caller": "validatePassword",
+          "callee": "passwordBytes",
+          "lineNumber": 38
+        },
+        {
+          "caller": "validateName",
+          "callee": "nombre.trim",
+          "lineNumber": 46
+        },
+        {
+          "caller": "toFieldErrors",
+          "callee": "Array.isArray",
+          "lineNumber": 64
+        },
+        {
+          "caller": "toFieldErrors",
+          "callee": "allowedFields.includes",
+          "lineNumber": 74
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 6,
+        "functionCount": 6,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/test/course-cover-field.test.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 111,
+      "nonEmptyLines": 92,
+      "functions": [
+        {
+          "name": "noop",
+          "startLine": 22,
+          "endLine": 22,
+          "params": []
+        },
+        {
+          "name": "render",
+          "startLine": 24,
+          "endLine": 37,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "render",
+          "callee": "renderToStaticMarkup",
+          "lineNumber": 25
+        },
+        {
+          "caller": "render",
+          "callee": "createElement",
+          "lineNumber": 25
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/test/instructor-analytics.test.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 278,
+      "nonEmptyLines": 247,
+      "functions": [
+        {
+          "name": "render",
+          "startLine": 50,
+          "endLine": 52,
+          "params": [
+            "element"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "render",
+          "callee": "renderToStaticMarkup",
+          "lineNumber": 51
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/test/instructor-courses.test.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 125,
+      "nonEmptyLines": 113,
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/test/instructor-panel.test.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 196,
+      "nonEmptyLines": 173,
+      "functions": [
+        {
+          "name": "render",
+          "startLine": 30,
+          "endLine": 32,
+          "params": [
+            "element"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "render",
+          "callee": "renderToStaticMarkup",
+          "lineNumber": 31
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "web/test/ui-components.test.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 128,
+      "nonEmptyLines": 114,
+      "callGraph": [
+        {
+          "caller": "render",
+          "callee": "renderToStaticMarkup",
+          "lineNumber": 35
+        },
+        {
+          "caller": "render",
+          "callee": "createElement",
+          "lineNumber": 36
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    }
+  ]
+}

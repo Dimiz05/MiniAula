@@ -1,0 +1,101 @@
+{
+  "nodes": [
+    {
+      "id": "config:web/.dockerignore",
+      "type": "config",
+      "name": ".dockerignore",
+      "filePath": "web/.dockerignore",
+      "summary": "Excludes local files, dependencies, generated bundles, and tests from the frontend container build context.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "docker",
+        "deployment"
+      ]
+    },
+    {
+      "id": "service:web/Dockerfile",
+      "type": "service",
+      "name": "Dockerfile",
+      "filePath": "web/Dockerfile",
+      "summary": "Builds the frontend with Node and Vite, then serves the static bundle from Nginx with a health check.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "docker",
+        "deployment"
+      ]
+    },
+    {
+      "id": "service:web/Dockerfile:build",
+      "type": "service",
+      "name": "build",
+      "filePath": "web/Dockerfile",
+      "lineRange": [
+        1,
+        13
+      ],
+      "summary": "Installs dependencies, embeds the configured API URL, and compiles the Vite bundle.",
+      "tags": [
+        "frontend",
+        "docker",
+        "deployment"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:web/Dockerfile:nginx",
+      "type": "service",
+      "name": "nginx",
+      "filePath": "web/Dockerfile",
+      "lineRange": [
+        14,
+        25
+      ],
+      "summary": "Serves the copied production bundle and checks HTTP availability on port 80.",
+      "tags": [
+        "frontend",
+        "docker",
+        "deployment"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "service:web/Dockerfile",
+      "target": "service:web/Dockerfile:build",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "service:web/Dockerfile",
+      "target": "service:web/Dockerfile:nginx",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "service:web/Dockerfile",
+      "target": "config:web/.dockerignore",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "service:web/Dockerfile:nginx",
+      "target": "service:web/Dockerfile:build",
+      "type": "depends_on",
+      "weight": 0.6,
+      "direction": "forward"
+    },
+    {
+      "source": "service:web/Dockerfile:nginx",
+      "target": "file:web/index.html",
+      "type": "serves",
+      "weight": 0.5,
+      "direction": "forward"
+    }
+  ]
+}

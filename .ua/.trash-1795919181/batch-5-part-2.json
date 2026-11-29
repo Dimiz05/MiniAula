@@ -1,0 +1,1898 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/src/pages/instructor/panelMetrics.js",
+      "type": "file",
+      "name": "panelMetrics.js",
+      "filePath": "web/src/pages/instructor/panelMetrics.js",
+      "summary": "Formats instructor metric values and the description of student drop-off.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/instructor/panelMetrics.js:formatearPorcentaje",
+      "type": "function",
+      "name": "formatearPorcentaje",
+      "filePath": "web/src/pages/instructor/panelMetrics.js",
+      "lineRange": [
+        1,
+        3
+      ],
+      "summary": "Format porcentaje for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/instructor/panelMetrics.js:formatearNota",
+      "type": "function",
+      "name": "formatearNota",
+      "filePath": "web/src/pages/instructor/panelMetrics.js",
+      "lineRange": [
+        5,
+        7
+      ],
+      "summary": "Format nota for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/instructor/panelMetrics.js:formatearEntero",
+      "type": "function",
+      "name": "formatearEntero",
+      "filePath": "web/src/pages/instructor/panelMetrics.js",
+      "lineRange": [
+        9,
+        11
+      ],
+      "summary": "Format entero for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/instructor/panelMetrics.js:describirDesercion",
+      "type": "function",
+      "name": "describirDesercion",
+      "filePath": "web/src/pages/instructor/panelMetrics.js",
+      "lineRange": [
+        13,
+        22
+      ],
+      "summary": "Describe desercion for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "file:web/src/pages/instructor/quizForm.js",
+      "type": "file",
+      "name": "quizForm.js",
+      "filePath": "web/src/pages/instructor/quizForm.js",
+      "summary": "Validates questions and passing scores and maps server errors to quiz editing fields.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/instructor/quizForm.js:validarPregunta",
+      "type": "function",
+      "name": "validarPregunta",
+      "filePath": "web/src/pages/instructor/quizForm.js",
+      "lineRange": [
+        5,
+        30
+      ],
+      "summary": "Validate pregunta for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/instructor/quizForm.js:validarNotaMinima",
+      "type": "function",
+      "name": "validarNotaMinima",
+      "filePath": "web/src/pages/instructor/quizForm.js",
+      "lineRange": [
+        32,
+        43
+      ],
+      "summary": "Validate nota minima for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/instructor/quizForm.js:validarQuiz",
+      "type": "function",
+      "name": "validarQuiz",
+      "filePath": "web/src/pages/instructor/quizForm.js",
+      "lineRange": [
+        45,
+        62
+      ],
+      "summary": "Validates quiz settings, especially the allowed minimum passing score.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/instructor/quizForm.js:toPreguntaErrors",
+      "type": "function",
+      "name": "toPreguntaErrors",
+      "filePath": "web/src/pages/instructor/quizForm.js",
+      "lineRange": [
+        64,
+        80
+      ],
+      "summary": "toPreguntaErrors supports this workflow. Validates questions and passing scores and maps server errors to quiz editing fields.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/instructor/quizForm.js:toQuizErrors",
+      "type": "function",
+      "name": "toQuizErrors",
+      "filePath": "web/src/pages/instructor/quizForm.js",
+      "lineRange": [
+        83,
+        112
+      ],
+      "summary": "toQuizErrors supports this workflow. Validates questions and passing scores and maps server errors to quiz editing fields.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/instructor/quizForm.js:quitarOpcion",
+      "type": "function",
+      "name": "quitarOpcion",
+      "filePath": "web/src/pages/instructor/quizForm.js",
+      "lineRange": [
+        114,
+        129
+      ],
+      "summary": "Remove opcion for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "file:web/src/pages/student/DashboardPage.jsx",
+      "type": "file",
+      "name": "DashboardPage.jsx",
+      "filePath": "web/src/pages/student/DashboardPage.jsx",
+      "summary": "Displays the student’s learning summary, enrollment status, and recommended catalog courses.",
+      "complexity": "complex",
+      "tags": [
+        "frontend",
+        "student",
+        "react"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/student/DashboardPage.jsx:DashboardPage",
+      "type": "function",
+      "name": "DashboardPage",
+      "filePath": "web/src/pages/student/DashboardPage.jsx",
+      "lineRange": [
+        16,
+        276
+      ],
+      "summary": "Displays the student’s learning summary, enrollment status, and recommended catalog courses.",
+      "complexity": "complex",
+      "tags": [
+        "frontend",
+        "student",
+        "react"
+      ]
+    },
+    {
+      "id": "file:web/src/pages/student/MyCoursesPage.jsx",
+      "type": "file",
+      "name": "MyCoursesPage.jsx",
+      "filePath": "web/src/pages/student/MyCoursesPage.jsx",
+      "summary": "Loads student enrollments and displays a paginated list with completion indicators.",
+      "complexity": "complex",
+      "tags": [
+        "frontend",
+        "student",
+        "react"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/student/MyCoursesPage.jsx:cargarMisInscripciones",
+      "type": "function",
+      "name": "cargarMisInscripciones",
+      "filePath": "web/src/pages/student/MyCoursesPage.jsx",
+      "lineRange": [
+        35,
+        66
+      ],
+      "summary": "cargarMisInscripciones supports this workflow. Loads student enrollments and displays a paginated list with completion indicators.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "student",
+        "react"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/student/MyCoursesPage.jsx:MyCoursesPage",
+      "type": "function",
+      "name": "MyCoursesPage",
+      "filePath": "web/src/pages/student/MyCoursesPage.jsx",
+      "lineRange": [
+        68,
+        281
+      ],
+      "summary": "MyCoursesPage supports this workflow. Loads student enrollments and displays a paginated list with completion indicators.",
+      "complexity": "complex",
+      "tags": [
+        "frontend",
+        "student",
+        "react"
+      ]
+    },
+    {
+      "id": "file:web/src/pages/student/RecommendedCourses.jsx",
+      "type": "file",
+      "name": "RecommendedCourses.jsx",
+      "filePath": "web/src/pages/student/RecommendedCourses.jsx",
+      "summary": "Renders a responsive, horizontally navigable row of recommended course cards.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "student",
+        "react"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/student/RecommendedCourses.jsx:RecommendedCourses",
+      "type": "function",
+      "name": "RecommendedCourses",
+      "filePath": "web/src/pages/student/RecommendedCourses.jsx",
+      "lineRange": [
+        12,
+        124
+      ],
+      "summary": "Renders a responsive, horizontally navigable row of recommended course cards.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "student",
+        "react"
+      ]
+    },
+    {
+      "id": "file:web/src/routes/AppRoutes.jsx",
+      "type": "file",
+      "name": "AppRoutes.jsx",
+      "filePath": "web/src/routes/AppRoutes.jsx",
+      "summary": "Registers public, student, instructor, and guest-only React Router branches.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "shared",
+        "routing"
+      ]
+    },
+    {
+      "id": "function:web/src/routes/AppRoutes.jsx:AppRoutes",
+      "type": "function",
+      "name": "AppRoutes",
+      "filePath": "web/src/routes/AppRoutes.jsx",
+      "lineRange": [
+        19,
+        55
+      ],
+      "summary": "Registers public, student, instructor, and guest-only React Router branches.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "routing"
+      ]
+    },
+    {
+      "id": "file:web/src/routes/guards.jsx",
+      "type": "file",
+      "name": "guards.jsx",
+      "filePath": "web/src/routes/guards.jsx",
+      "summary": "Implements session and role-based client route access, plus redirection of authenticated guests.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "routing"
+      ]
+    },
+    {
+      "id": "function:web/src/routes/guards.jsx:RequireAuth",
+      "type": "function",
+      "name": "RequireAuth",
+      "filePath": "web/src/routes/guards.jsx",
+      "lineRange": [
+        4,
+        19
+      ],
+      "summary": "Requires an authenticated session and preserves the requested path for post-login navigation.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "routing"
+      ]
+    },
+    {
+      "id": "function:web/src/routes/guards.jsx:RequireInstructor",
+      "type": "function",
+      "name": "RequireInstructor",
+      "filePath": "web/src/routes/guards.jsx",
+      "lineRange": [
+        21,
+        24
+      ],
+      "summary": "Allows instructor accounts and redirects other roles to their profile.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "routing"
+      ]
+    },
+    {
+      "id": "function:web/src/routes/guards.jsx:RequireStudent",
+      "type": "function",
+      "name": "RequireStudent",
+      "filePath": "web/src/routes/guards.jsx",
+      "lineRange": [
+        26,
+        39
+      ],
+      "summary": "Allows student accounts and redirects other roles out of student-only routes.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "routing"
+      ]
+    },
+    {
+      "id": "function:web/src/routes/guards.jsx:GuestOnly",
+      "type": "function",
+      "name": "GuestOnly",
+      "filePath": "web/src/routes/guards.jsx",
+      "lineRange": [
+        41,
+        50
+      ],
+      "summary": "Restricts guest routes and redirects authenticated users to the appropriate dashboard.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "routing"
+      ]
+    },
+    {
+      "id": "file:web/src/services/curso.service.js",
+      "type": "file",
+      "name": "curso.service.js",
+      "filePath": "web/src/services/curso.service.js",
+      "summary": "Builds catalog filters and communicates with public course and instructor course endpoints.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/curso.service.js:construirQuery",
+      "type": "function",
+      "name": "construirQuery",
+      "filePath": "web/src/services/curso.service.js",
+      "lineRange": [
+        3,
+        24
+      ],
+      "summary": "Build query for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/curso.service.js:listarCursos",
+      "type": "function",
+      "name": "listarCursos",
+      "filePath": "web/src/services/curso.service.js",
+      "lineRange": [
+        26,
+        39
+      ],
+      "summary": "Fetches published courses with pagination, category, title query, and level filters.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/curso.service.js:sugerirCursos",
+      "type": "function",
+      "name": "sugerirCursos",
+      "filePath": "web/src/services/curso.service.js",
+      "lineRange": [
+        41,
+        45
+      ],
+      "summary": "Fetches a short list of catalog suggestions and supports cancellation while typing.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/curso.service.js:obtenerCurso",
+      "type": "function",
+      "name": "obtenerCurso",
+      "filePath": "web/src/services/curso.service.js",
+      "lineRange": [
+        47,
+        55
+      ],
+      "summary": "Load curso for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/curso.service.js:listarCursosPropios",
+      "type": "function",
+      "name": "listarCursosPropios",
+      "filePath": "web/src/services/curso.service.js",
+      "lineRange": [
+        57,
+        59
+      ],
+      "summary": "List cursos propios for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/curso.service.js:obtenerMetricasPanel",
+      "type": "function",
+      "name": "obtenerMetricasPanel",
+      "filePath": "web/src/services/curso.service.js",
+      "lineRange": [
+        61,
+        63
+      ],
+      "summary": "Load metricas panel for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/curso.service.js:obtenerCursoPropio",
+      "type": "function",
+      "name": "obtenerCursoPropio",
+      "filePath": "web/src/services/curso.service.js",
+      "lineRange": [
+        65,
+        67
+      ],
+      "summary": "Load curso propio for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/curso.service.js:obtenerAnaliticasCurso",
+      "type": "function",
+      "name": "obtenerAnaliticasCurso",
+      "filePath": "web/src/services/curso.service.js",
+      "lineRange": [
+        69,
+        71
+      ],
+      "summary": "Load analiticas curso for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/curso.service.js:crearCurso",
+      "type": "function",
+      "name": "crearCurso",
+      "filePath": "web/src/services/curso.service.js",
+      "lineRange": [
+        73,
+        75
+      ],
+      "summary": "Create curso for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/curso.service.js:actualizarCurso",
+      "type": "function",
+      "name": "actualizarCurso",
+      "filePath": "web/src/services/curso.service.js",
+      "lineRange": [
+        77,
+        79
+      ],
+      "summary": "Update curso for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/curso.service.js:subirPortada",
+      "type": "function",
+      "name": "subirPortada",
+      "filePath": "web/src/services/curso.service.js",
+      "lineRange": [
+        81,
+        88
+      ],
+      "summary": "Upload portada for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/curso.service.js:eliminarPortada",
+      "type": "function",
+      "name": "eliminarPortada",
+      "filePath": "web/src/services/curso.service.js",
+      "lineRange": [
+        90,
+        92
+      ],
+      "summary": "Remove portada for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/curso.service.js:publicarCurso",
+      "type": "function",
+      "name": "publicarCurso",
+      "filePath": "web/src/services/curso.service.js",
+      "lineRange": [
+        94,
+        96
+      ],
+      "summary": "Publish curso for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/curso.service.js:archivarCurso",
+      "type": "function",
+      "name": "archivarCurso",
+      "filePath": "web/src/services/curso.service.js",
+      "lineRange": [
+        98,
+        100
+      ],
+      "summary": "Archive curso for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/curso.service.js:eliminarCurso",
+      "type": "function",
+      "name": "eliminarCurso",
+      "filePath": "web/src/services/curso.service.js",
+      "lineRange": [
+        102,
+        104
+      ],
+      "summary": "Remove curso for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "file:web/src/services/session.js",
+      "type": "file",
+      "name": "session.js",
+      "filePath": "web/src/services/session.js",
+      "summary": "Reads, validates, writes, and clears the browser-persisted authentication session.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/session.js:readSession",
+      "type": "function",
+      "name": "readSession",
+      "filePath": "web/src/services/session.js",
+      "lineRange": [
+        23,
+        50
+      ],
+      "summary": "readSession supports this workflow. Reads, validates, writes, and clears the browser-persisted authentication session.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/session.js:writeSession",
+      "type": "function",
+      "name": "writeSession",
+      "filePath": "web/src/services/session.js",
+      "lineRange": [
+        52,
+        64
+      ],
+      "summary": "writeSession supports this workflow. Reads, validates, writes, and clears the browser-persisted authentication session.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "function:web/src/services/session.js:clearSession",
+      "type": "function",
+      "name": "clearSession",
+      "filePath": "web/src/services/session.js",
+      "lineRange": [
+        66,
+        77
+      ],
+      "summary": "clearSession supports this workflow. Reads, validates, writes, and clears the browser-persisted authentication session.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "api-client"
+      ]
+    },
+    {
+      "id": "file:web/src/utils/catalogParams.js",
+      "type": "file",
+      "name": "catalogParams.js",
+      "filePath": "web/src/utils/catalogParams.js",
+      "summary": "Builds shareable catalog filter URLs and keeps requested pages within valid bounds.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/catalogParams.js:construirParamsCatalogo",
+      "type": "function",
+      "name": "construirParamsCatalogo",
+      "filePath": "web/src/utils/catalogParams.js",
+      "lineRange": [
+        1,
+        18
+      ],
+      "summary": "Build params catalogo for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/catalogParams.js:paginaDentroDeRango",
+      "type": "function",
+      "name": "paginaDentroDeRango",
+      "filePath": "web/src/utils/catalogParams.js",
+      "lineRange": [
+        20,
+        26
+      ],
+      "summary": "paginaDentroDeRango supports this workflow. Builds shareable catalog filter URLs and keeps requested pages within valid bounds.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/src/pages/instructor/panelMetrics.js",
+      "target": "function:web/src/pages/instructor/panelMetrics.js:formatearPorcentaje",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/panelMetrics.js",
+      "target": "function:web/src/pages/instructor/panelMetrics.js:formatearPorcentaje",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/panelMetrics.js",
+      "target": "function:web/src/pages/instructor/panelMetrics.js:formatearNota",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/panelMetrics.js",
+      "target": "function:web/src/pages/instructor/panelMetrics.js:formatearNota",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/panelMetrics.js",
+      "target": "function:web/src/pages/instructor/panelMetrics.js:formatearEntero",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/panelMetrics.js",
+      "target": "function:web/src/pages/instructor/panelMetrics.js:formatearEntero",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/panelMetrics.js",
+      "target": "function:web/src/pages/instructor/panelMetrics.js:describirDesercion",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/panelMetrics.js",
+      "target": "function:web/src/pages/instructor/panelMetrics.js:describirDesercion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/quizForm.js",
+      "target": "function:web/src/pages/instructor/quizForm.js:validarPregunta",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/quizForm.js",
+      "target": "function:web/src/pages/instructor/quizForm.js:validarPregunta",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/quizForm.js",
+      "target": "function:web/src/pages/instructor/quizForm.js:validarNotaMinima",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/quizForm.js",
+      "target": "function:web/src/pages/instructor/quizForm.js:validarNotaMinima",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/quizForm.js",
+      "target": "function:web/src/pages/instructor/quizForm.js:validarQuiz",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/quizForm.js",
+      "target": "function:web/src/pages/instructor/quizForm.js:validarQuiz",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/quizForm.js",
+      "target": "function:web/src/pages/instructor/quizForm.js:toPreguntaErrors",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/quizForm.js",
+      "target": "function:web/src/pages/instructor/quizForm.js:toPreguntaErrors",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/quizForm.js",
+      "target": "function:web/src/pages/instructor/quizForm.js:toQuizErrors",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/quizForm.js",
+      "target": "function:web/src/pages/instructor/quizForm.js:toQuizErrors",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/quizForm.js",
+      "target": "function:web/src/pages/instructor/quizForm.js:quitarOpcion",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/quizForm.js",
+      "target": "function:web/src/pages/instructor/quizForm.js:quitarOpcion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/quizForm.js",
+      "target": "file:web/src/utils/validation.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/DashboardPage.jsx",
+      "target": "function:web/src/pages/student/DashboardPage.jsx:DashboardPage",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/DashboardPage.jsx",
+      "target": "function:web/src/pages/student/DashboardPage.jsx:DashboardPage",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/DashboardPage.jsx",
+      "target": "file:web/src/components/Alert.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/DashboardPage.jsx",
+      "target": "file:web/src/components/Button.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/DashboardPage.jsx",
+      "target": "file:web/src/components/Icon.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/DashboardPage.jsx",
+      "target": "file:web/src/components/StatCard.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/DashboardPage.jsx",
+      "target": "file:web/src/hooks/useAuth.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/DashboardPage.jsx",
+      "target": "file:web/src/hooks/useFetch.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/DashboardPage.jsx",
+      "target": "file:web/src/pages/student/RecommendedCourses.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/DashboardPage.jsx",
+      "target": "file:web/src/pages/student/dashboardStats.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/DashboardPage.jsx",
+      "target": "file:web/src/services/curso.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/DashboardPage.jsx",
+      "target": "file:web/src/services/inscripcion.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/MyCoursesPage.jsx",
+      "target": "function:web/src/pages/student/MyCoursesPage.jsx:cargarMisInscripciones",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/MyCoursesPage.jsx",
+      "target": "function:web/src/pages/student/MyCoursesPage.jsx:MyCoursesPage",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/MyCoursesPage.jsx",
+      "target": "function:web/src/pages/student/MyCoursesPage.jsx:MyCoursesPage",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/MyCoursesPage.jsx",
+      "target": "file:web/src/components/Alert.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/MyCoursesPage.jsx",
+      "target": "file:web/src/components/Button.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/MyCoursesPage.jsx",
+      "target": "file:web/src/components/CourseCard.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/MyCoursesPage.jsx",
+      "target": "file:web/src/components/CoursePagination.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/MyCoursesPage.jsx",
+      "target": "file:web/src/components/CourseProgressRing.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/MyCoursesPage.jsx",
+      "target": "file:web/src/components/Icon.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/MyCoursesPage.jsx",
+      "target": "file:web/src/components/StatCard.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/MyCoursesPage.jsx",
+      "target": "file:web/src/hooks/useFetch.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/MyCoursesPage.jsx",
+      "target": "file:web/src/services/curso.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/MyCoursesPage.jsx",
+      "target": "file:web/src/services/inscripcion.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/MyCoursesPage.jsx",
+      "target": "file:web/src/utils/coursePagination.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/RecommendedCourses.jsx",
+      "target": "function:web/src/pages/student/RecommendedCourses.jsx:RecommendedCourses",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/RecommendedCourses.jsx",
+      "target": "function:web/src/pages/student/RecommendedCourses.jsx:RecommendedCourses",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/RecommendedCourses.jsx",
+      "target": "file:web/src/components/Button.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/RecommendedCourses.jsx",
+      "target": "file:web/src/components/CourseCover.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "function:web/src/routes/AppRoutes.jsx:AppRoutes",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "function:web/src/routes/AppRoutes.jsx:AppRoutes",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "file:web/src/components/ScrollToTop.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "file:web/src/components/SiteLayout.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "file:web/src/pages/CatalogPage.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "file:web/src/pages/CourseDetailPage.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "file:web/src/pages/HomePage.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "file:web/src/pages/NotFoundPage.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "file:web/src/pages/auth/LoginPage.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "file:web/src/pages/auth/ProfilePage.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "file:web/src/pages/auth/RegisterPage.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "file:web/src/pages/instructor/AnalyticsPage.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "file:web/src/pages/instructor/CourseEditorPage.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "file:web/src/pages/instructor/MyCoursesPage.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "file:web/src/pages/student/DashboardPage.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "file:web/src/pages/student/LessonPage.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "file:web/src/pages/student/MyCoursesPage.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/AppRoutes.jsx",
+      "target": "file:web/src/routes/guards.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/guards.jsx",
+      "target": "function:web/src/routes/guards.jsx:RequireAuth",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/guards.jsx",
+      "target": "function:web/src/routes/guards.jsx:RequireAuth",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/guards.jsx",
+      "target": "function:web/src/routes/guards.jsx:RequireInstructor",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/guards.jsx",
+      "target": "function:web/src/routes/guards.jsx:RequireInstructor",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/guards.jsx",
+      "target": "function:web/src/routes/guards.jsx:RequireStudent",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/guards.jsx",
+      "target": "function:web/src/routes/guards.jsx:RequireStudent",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/guards.jsx",
+      "target": "function:web/src/routes/guards.jsx:GuestOnly",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/guards.jsx",
+      "target": "function:web/src/routes/guards.jsx:GuestOnly",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/routes/guards.jsx",
+      "target": "file:web/src/hooks/useAuth.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:construirQuery",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:listarCursos",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:listarCursos",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:sugerirCursos",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:sugerirCursos",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:obtenerCurso",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:obtenerCurso",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:listarCursosPropios",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:listarCursosPropios",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:obtenerMetricasPanel",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:obtenerMetricasPanel",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:obtenerCursoPropio",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:obtenerCursoPropio",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:obtenerAnaliticasCurso",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:obtenerAnaliticasCurso",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:crearCurso",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:crearCurso",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:actualizarCurso",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:actualizarCurso",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:subirPortada",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:subirPortada",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:eliminarPortada",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:eliminarPortada",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:publicarCurso",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:publicarCurso",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:archivarCurso",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:archivarCurso",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:eliminarCurso",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "function:web/src/services/curso.service.js:eliminarCurso",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/session.js",
+      "target": "function:web/src/services/session.js:readSession",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/session.js",
+      "target": "function:web/src/services/session.js:readSession",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/session.js",
+      "target": "function:web/src/services/session.js:writeSession",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/session.js",
+      "target": "function:web/src/services/session.js:writeSession",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/session.js",
+      "target": "function:web/src/services/session.js:clearSession",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/session.js",
+      "target": "function:web/src/services/session.js:clearSession",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/catalogParams.js",
+      "target": "function:web/src/utils/catalogParams.js:construirParamsCatalogo",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/catalogParams.js",
+      "target": "function:web/src/utils/catalogParams.js:construirParamsCatalogo",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/catalogParams.js",
+      "target": "function:web/src/utils/catalogParams.js:paginaDentroDeRango",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/catalogParams.js",
+      "target": "function:web/src/utils/catalogParams.js:paginaDentroDeRango",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/catalogParams.js",
+      "target": "file:web/src/utils/catalogParams.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "file:web/test/instructor-analytics.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "file:web/test/instructor-courses.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/panelMetrics.js",
+      "target": "file:web/test/instructor-panel.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "file:web/test/instructor-panel.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/instructor/quizForm.js:validarQuiz",
+      "target": "function:web/src/pages/instructor/quizForm.js:validarNotaMinima",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/instructor/quizForm.js:toPreguntaErrors",
+      "target": "function:web/src/utils/validation.js:toFieldErrors",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/instructor/quizForm.js:toQuizErrors",
+      "target": "function:web/src/utils/validation.js:toFieldErrors",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/DashboardPage.jsx:DashboardPage",
+      "target": "function:web/src/hooks/useAuth.jsx:useAuth",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/DashboardPage.jsx:DashboardPage",
+      "target": "function:web/src/hooks/useFetch.js:useFetch",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/DashboardPage.jsx:DashboardPage",
+      "target": "function:web/src/services/curso.service.js:listarCursos",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/DashboardPage.jsx:DashboardPage",
+      "target": "function:web/src/pages/student/dashboardStats.js:calcularResumenAprendizaje",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/DashboardPage.jsx:DashboardPage",
+      "target": "function:web/src/services/inscripcion.service.js:normalizarInscripciones",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/MyCoursesPage.jsx:cargarMisInscripciones",
+      "target": "function:web/src/services/inscripcion.service.js:listarMisInscripciones",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/MyCoursesPage.jsx:cargarMisInscripciones",
+      "target": "function:web/src/services/inscripcion.service.js:normalizarInscripciones",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/MyCoursesPage.jsx:cargarMisInscripciones",
+      "target": "function:web/src/services/curso.service.js:obtenerCurso",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/MyCoursesPage.jsx:MyCoursesPage",
+      "target": "function:web/src/hooks/useFetch.js:useFetch",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/MyCoursesPage.jsx:MyCoursesPage",
+      "target": "function:web/src/utils/coursePagination.js:paginarCursos",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/MyCoursesPage.jsx:MyCoursesPage",
+      "target": "function:web/src/services/inscripcion.service.js:porcentajeAvanceInscripcion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/routes/guards.jsx:RequireAuth",
+      "target": "function:web/src/hooks/useAuth.jsx:useAuth",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/routes/guards.jsx:RequireInstructor",
+      "target": "function:web/src/hooks/useAuth.jsx:useAuth",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/routes/guards.jsx:RequireStudent",
+      "target": "function:web/src/hooks/useAuth.jsx:useAuth",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/routes/guards.jsx:GuestOnly",
+      "target": "function:web/src/hooks/useAuth.jsx:useAuth",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/curso.service.js:listarCursos",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/curso.service.js:listarCursos",
+      "target": "function:web/src/services/curso.service.js:construirQuery",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/curso.service.js:sugerirCursos",
+      "target": "function:web/src/services/curso.service.js:construirQuery",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/curso.service.js:sugerirCursos",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/curso.service.js:obtenerCurso",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/curso.service.js:listarCursosPropios",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/curso.service.js:obtenerMetricasPanel",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/curso.service.js:obtenerCursoPropio",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/curso.service.js:obtenerAnaliticasCurso",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/curso.service.js:crearCurso",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/curso.service.js:actualizarCurso",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/curso.service.js:subirPortada",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/curso.service.js:eliminarPortada",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/curso.service.js:publicarCurso",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/curso.service.js:archivarCurso",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/services/curso.service.js:eliminarCurso",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    }
+  ]
+}

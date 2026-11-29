@@ -1,0 +1,70 @@
+{
+  "nodes": [
+    {
+      "id": "service:api/.dockerignore",
+      "type": "service",
+      "name": ".dockerignore",
+      "filePath": "api/.dockerignore",
+      "summary": "Excludes local dependencies, test files, environment files, and uploads from the API build context.",
+      "tags": [
+        "docker",
+        "infrastructure",
+        "containerization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:api/Dockerfile",
+      "type": "service",
+      "name": "Dockerfile",
+      "filePath": "api/Dockerfile",
+      "summary": "Packages the API on Node.js, installs production dependencies, and starts the service without root privileges.",
+      "tags": [
+        "docker",
+        "infrastructure",
+        "containerization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:api/Dockerfile:node",
+      "type": "service",
+      "name": "node",
+      "filePath": "api/Dockerfile",
+      "summary": "Runs the API in the Node.js node:24-bookworm-slim container stage.",
+      "tags": [
+        "docker",
+        "containerization",
+        "runtime"
+      ],
+      "complexity": "simple",
+      "lineRange": [
+        1,
+        14
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "service:api/.dockerignore",
+      "target": "service:api/Dockerfile",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:api/Dockerfile",
+      "target": "service:api/Dockerfile:node",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "service:api/Dockerfile:node",
+      "target": "file:api/scripts/docker-start.js",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

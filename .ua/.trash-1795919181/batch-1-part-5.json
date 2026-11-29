@@ -1,0 +1,1209 @@
+{
+  "nodes": [
+    {
+      "id": "file:api/services/inscripcion.service.js",
+      "type": "file",
+      "name": "inscripcion.service.js",
+      "filePath": "api/services/inscripcion.service.js",
+      "summary": "Creates student enrollments, derives lesson availability and completion, and serves student outlines and instructor rosters.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:api/services/inscripcion.service.js:toInscripcion",
+      "type": "function",
+      "name": "toInscripcion",
+      "filePath": "api/services/inscripcion.service.js",
+      "lineRange": [
+        35,
+        49
+      ],
+      "summary": "Serializes the public fields of an enrollment record.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/inscripcion.service.js:agruparPor",
+      "type": "function",
+      "name": "agruparPor",
+      "filePath": "api/services/inscripcion.service.js",
+      "lineRange": [
+        51,
+        65
+      ],
+      "summary": "Groups result records by a numeric key.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/inscripcion.service.js:toInscripcionConAvance",
+      "type": "function",
+      "name": "toInscripcionConAvance",
+      "filePath": "api/services/inscripcion.service.js",
+      "lineRange": [
+        67,
+        85
+      ],
+      "summary": "Adds derived completion and progress to an enrollment response.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/inscripcion.service.js:estadoDeLeccion",
+      "type": "function",
+      "name": "estadoDeLeccion",
+      "filePath": "api/services/inscripcion.service.js",
+      "lineRange": [
+        94,
+        109
+      ],
+      "summary": "Determines lesson access by examining prior completion or passing quiz grades.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/inscripcion.service.js:construirTemarioEstudiante",
+      "type": "function",
+      "name": "construirTemarioEstudiante",
+      "filePath": "api/services/inscripcion.service.js",
+      "lineRange": [
+        111,
+        120
+      ],
+      "summary": "Combines the ordered lesson outline with completion and availability state.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/inscripcion.service.js:obtenerTemarioEstudiante",
+      "type": "function",
+      "name": "obtenerTemarioEstudiante",
+      "filePath": "api/services/inscripcion.service.js",
+      "lineRange": [
+        122,
+        165
+      ],
+      "summary": "Loads the course outline and progress for an enrolled student.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/inscripcion.service.js:listarInscripcionesEstudiante",
+      "type": "function",
+      "name": "listarInscripcionesEstudiante",
+      "filePath": "api/services/inscripcion.service.js",
+      "lineRange": [
+        167,
+        215
+      ],
+      "summary": "Lists a student’s enrollments with calculated progress for each course.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/inscripcion.service.js:listarEstudiantesCurso",
+      "type": "function",
+      "name": "listarEstudiantesCurso",
+      "filePath": "api/services/inscripcion.service.js",
+      "lineRange": [
+        217,
+        245
+      ],
+      "summary": "Lists enrolled students for the owning instructor.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/inscripcion.service.js:inscribirEstudiante",
+      "type": "function",
+      "name": "inscribirEstudiante",
+      "filePath": "api/services/inscripcion.service.js",
+      "lineRange": [
+        247,
+        296
+      ],
+      "summary": "Creates a unique enrollment in a published course under a transaction.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:api/services/intento.service.js",
+      "type": "file",
+      "name": "intento.service.js",
+      "filePath": "api/services/intento.service.js",
+      "summary": "Validates and grades quiz submissions, caps attempts, and preserves each student’s strongest grade.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/services/intento.service.js:validarRespuestas",
+      "type": "function",
+      "name": "validarRespuestas",
+      "filePath": "api/services/intento.service.js",
+      "lineRange": [
+        15,
+        74
+      ],
+      "summary": "Checks submitted question identifiers and option indexes against the quiz.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/services/intento.service.js:calificarRespuestas",
+      "type": "function",
+      "name": "calificarRespuestas",
+      "filePath": "api/services/intento.service.js",
+      "lineRange": [
+        76,
+        103
+      ],
+      "summary": "Computes a quiz score from submitted answers and the correct choices.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/intento.service.js:toIntentoEstado",
+      "type": "function",
+      "name": "toIntentoEstado",
+      "filePath": "api/services/intento.service.js",
+      "lineRange": [
+        105,
+        122
+      ],
+      "summary": "Summarizes stored quiz status and remaining attempts.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/intento.service.js:toIntentoResultado",
+      "type": "function",
+      "name": "toIntentoResultado",
+      "filePath": "api/services/intento.service.js",
+      "lineRange": [
+        124,
+        129
+      ],
+      "summary": "Separates the latest attempt grade from the overall quiz status.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/intento.service.js:registrarIntento",
+      "type": "function",
+      "name": "registrarIntento",
+      "filePath": "api/services/intento.service.js",
+      "lineRange": [
+        131,
+        211
+      ],
+      "summary": "Grades a valid accessible quiz, saves the best result, and increments the attempt count.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:api/services/leccion.service.js",
+      "type": "file",
+      "name": "leccion.service.js",
+      "filePath": "api/services/leccion.service.js",
+      "summary": "Retrieves unlocked lessons and student-safe quizzes and implements instructor-owned lesson editing and ordering.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:api/services/leccion.service.js:toLeccionDetalle",
+      "type": "function",
+      "name": "toLeccionDetalle",
+      "filePath": "api/services/leccion.service.js",
+      "lineRange": [
+        21,
+        51
+      ],
+      "summary": "Serializes editable lesson and quiz details for instructors.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/leccion.service.js:toLeccionEstudiante",
+      "type": "function",
+      "name": "toLeccionEstudiante",
+      "filePath": "api/services/leccion.service.js",
+      "lineRange": [
+        53,
+        77
+      ],
+      "summary": "Serializes student lesson data without exposing correct quiz answers.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/leccion.service.js:listarLeccionesDeCurso",
+      "type": "function",
+      "name": "listarLeccionesDeCurso",
+      "filePath": "api/services/leccion.service.js",
+      "lineRange": [
+        79,
+        88
+      ],
+      "summary": "Loads the course lessons in order with their question data.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/leccion.service.js:listarLeccionesPropias",
+      "type": "function",
+      "name": "listarLeccionesPropias",
+      "filePath": "api/services/leccion.service.js",
+      "lineRange": [
+        90,
+        95
+      ],
+      "summary": "Lists an owned course’s editable lessons.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/leccion.service.js:obtenerLeccionEstudiante",
+      "type": "function",
+      "name": "obtenerLeccionEstudiante",
+      "filePath": "api/services/leccion.service.js",
+      "lineRange": [
+        97,
+        106
+      ],
+      "summary": "Returns lesson content after checking enrollment and sequential access.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/leccion.service.js:obtenerCuestionarioEstudiante",
+      "type": "function",
+      "name": "obtenerCuestionarioEstudiante",
+      "filePath": "api/services/leccion.service.js",
+      "lineRange": [
+        108,
+        147
+      ],
+      "summary": "Returns quiz questions and attempt status without answer keys.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/leccion.service.js:crearLeccionPropia",
+      "type": "function",
+      "name": "crearLeccionPropia",
+      "filePath": "api/services/leccion.service.js",
+      "lineRange": [
+        149,
+        195
+      ],
+      "summary": "Creates a lesson with the next course position under a transaction.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/leccion.service.js:actualizarLeccionPropia",
+      "type": "function",
+      "name": "actualizarLeccionPropia",
+      "filePath": "api/services/leccion.service.js",
+      "lineRange": [
+        197,
+        232
+      ],
+      "summary": "Updates supported fields of an instructor-owned lesson.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/leccion.service.js:actualizarCuestionarioPropia",
+      "type": "function",
+      "name": "actualizarCuestionarioPropia",
+      "filePath": "api/services/leccion.service.js",
+      "lineRange": [
+        234,
+        256
+      ],
+      "summary": "Updates settings for an instructor-owned quiz lesson.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/leccion.service.js:eliminarLeccionPropia",
+      "type": "function",
+      "name": "eliminarLeccionPropia",
+      "filePath": "api/services/leccion.service.js",
+      "lineRange": [
+        258,
+        284
+      ],
+      "summary": "Removes an owned lesson and adjusts its course’s ordering.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/services/leccion.service.js:reordenarLeccionesPropias",
+      "type": "function",
+      "name": "reordenarLeccionesPropias",
+      "filePath": "api/services/leccion.service.js",
+      "lineRange": [
+        286,
+        326
+      ],
+      "summary": "Validates and applies a complete lesson order to an instructor-owned course.",
+      "tags": [
+        "api",
+        "service",
+        "business-rules",
+        "function"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "file:api/services/curso.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "file:api/services/progreso.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "file:api/utils/errors.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "function:api/services/inscripcion.service.js:toInscripcion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "function:api/services/inscripcion.service.js:toInscripcion",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "function:api/services/inscripcion.service.js:agruparPor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "function:api/services/inscripcion.service.js:toInscripcionConAvance",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "function:api/services/inscripcion.service.js:toInscripcionConAvance",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "function:api/services/inscripcion.service.js:estadoDeLeccion",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "function:api/services/inscripcion.service.js:construirTemarioEstudiante",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "function:api/services/inscripcion.service.js:construirTemarioEstudiante",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "function:api/services/inscripcion.service.js:obtenerTemarioEstudiante",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "function:api/services/inscripcion.service.js:obtenerTemarioEstudiante",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "function:api/services/inscripcion.service.js:listarInscripcionesEstudiante",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "function:api/services/inscripcion.service.js:listarInscripcionesEstudiante",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "function:api/services/inscripcion.service.js:listarEstudiantesCurso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "function:api/services/inscripcion.service.js:listarEstudiantesCurso",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "function:api/services/inscripcion.service.js:inscribirEstudiante",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/inscripcion.service.js",
+      "target": "function:api/services/inscripcion.service.js:inscribirEstudiante",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/inscripcion.service.js:toInscripcionConAvance",
+      "target": "function:api/services/progreso.service.js:calcularAvanceCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/inscripcion.service.js:toInscripcionConAvance",
+      "target": "function:api/services/curso.service.js:toPublicCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/inscripcion.service.js:estadoDeLeccion",
+      "target": "function:api/services/progreso.service.js:leccionAprobada",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/inscripcion.service.js:construirTemarioEstudiante",
+      "target": "function:api/services/curso.service.js:toTemarioItem",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/inscripcion.service.js:construirTemarioEstudiante",
+      "target": "function:api/services/inscripcion.service.js:estadoDeLeccion",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/inscripcion.service.js:obtenerTemarioEstudiante",
+      "target": "function:api/services/curso.service.js:toPublicCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/inscripcion.service.js:obtenerTemarioEstudiante",
+      "target": "function:api/services/inscripcion.service.js:toInscripcion",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/inscripcion.service.js:obtenerTemarioEstudiante",
+      "target": "function:api/services/inscripcion.service.js:construirTemarioEstudiante",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/inscripcion.service.js:obtenerTemarioEstudiante",
+      "target": "function:api/services/progreso.service.js:calcularAvanceCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/inscripcion.service.js:listarInscripcionesEstudiante",
+      "target": "function:api/services/inscripcion.service.js:agruparPor",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/inscripcion.service.js:listarInscripcionesEstudiante",
+      "target": "function:api/services/inscripcion.service.js:toInscripcionConAvance",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/inscripcion.service.js:listarEstudiantesCurso",
+      "target": "function:api/services/curso.service.js:asegurarPropiedadCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/inscripcion.service.js:inscribirEstudiante",
+      "target": "function:api/services/inscripcion.service.js:toInscripcion",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/intento.service.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/intento.service.js",
+      "target": "file:api/services/acceso-leccion.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/intento.service.js",
+      "target": "file:api/services/progreso.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/intento.service.js",
+      "target": "file:api/utils/errors.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/intento.service.js",
+      "target": "function:api/services/intento.service.js:validarRespuestas",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/intento.service.js",
+      "target": "function:api/services/intento.service.js:calificarRespuestas",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/intento.service.js",
+      "target": "function:api/services/intento.service.js:calificarRespuestas",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/intento.service.js",
+      "target": "function:api/services/intento.service.js:toIntentoEstado",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/intento.service.js",
+      "target": "function:api/services/intento.service.js:toIntentoEstado",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/intento.service.js",
+      "target": "function:api/services/intento.service.js:toIntentoResultado",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/intento.service.js",
+      "target": "function:api/services/intento.service.js:toIntentoResultado",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/intento.service.js",
+      "target": "function:api/services/intento.service.js:registrarIntento",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/intento.service.js",
+      "target": "function:api/services/intento.service.js:registrarIntento",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/intento.service.js:toIntentoEstado",
+      "target": "function:api/services/progreso.service.js:leccionAprobada",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/intento.service.js:toIntentoResultado",
+      "target": "function:api/services/intento.service.js:toIntentoEstado",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/intento.service.js:registrarIntento",
+      "target": "function:api/services/acceso-leccion.service.js:obtenerAccesoLeccion",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/intento.service.js:registrarIntento",
+      "target": "function:api/services/progreso.service.js:asegurarLeccionDesbloqueada",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/intento.service.js:registrarIntento",
+      "target": "function:api/services/intento.service.js:validarRespuestas",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/intento.service.js:registrarIntento",
+      "target": "function:api/services/intento.service.js:calificarRespuestas",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/intento.service.js:registrarIntento",
+      "target": "function:api/services/intento.service.js:toIntentoResultado",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "file:api/models/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "file:api/services/acceso-leccion.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "file:api/services/curso.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "file:api/services/intento.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "file:api/services/pregunta.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "file:api/services/progreso.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "file:api/utils/errors.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:toLeccionDetalle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:toLeccionDetalle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:toLeccionEstudiante",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:toLeccionEstudiante",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:listarLeccionesDeCurso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:listarLeccionesPropias",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:listarLeccionesPropias",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:obtenerLeccionEstudiante",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:obtenerLeccionEstudiante",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:obtenerCuestionarioEstudiante",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:obtenerCuestionarioEstudiante",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:crearLeccionPropia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:crearLeccionPropia",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:actualizarLeccionPropia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:actualizarLeccionPropia",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:actualizarCuestionarioPropia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:actualizarCuestionarioPropia",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:eliminarLeccionPropia",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:eliminarLeccionPropia",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:reordenarLeccionesPropias",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/services/leccion.service.js",
+      "target": "function:api/services/leccion.service.js:reordenarLeccionesPropias",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:listarLeccionesPropias",
+      "target": "function:api/services/curso.service.js:asegurarPropiedadCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:listarLeccionesPropias",
+      "target": "function:api/services/leccion.service.js:listarLeccionesDeCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:obtenerLeccionEstudiante",
+      "target": "function:api/services/acceso-leccion.service.js:obtenerAccesoLeccion",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:obtenerLeccionEstudiante",
+      "target": "function:api/services/progreso.service.js:asegurarLeccionDesbloqueada",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:obtenerLeccionEstudiante",
+      "target": "function:api/services/leccion.service.js:toLeccionEstudiante",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:obtenerCuestionarioEstudiante",
+      "target": "function:api/services/acceso-leccion.service.js:obtenerAccesoLeccion",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:obtenerCuestionarioEstudiante",
+      "target": "function:api/services/progreso.service.js:asegurarLeccionDesbloqueada",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:obtenerCuestionarioEstudiante",
+      "target": "function:api/services/leccion.service.js:toLeccionEstudiante",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:obtenerCuestionarioEstudiante",
+      "target": "function:api/services/intento.service.js:toIntentoEstado",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:crearLeccionPropia",
+      "target": "function:api/services/curso.service.js:obtenerCursoBloqueado",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:crearLeccionPropia",
+      "target": "function:api/services/curso.service.js:asegurarPropiedadCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:crearLeccionPropia",
+      "target": "function:api/services/leccion.service.js:toLeccionDetalle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:actualizarLeccionPropia",
+      "target": "function:api/services/curso.service.js:asegurarPropiedadCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:actualizarLeccionPropia",
+      "target": "function:api/services/leccion.service.js:toLeccionDetalle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:actualizarCuestionarioPropia",
+      "target": "function:api/services/curso.service.js:asegurarPropiedadCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:actualizarCuestionarioPropia",
+      "target": "function:api/services/leccion.service.js:toLeccionDetalle",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:eliminarLeccionPropia",
+      "target": "function:api/services/curso.service.js:obtenerCursoBloqueado",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:eliminarLeccionPropia",
+      "target": "function:api/services/curso.service.js:asegurarPropiedadCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:reordenarLeccionesPropias",
+      "target": "function:api/services/curso.service.js:obtenerCursoBloqueado",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:reordenarLeccionesPropias",
+      "target": "function:api/services/curso.service.js:asegurarPropiedadCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/services/leccion.service.js:reordenarLeccionesPropias",
+      "target": "function:api/services/leccion.service.js:listarLeccionesDeCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

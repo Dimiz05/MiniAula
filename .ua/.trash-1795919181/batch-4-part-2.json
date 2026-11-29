@@ -1,0 +1,1386 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/src/components/Logo.jsx",
+      "type": "file",
+      "name": "Logo.jsx",
+      "filePath": "web/src/components/Logo.jsx",
+      "summary": "Renders the MiniAula brand link and logo with an optional instructor label.",
+      "tags": [
+        "component",
+        "navigation",
+        "branding"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/src/components/Logo.jsx:Logo",
+      "type": "function",
+      "name": "Logo",
+      "filePath": "web/src/components/Logo.jsx",
+      "lineRange": [
+        8,
+        29
+      ],
+      "summary": "Renders the MiniAula brand link and logo with an optional instructor label.",
+      "tags": [
+        "component",
+        "navigation",
+        "branding"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/src/components/RowActions.jsx",
+      "type": "file",
+      "name": "RowActions.jsx",
+      "filePath": "web/src/components/RowActions.jsx",
+      "summary": "Opens a compact contextual menu for row actions and manages dismissal and focus.",
+      "tags": [
+        "component",
+        "actions",
+        "accessibility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/src/components/RowActions.jsx:RowActions",
+      "type": "function",
+      "name": "RowActions",
+      "filePath": "web/src/components/RowActions.jsx",
+      "lineRange": [
+        4,
+        82
+      ],
+      "summary": "Opens a compact contextual menu for row actions and manages dismissal and focus.",
+      "tags": [
+        "component",
+        "actions",
+        "accessibility"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/src/components/ScrollToTop.jsx",
+      "type": "file",
+      "name": "ScrollToTop.jsx",
+      "filePath": "web/src/components/ScrollToTop.jsx",
+      "summary": "Resets scrolling on path changes without resetting position for filter-only URL changes.",
+      "tags": [
+        "component",
+        "navigation",
+        "scrolling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/src/components/ScrollToTop.jsx:resetScroll",
+      "type": "function",
+      "name": "resetScroll",
+      "filePath": "web/src/components/ScrollToTop.jsx",
+      "lineRange": [
+        9,
+        15
+      ],
+      "summary": "Immediately moves a scroll-capable window back to the top.",
+      "tags": [
+        "component",
+        "navigation",
+        "scrolling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/src/components/ScrollToTop.jsx:debeReiniciarScroll",
+      "type": "function",
+      "name": "debeReiniciarScroll",
+      "filePath": "web/src/components/ScrollToTop.jsx",
+      "lineRange": [
+        19,
+        21
+      ],
+      "summary": "Checks whether the pathname changed enough to justify resetting scroll.",
+      "tags": [
+        "component",
+        "navigation",
+        "scrolling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/src/components/ScrollToTop.jsx:ScrollToTop",
+      "type": "function",
+      "name": "ScrollToTop",
+      "filePath": "web/src/components/ScrollToTop.jsx",
+      "lineRange": [
+        23,
+        45
+      ],
+      "summary": "Resets scrolling on path changes without resetting position for filter-only URL changes.",
+      "tags": [
+        "component",
+        "navigation",
+        "scrolling"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/src/components/SiteLayout.jsx",
+      "type": "file",
+      "name": "SiteLayout.jsx",
+      "filePath": "web/src/components/SiteLayout.jsx",
+      "summary": "Provides the application shell with role-aware navigation, an outlet for route content, and the footer.",
+      "tags": [
+        "component",
+        "navigation",
+        "authentication"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/src/components/SiteLayout.jsx:SiteLayout",
+      "type": "function",
+      "name": "SiteLayout",
+      "filePath": "web/src/components/SiteLayout.jsx",
+      "lineRange": [
+        16,
+        201
+      ],
+      "summary": "Provides the application shell with role-aware navigation, an outlet for route content, and the footer.",
+      "tags": [
+        "component",
+        "navigation",
+        "authentication"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/src/components/StatCard.jsx",
+      "type": "file",
+      "name": "StatCard.jsx",
+      "filePath": "web/src/components/StatCard.jsx",
+      "summary": "Presents a metric with an icon, label, supporting detail, and visual tone.",
+      "tags": [
+        "component",
+        "metric",
+        "dashboard"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/src/components/StatCard.jsx:StatCard",
+      "type": "function",
+      "name": "StatCard",
+      "filePath": "web/src/components/StatCard.jsx",
+      "lineRange": [
+        10,
+        28
+      ],
+      "summary": "Presents a metric with an icon, label, supporting detail, and visual tone.",
+      "tags": [
+        "component",
+        "metric",
+        "dashboard"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/src/hooks/useAuth.jsx",
+      "type": "file",
+      "name": "useAuth.jsx",
+      "filePath": "web/src/hooks/useAuth.jsx",
+      "summary": "Coordinates persisted authentication, token propagation to the HTTP client, and the session context consumed by routes.",
+      "tags": [
+        "hook",
+        "context",
+        "authentication"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/src/hooks/useAuth.jsx:AuthProvider",
+      "type": "function",
+      "name": "AuthProvider",
+      "filePath": "web/src/hooks/useAuth.jsx",
+      "lineRange": [
+        27,
+        145
+      ],
+      "summary": "Restores and persists sessions and exposes registration, login, logout, and profile refresh through context.",
+      "tags": [
+        "hook",
+        "context",
+        "authentication"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/src/hooks/useAuth.jsx:useAuth",
+      "type": "function",
+      "name": "useAuth",
+      "filePath": "web/src/hooks/useAuth.jsx",
+      "lineRange": [
+        147,
+        155
+      ],
+      "summary": "Reads the current authentication context and checks that a provider exists.",
+      "tags": [
+        "hook",
+        "context",
+        "authentication"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/src/hooks/useFetch.js",
+      "type": "file",
+      "name": "useFetch.js",
+      "filePath": "web/src/hooks/useFetch.js",
+      "summary": "Runs and refreshes an asynchronous loader while tracking data, loading, and failure.",
+      "tags": [
+        "hook",
+        "requests",
+        "state"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/src/hooks/useFetch.js:useFetch",
+      "type": "function",
+      "name": "useFetch",
+      "filePath": "web/src/hooks/useFetch.js",
+      "lineRange": [
+        3,
+        53
+      ],
+      "summary": "Runs and refreshes an asynchronous loader while tracking data, loading, and failure.",
+      "tags": [
+        "hook",
+        "requests",
+        "state"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/src/main.jsx",
+      "type": "file",
+      "name": "main.jsx",
+      "filePath": "web/src/main.jsx",
+      "summary": "Mounts the React application with the browser router, authentication provider, and global stylesheet.",
+      "tags": [
+        "entry-point",
+        "react",
+        "routing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/src/pages/CatalogPage.jsx",
+      "type": "file",
+      "name": "CatalogPage.jsx",
+      "filePath": "web/src/pages/CatalogPage.jsx",
+      "summary": "Renders published courses with URL-backed filtering, server pagination, and cancellable title suggestions.",
+      "tags": [
+        "page",
+        "catalog",
+        "search",
+        "pagination"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/src/pages/CatalogPage.jsx:CatalogFilterGroup",
+      "type": "function",
+      "name": "CatalogFilterGroup",
+      "filePath": "web/src/pages/CatalogPage.jsx",
+      "lineRange": [
+        52,
+        76
+      ],
+      "summary": "Presents a labeled group of selectable catalog filter values.",
+      "tags": [
+        "page",
+        "catalog",
+        "search",
+        "pagination"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/src/pages/CatalogPage.jsx:CatalogPage",
+      "type": "function",
+      "name": "CatalogPage",
+      "filePath": "web/src/pages/CatalogPage.jsx",
+      "lineRange": [
+        78,
+        741
+      ],
+      "summary": "Renders published courses with URL-backed filtering, server pagination, and cancellable title suggestions.",
+      "tags": [
+        "page",
+        "catalog",
+        "search",
+        "pagination"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/src/pages/HomePage.jsx",
+      "type": "file",
+      "name": "HomePage.jsx",
+      "filePath": "web/src/pages/HomePage.jsx",
+      "summary": "Presents the landing page, learning workflow, and instructor invitation with session-aware main actions.",
+      "tags": [
+        "page",
+        "landing",
+        "learning"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/src/pages/HomePage.jsx:SectionHeading",
+      "type": "function",
+      "name": "SectionHeading",
+      "filePath": "web/src/pages/HomePage.jsx",
+      "lineRange": [
+        103,
+        122
+      ],
+      "summary": "Renders a landing-page section title with supporting context.",
+      "tags": [
+        "page",
+        "landing",
+        "learning"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/src/pages/HomePage.jsx:LessonRow",
+      "type": "function",
+      "name": "LessonRow",
+      "filePath": "web/src/pages/HomePage.jsx",
+      "lineRange": [
+        132,
+        174
+      ],
+      "summary": "Displays a lesson with a completed, current, or locked state.",
+      "tags": [
+        "page",
+        "landing",
+        "learning"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/src/pages/HomePage.jsx:RouteRow",
+      "type": "function",
+      "name": "RouteRow",
+      "filePath": "web/src/pages/HomePage.jsx",
+      "lineRange": [
+        176,
+        188
+      ],
+      "summary": "Represents one item in the guided learning preview.",
+      "tags": [
+        "page",
+        "landing",
+        "learning"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/src/pages/HomePage.jsx:RoutePanel",
+      "type": "function",
+      "name": "RoutePanel",
+      "filePath": "web/src/pages/HomePage.jsx",
+      "lineRange": [
+        190,
+        241
+      ],
+      "summary": "Shows the sample learning route and progress in the signed-in hero.",
+      "tags": [
+        "page",
+        "landing",
+        "learning"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/src/pages/HomePage.jsx:HeroCopy",
+      "type": "function",
+      "name": "HeroCopy",
+      "filePath": "web/src/pages/HomePage.jsx",
+      "lineRange": [
+        243,
+        299
+      ],
+      "summary": "Presents session-aware landing content and actions for visitors or learners.",
+      "tags": [
+        "page",
+        "landing",
+        "learning"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/src/pages/HomePage.jsx:HomePage",
+      "type": "function",
+      "name": "HomePage",
+      "filePath": "web/src/pages/HomePage.jsx",
+      "lineRange": [
+        301,
+        580
+      ],
+      "summary": "Presents the landing page, learning workflow, and instructor invitation with session-aware main actions.",
+      "tags": [
+        "page",
+        "landing",
+        "learning"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/src/pages/NotFoundPage.jsx",
+      "type": "file",
+      "name": "NotFoundPage.jsx",
+      "filePath": "web/src/pages/NotFoundPage.jsx",
+      "summary": "Shows a fallback page with links out of unmatched application routes.",
+      "tags": [
+        "page",
+        "routing",
+        "navigation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/src/pages/NotFoundPage.jsx:NotFoundPage",
+      "type": "function",
+      "name": "NotFoundPage",
+      "filePath": "web/src/pages/NotFoundPage.jsx",
+      "lineRange": [
+        4,
+        29
+      ],
+      "summary": "Shows a fallback page with links out of unmatched application routes.",
+      "tags": [
+        "page",
+        "routing",
+        "navigation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:web/src/pages/auth/LoginPage.jsx",
+      "type": "file",
+      "name": "LoginPage.jsx",
+      "filePath": "web/src/pages/auth/LoginPage.jsx",
+      "summary": "Validates credentials, starts an authenticated session, and routes the user to a permitted destination.",
+      "tags": [
+        "page",
+        "authentication",
+        "login"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:web/src/pages/auth/LoginPage.jsx:resolveDestination",
+      "type": "function",
+      "name": "resolveDestination",
+      "filePath": "web/src/pages/auth/LoginPage.jsx",
+      "lineRange": [
+        15,
+        26
+      ],
+      "summary": "Selects a safe post-login destination based on the current role and the original requested path.",
+      "tags": [
+        "page",
+        "authentication",
+        "login"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/src/pages/auth/LoginPage.jsx:LoginPage",
+      "type": "function",
+      "name": "LoginPage",
+      "filePath": "web/src/pages/auth/LoginPage.jsx",
+      "lineRange": [
+        28,
+        179
+      ],
+      "summary": "Validates credentials, starts an authenticated session, and routes the user to a permitted destination.",
+      "tags": [
+        "page",
+        "authentication",
+        "login"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:web/src/pages/auth/ProfilePage.jsx",
+      "type": "file",
+      "name": "ProfilePage.jsx",
+      "filePath": "web/src/pages/auth/ProfilePage.jsx",
+      "summary": "Displays and edits the signed-in user’s profile, with validation and account actions.",
+      "tags": [
+        "page",
+        "authentication",
+        "profile"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/src/pages/auth/ProfilePage.jsx:getInitials",
+      "type": "function",
+      "name": "getInitials",
+      "filePath": "web/src/pages/auth/ProfilePage.jsx",
+      "lineRange": [
+        16,
+        26
+      ],
+      "summary": "Derives a short avatar label from the name used in the account profile.",
+      "tags": [
+        "page",
+        "authentication",
+        "profile"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/src/pages/auth/ProfilePage.jsx:formatDate",
+      "type": "function",
+      "name": "formatDate",
+      "filePath": "web/src/pages/auth/ProfilePage.jsx",
+      "lineRange": [
+        28,
+        43
+      ],
+      "summary": "Formats a profile date for the local interface.",
+      "tags": [
+        "page",
+        "authentication",
+        "profile"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:web/src/pages/auth/ProfilePage.jsx:ProfilePage",
+      "type": "function",
+      "name": "ProfilePage",
+      "filePath": "web/src/pages/auth/ProfilePage.jsx",
+      "lineRange": [
+        45,
+        442
+      ],
+      "summary": "Displays and edits the signed-in user’s profile, with validation and account actions.",
+      "tags": [
+        "page",
+        "authentication",
+        "profile"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:web/src/pages/auth/RegisterPage.jsx",
+      "type": "file",
+      "name": "RegisterPage.jsx",
+      "filePath": "web/src/pages/auth/RegisterPage.jsx",
+      "summary": "Registers students and instructors, preselects the role from a supported URL parameter, and opens the corresponding panel.",
+      "tags": [
+        "page",
+        "authentication",
+        "registration"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:web/src/pages/auth/RegisterPage.jsx:RegisterPage",
+      "type": "function",
+      "name": "RegisterPage",
+      "filePath": "web/src/pages/auth/RegisterPage.jsx",
+      "lineRange": [
+        33,
+        300
+      ],
+      "summary": "Registers students and instructors, preselects the role from a supported URL parameter, and opens the corresponding panel.",
+      "tags": [
+        "page",
+        "authentication",
+        "registration"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/src/components/Logo.jsx",
+      "target": "function:web/src/components/Logo.jsx:Logo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/components/Logo.jsx",
+      "target": "function:web/src/components/Logo.jsx:Logo",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/src/components/RowActions.jsx",
+      "target": "file:web/src/components/Icon.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/components/RowActions.jsx",
+      "target": "function:web/src/components/RowActions.jsx:RowActions",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/components/RowActions.jsx",
+      "target": "function:web/src/components/RowActions.jsx:RowActions",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/src/components/ScrollToTop.jsx",
+      "target": "function:web/src/components/ScrollToTop.jsx:resetScroll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/components/ScrollToTop.jsx",
+      "target": "function:web/src/components/ScrollToTop.jsx:resetScroll",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/src/components/ScrollToTop.jsx",
+      "target": "function:web/src/components/ScrollToTop.jsx:debeReiniciarScroll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/components/ScrollToTop.jsx",
+      "target": "function:web/src/components/ScrollToTop.jsx:debeReiniciarScroll",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/src/components/ScrollToTop.jsx",
+      "target": "function:web/src/components/ScrollToTop.jsx:ScrollToTop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/components/ScrollToTop.jsx",
+      "target": "function:web/src/components/ScrollToTop.jsx:ScrollToTop",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/src/components/SiteLayout.jsx",
+      "target": "file:web/src/components/Button.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/components/SiteLayout.jsx",
+      "target": "file:web/src/components/Icon.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/components/SiteLayout.jsx",
+      "target": "file:web/src/components/Logo.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/components/SiteLayout.jsx",
+      "target": "file:web/src/hooks/useAuth.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/components/SiteLayout.jsx",
+      "target": "file:web/src/utils/initials.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/components/SiteLayout.jsx",
+      "target": "function:web/src/components/SiteLayout.jsx:SiteLayout",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/components/SiteLayout.jsx",
+      "target": "function:web/src/components/SiteLayout.jsx:SiteLayout",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/src/components/StatCard.jsx",
+      "target": "file:web/src/components/Card.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/components/StatCard.jsx",
+      "target": "file:web/src/components/Icon.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/components/StatCard.jsx",
+      "target": "function:web/src/components/StatCard.jsx:StatCard",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/components/StatCard.jsx",
+      "target": "function:web/src/components/StatCard.jsx:StatCard",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/src/hooks/useAuth.jsx",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/hooks/useAuth.jsx",
+      "target": "file:web/src/services/auth.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/hooks/useAuth.jsx",
+      "target": "file:web/src/services/session.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/hooks/useAuth.jsx",
+      "target": "function:web/src/hooks/useAuth.jsx:AuthProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/hooks/useAuth.jsx",
+      "target": "function:web/src/hooks/useAuth.jsx:AuthProvider",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/src/hooks/useAuth.jsx",
+      "target": "function:web/src/hooks/useAuth.jsx:useAuth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/hooks/useAuth.jsx",
+      "target": "function:web/src/hooks/useAuth.jsx:useAuth",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/src/hooks/useFetch.js",
+      "target": "function:web/src/hooks/useFetch.js:useFetch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/hooks/useFetch.js",
+      "target": "function:web/src/hooks/useFetch.js:useFetch",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/src/main.jsx",
+      "target": "file:web/src/hooks/useAuth.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/main.jsx",
+      "target": "file:web/src/index.css",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/main.jsx",
+      "target": "file:web/src/routes/AppRoutes.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/CatalogPage.jsx",
+      "target": "file:web/src/components/Alert.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/CatalogPage.jsx",
+      "target": "file:web/src/components/Button.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/CatalogPage.jsx",
+      "target": "file:web/src/components/CourseCover.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/CatalogPage.jsx",
+      "target": "file:web/src/components/CoursePagination.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/CatalogPage.jsx",
+      "target": "file:web/src/components/Icon.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/CatalogPage.jsx",
+      "target": "file:web/src/services/curso.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/CatalogPage.jsx",
+      "target": "file:web/src/utils/catalogParams.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/CatalogPage.jsx",
+      "target": "file:web/src/utils/coursePagination.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/CatalogPage.jsx",
+      "target": "function:web/src/pages/CatalogPage.jsx:CatalogFilterGroup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/pages/CatalogPage.jsx",
+      "target": "function:web/src/pages/CatalogPage.jsx:CatalogPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/pages/CatalogPage.jsx",
+      "target": "function:web/src/pages/CatalogPage.jsx:CatalogPage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/src/pages/HomePage.jsx",
+      "target": "file:web/src/components/Icon.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/HomePage.jsx",
+      "target": "file:web/src/hooks/useAuth.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/HomePage.jsx",
+      "target": "function:web/src/pages/HomePage.jsx:SectionHeading",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/pages/HomePage.jsx",
+      "target": "function:web/src/pages/HomePage.jsx:LessonRow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/pages/HomePage.jsx",
+      "target": "function:web/src/pages/HomePage.jsx:RouteRow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/pages/HomePage.jsx",
+      "target": "function:web/src/pages/HomePage.jsx:RoutePanel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/pages/HomePage.jsx",
+      "target": "function:web/src/pages/HomePage.jsx:HeroCopy",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/pages/HomePage.jsx",
+      "target": "function:web/src/pages/HomePage.jsx:HomePage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/pages/HomePage.jsx",
+      "target": "function:web/src/pages/HomePage.jsx:HomePage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/src/pages/NotFoundPage.jsx",
+      "target": "file:web/src/components/Icon.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/NotFoundPage.jsx",
+      "target": "function:web/src/pages/NotFoundPage.jsx:NotFoundPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/pages/NotFoundPage.jsx",
+      "target": "function:web/src/pages/NotFoundPage.jsx:NotFoundPage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/src/pages/auth/LoginPage.jsx",
+      "target": "file:web/src/components/Alert.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/LoginPage.jsx",
+      "target": "file:web/src/components/AuthShell.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/LoginPage.jsx",
+      "target": "file:web/src/components/Button.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/LoginPage.jsx",
+      "target": "file:web/src/components/FormField.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/LoginPage.jsx",
+      "target": "file:web/src/components/Logo.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/LoginPage.jsx",
+      "target": "file:web/src/hooks/useAuth.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/LoginPage.jsx",
+      "target": "file:web/src/utils/validation.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/LoginPage.jsx",
+      "target": "function:web/src/pages/auth/LoginPage.jsx:resolveDestination",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/pages/auth/LoginPage.jsx",
+      "target": "function:web/src/pages/auth/LoginPage.jsx:LoginPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/pages/auth/LoginPage.jsx",
+      "target": "function:web/src/pages/auth/LoginPage.jsx:LoginPage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/src/pages/auth/ProfilePage.jsx",
+      "target": "file:web/src/components/Alert.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/ProfilePage.jsx",
+      "target": "file:web/src/components/Button.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/ProfilePage.jsx",
+      "target": "file:web/src/components/FormField.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/ProfilePage.jsx",
+      "target": "file:web/src/components/Icon.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/ProfilePage.jsx",
+      "target": "file:web/src/hooks/useAuth.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/ProfilePage.jsx",
+      "target": "file:web/src/utils/validation.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/ProfilePage.jsx",
+      "target": "function:web/src/pages/auth/ProfilePage.jsx:getInitials",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/pages/auth/ProfilePage.jsx",
+      "target": "function:web/src/pages/auth/ProfilePage.jsx:formatDate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/pages/auth/ProfilePage.jsx",
+      "target": "function:web/src/pages/auth/ProfilePage.jsx:ProfilePage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/pages/auth/ProfilePage.jsx",
+      "target": "function:web/src/pages/auth/ProfilePage.jsx:ProfilePage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:web/src/pages/auth/RegisterPage.jsx",
+      "target": "file:web/src/components/Alert.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/RegisterPage.jsx",
+      "target": "file:web/src/components/AuthShell.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/RegisterPage.jsx",
+      "target": "file:web/src/components/Button.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/RegisterPage.jsx",
+      "target": "file:web/src/components/FormField.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/RegisterPage.jsx",
+      "target": "file:web/src/components/Icon.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/RegisterPage.jsx",
+      "target": "file:web/src/components/Logo.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/RegisterPage.jsx",
+      "target": "file:web/src/hooks/useAuth.jsx",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/RegisterPage.jsx",
+      "target": "file:web/src/utils/validation.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:web/src/pages/auth/RegisterPage.jsx",
+      "target": "function:web/src/pages/auth/RegisterPage.jsx:RegisterPage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:web/src/pages/auth/RegisterPage.jsx",
+      "target": "function:web/src/pages/auth/RegisterPage.jsx:RegisterPage",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/components/ScrollToTop.jsx:ScrollToTop",
+      "target": "function:web/src/components/ScrollToTop.jsx:debeReiniciarScroll",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/components/ScrollToTop.jsx:ScrollToTop",
+      "target": "function:web/src/components/ScrollToTop.jsx:resetScroll",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/components/SiteLayout.jsx:SiteLayout",
+      "target": "function:web/src/hooks/useAuth.jsx:useAuth",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/components/SiteLayout.jsx:SiteLayout",
+      "target": "function:web/src/utils/initials.js:getInitials",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/hooks/useAuth.jsx:AuthProvider",
+      "target": "function:web/src/services/session.js:readSession",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/hooks/useAuth.jsx:AuthProvider",
+      "target": "function:web/src/config/http.js:setAccessToken",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/hooks/useAuth.jsx:AuthProvider",
+      "target": "function:web/src/services/session.js:clearSession",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/hooks/useAuth.jsx:AuthProvider",
+      "target": "function:web/src/services/session.js:writeSession",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/hooks/useAuth.jsx:AuthProvider",
+      "target": "function:web/src/config/http.js:setUnauthorizedHandler",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/hooks/useAuth.jsx:AuthProvider",
+      "target": "function:web/src/services/auth.service.js:fetchCurrentUser",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/hooks/useAuth.jsx:AuthProvider",
+      "target": "function:web/src/services/auth.service.js:loginRequest",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/hooks/useAuth.jsx:AuthProvider",
+      "target": "function:web/src/services/auth.service.js:registerRequest",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/hooks/useAuth.jsx:AuthProvider",
+      "target": "function:web/src/services/auth.service.js:updateCurrentUser",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/pages/CatalogPage.jsx:CatalogPage",
+      "target": "function:web/src/services/curso.service.js:sugerirCursos",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/pages/CatalogPage.jsx:CatalogPage",
+      "target": "function:web/src/services/curso.service.js:listarCursos",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/pages/CatalogPage.jsx:CatalogPage",
+      "target": "function:web/src/utils/catalogParams.js:construirParamsCatalogo",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/pages/CatalogPage.jsx:CatalogPage",
+      "target": "function:web/src/utils/catalogParams.js:paginaDentroDeRango",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/pages/HomePage.jsx:HomePage",
+      "target": "function:web/src/hooks/useAuth.jsx:useAuth",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/pages/auth/LoginPage.jsx:LoginPage",
+      "target": "function:web/src/hooks/useAuth.jsx:useAuth",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/pages/auth/ProfilePage.jsx:ProfilePage",
+      "target": "function:web/src/hooks/useAuth.jsx:useAuth",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/pages/auth/ProfilePage.jsx:ProfilePage",
+      "target": "function:web/src/pages/auth/ProfilePage.jsx:getInitials",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/pages/auth/ProfilePage.jsx:ProfilePage",
+      "target": "function:web/src/pages/auth/ProfilePage.jsx:formatDate",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:web/src/pages/auth/RegisterPage.jsx:RegisterPage",
+      "target": "function:web/src/hooks/useAuth.jsx:useAuth",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

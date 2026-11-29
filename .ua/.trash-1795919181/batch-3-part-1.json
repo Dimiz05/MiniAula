@@ -1,0 +1,1388 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/src/components/CourseProgress.jsx",
+      "type": "file",
+      "name": "CourseProgress.jsx",
+      "filePath": "web/src/components/CourseProgress.jsx",
+      "summary": "Presents course completion with a normalized percentage and a progress indicator.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "react"
+      ]
+    },
+    {
+      "id": "function:web/src/components/CourseProgress.jsx:CourseProgress",
+      "type": "function",
+      "name": "CourseProgress",
+      "filePath": "web/src/components/CourseProgress.jsx",
+      "lineRange": [
+        1,
+        42
+      ],
+      "summary": "CourseProgress supports this workflow. Presents course completion with a normalized percentage and a progress indicator.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "react"
+      ]
+    },
+    {
+      "id": "file:web/src/components/LessonOutline.jsx",
+      "type": "file",
+      "name": "LessonOutline.jsx",
+      "filePath": "web/src/components/LessonOutline.jsx",
+      "summary": "Renders ordered lesson links with lesson type and pending, available, or completed states.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "shared",
+        "react"
+      ]
+    },
+    {
+      "id": "function:web/src/components/LessonOutline.jsx:LessonOutline",
+      "type": "function",
+      "name": "LessonOutline",
+      "filePath": "web/src/components/LessonOutline.jsx",
+      "lineRange": [
+        40,
+        134
+      ],
+      "summary": "LessonOutline supports this workflow. Renders ordered lesson links with lesson type and pending, available, or completed states.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "shared",
+        "react"
+      ]
+    },
+    {
+      "id": "file:web/src/components/LessonVideo.jsx",
+      "type": "file",
+      "name": "LessonVideo.jsx",
+      "filePath": "web/src/components/LessonVideo.jsx",
+      "summary": "Resolves video sources and renders a supported embedded or direct video player.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "shared",
+        "react"
+      ]
+    },
+    {
+      "id": "function:web/src/components/LessonVideo.jsx:LessonVideo",
+      "type": "function",
+      "name": "LessonVideo",
+      "filePath": "web/src/components/LessonVideo.jsx",
+      "lineRange": [
+        7,
+        55
+      ],
+      "summary": "LessonVideo supports this workflow. Resolves video sources and renders a supported embedded or direct video player.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "react"
+      ]
+    },
+    {
+      "id": "file:web/src/components/QuizAttempt.jsx",
+      "type": "file",
+      "name": "QuizAttempt.jsx",
+      "filePath": "web/src/components/QuizAttempt.jsx",
+      "summary": "Builds the student quiz UI, collects answers, and distinguishes the most recent grade from the cumulative passing result.",
+      "complexity": "complex",
+      "tags": [
+        "frontend",
+        "shared",
+        "react"
+      ]
+    },
+    {
+      "id": "function:web/src/components/QuizAttempt.jsx:MensajeError",
+      "type": "function",
+      "name": "MensajeError",
+      "filePath": "web/src/components/QuizAttempt.jsx",
+      "lineRange": [
+        23,
+        42
+      ],
+      "summary": "MensajeError supports this workflow. Builds the student quiz UI, collects answers, and distinguishes the most recent grade from the cumulative passing result.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "react"
+      ]
+    },
+    {
+      "id": "function:web/src/components/QuizAttempt.jsx:ResumenIntento",
+      "type": "function",
+      "name": "ResumenIntento",
+      "filePath": "web/src/components/QuizAttempt.jsx",
+      "lineRange": [
+        44,
+        95
+      ],
+      "summary": "ResumenIntento supports this workflow. Builds the student quiz UI, collects answers, and distinguishes the most recent grade from the cumulative passing result.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "shared",
+        "react"
+      ]
+    },
+    {
+      "id": "function:web/src/components/QuizAttempt.jsx:QuizResultado",
+      "type": "function",
+      "name": "QuizResultado",
+      "filePath": "web/src/components/QuizAttempt.jsx",
+      "lineRange": [
+        97,
+        247
+      ],
+      "summary": "Shows the latest attempt score separately from cumulative approval and best grade.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "shared",
+        "react"
+      ]
+    },
+    {
+      "id": "function:web/src/components/QuizAttempt.jsx:QuizPreguntas",
+      "type": "function",
+      "name": "QuizPreguntas",
+      "filePath": "web/src/components/QuizAttempt.jsx",
+      "lineRange": [
+        249,
+        355
+      ],
+      "summary": "QuizPreguntas supports this workflow. Builds the student quiz UI, collects answers, and distinguishes the most recent grade from the cumulative passing result.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "shared",
+        "react"
+      ]
+    },
+    {
+      "id": "function:web/src/components/QuizAttempt.jsx:QuizAttempt",
+      "type": "function",
+      "name": "QuizAttempt",
+      "filePath": "web/src/components/QuizAttempt.jsx",
+      "lineRange": [
+        357,
+        627
+      ],
+      "summary": "Owns quiz loading, answer selection, and attempt submission state.",
+      "complexity": "complex",
+      "tags": [
+        "frontend",
+        "shared",
+        "react"
+      ]
+    },
+    {
+      "id": "file:web/src/config/http.js",
+      "type": "file",
+      "name": "http.js",
+      "filePath": "web/src/config/http.js",
+      "summary": "Provides the frontend HTTP client with credential headers, cancellation, response parsing, and normalized API errors.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/config/http.js:setAccessToken",
+      "type": "function",
+      "name": "setAccessToken",
+      "filePath": "web/src/config/http.js",
+      "lineRange": [
+        17,
+        19
+      ],
+      "summary": "setAccessToken supports this workflow. Provides the frontend HTTP client with credential headers, cancellation, response parsing, and normalized API errors.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/config/http.js:setUnauthorizedHandler",
+      "type": "function",
+      "name": "setUnauthorizedHandler",
+      "filePath": "web/src/config/http.js",
+      "lineRange": [
+        21,
+        23
+      ],
+      "summary": "setUnauthorizedHandler supports this workflow. Provides the frontend HTTP client with credential headers, cancellation, response parsing, and normalized API errors.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/config/http.js:notifyUnauthorized",
+      "type": "function",
+      "name": "notifyUnauthorized",
+      "filePath": "web/src/config/http.js",
+      "lineRange": [
+        25,
+        35
+      ],
+      "summary": "notifyUnauthorized supports this workflow. Provides the frontend HTTP client with credential headers, cancellation, response parsing, and normalized API errors.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/config/http.js:readPayload",
+      "type": "function",
+      "name": "readPayload",
+      "filePath": "web/src/config/http.js",
+      "lineRange": [
+        37,
+        52
+      ],
+      "summary": "readPayload supports this workflow. Provides the frontend HTTP client with credential headers, cancellation, response parsing, and normalized API errors.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/config/http.js:apiRequest",
+      "type": "function",
+      "name": "apiRequest",
+      "filePath": "web/src/config/http.js",
+      "lineRange": [
+        54,
+        122
+      ],
+      "summary": "Sends a request to the API, optionally attaches the access token, and normalizes failed responses.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "class:web/src/config/http.js:ApiError",
+      "type": "class",
+      "name": "ApiError",
+      "filePath": "web/src/config/http.js",
+      "lineRange": [
+        4,
+        12
+      ],
+      "summary": "Carries an API error code, HTTP status, message, and optional structured validation details.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "file:web/src/pages/CourseDetailPage.jsx",
+      "type": "file",
+      "name": "CourseDetailPage.jsx",
+      "filePath": "web/src/pages/CourseDetailPage.jsx",
+      "summary": "Shows public course details, checks student enrollment, and upgrades the lesson outline to private progression states.",
+      "complexity": "complex",
+      "tags": [
+        "frontend",
+        "shared",
+        "react"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/CourseDetailPage.jsx:CourseDetailPage",
+      "type": "function",
+      "name": "CourseDetailPage",
+      "filePath": "web/src/pages/CourseDetailPage.jsx",
+      "lineRange": [
+        33,
+        437
+      ],
+      "summary": "Shows public course details, checks student enrollment, and upgrades the lesson outline to private progression states.",
+      "complexity": "complex",
+      "tags": [
+        "frontend",
+        "shared",
+        "react"
+      ]
+    },
+    {
+      "id": "file:web/src/pages/instructor/StudentsList.jsx",
+      "type": "file",
+      "name": "StudentsList.jsx",
+      "filePath": "web/src/pages/instructor/StudentsList.jsx",
+      "summary": "Shows instructors a roster for their selected course and formats enrollment dates.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "react"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/instructor/StudentsList.jsx:formatearFechaInscripcion",
+      "type": "function",
+      "name": "formatearFechaInscripcion",
+      "filePath": "web/src/pages/instructor/StudentsList.jsx",
+      "lineRange": [
+        3,
+        11
+      ],
+      "summary": "Format fecha inscripcion for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "react"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/instructor/StudentsList.jsx:StudentsList",
+      "type": "function",
+      "name": "StudentsList",
+      "filePath": "web/src/pages/instructor/StudentsList.jsx",
+      "lineRange": [
+        13,
+        43
+      ],
+      "summary": "StudentsList supports this workflow. Shows instructors a roster for their selected course and formats enrollment dates.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "react"
+      ]
+    },
+    {
+      "id": "file:web/src/pages/instructor/lessonForm.js",
+      "type": "file",
+      "name": "lessonForm.js",
+      "filePath": "web/src/pages/instructor/lessonForm.js",
+      "summary": "Validates content and quiz lesson forms and computes revised lesson order.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/instructor/lessonForm.js:esUrlValida",
+      "type": "function",
+      "name": "esUrlValida",
+      "filePath": "web/src/pages/instructor/lessonForm.js",
+      "lineRange": [
+        1,
+        8
+      ],
+      "summary": "esUrlValida supports this workflow. Validates content and quiz lesson forms and computes revised lesson order.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/instructor/lessonForm.js:validarLeccion",
+      "type": "function",
+      "name": "validarLeccion",
+      "filePath": "web/src/pages/instructor/lessonForm.js",
+      "lineRange": [
+        10,
+        33
+      ],
+      "summary": "Validate leccion for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/instructor/lessonForm.js:reordenarLista",
+      "type": "function",
+      "name": "reordenarLista",
+      "filePath": "web/src/pages/instructor/lessonForm.js",
+      "lineRange": [
+        35,
+        51
+      ],
+      "summary": "Reorder lista for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/instructor/lessonForm.js:moverLeccion",
+      "type": "function",
+      "name": "moverLeccion",
+      "filePath": "web/src/pages/instructor/lessonForm.js",
+      "lineRange": [
+        53,
+        61
+      ],
+      "summary": "Move leccion for this workflow.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "instructor",
+        "utility"
+      ]
+    },
+    {
+      "id": "file:web/src/pages/student/LessonPage.jsx",
+      "type": "file",
+      "name": "LessonPage.jsx",
+      "filePath": "web/src/pages/student/LessonPage.jsx",
+      "summary": "Loads the current lesson and enrollment outline and renders content or quiz UI subject to access results.",
+      "complexity": "complex",
+      "tags": [
+        "frontend",
+        "student",
+        "react"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/student/LessonPage.jsx:LessonPage",
+      "type": "function",
+      "name": "LessonPage",
+      "filePath": "web/src/pages/student/LessonPage.jsx",
+      "lineRange": [
+        29,
+        363
+      ],
+      "summary": "Loads the current lesson and enrollment outline and renders content or quiz UI subject to access results.",
+      "complexity": "complex",
+      "tags": [
+        "frontend",
+        "student",
+        "react"
+      ]
+    },
+    {
+      "id": "file:web/src/pages/student/dashboardStats.js",
+      "type": "file",
+      "name": "dashboardStats.js",
+      "filePath": "web/src/pages/student/dashboardStats.js",
+      "summary": "Aggregates the student’s enrolled and completed course metrics.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "student",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/pages/student/dashboardStats.js:calcularResumenAprendizaje",
+      "type": "function",
+      "name": "calcularResumenAprendizaje",
+      "filePath": "web/src/pages/student/dashboardStats.js",
+      "lineRange": [
+        13,
+        38
+      ],
+      "summary": "Calculates enrollment and completion counts from the student’s course list.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "student",
+        "utility"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/src/components/CourseProgress.jsx",
+      "target": "function:web/src/components/CourseProgress.jsx:CourseProgress",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/CourseProgress.jsx",
+      "target": "function:web/src/components/CourseProgress.jsx:CourseProgress",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/LessonOutline.jsx",
+      "target": "function:web/src/components/LessonOutline.jsx:LessonOutline",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/LessonOutline.jsx",
+      "target": "function:web/src/components/LessonOutline.jsx:LessonOutline",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/LessonOutline.jsx",
+      "target": "file:web/src/components/Icon.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/LessonOutline.jsx",
+      "target": "file:web/src/utils/lessonState.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/LessonVideo.jsx",
+      "target": "function:web/src/components/LessonVideo.jsx:LessonVideo",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/LessonVideo.jsx",
+      "target": "function:web/src/components/LessonVideo.jsx:LessonVideo",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/LessonVideo.jsx",
+      "target": "file:web/src/components/Icon.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/LessonVideo.jsx",
+      "target": "file:web/src/utils/media.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/QuizAttempt.jsx",
+      "target": "function:web/src/components/QuizAttempt.jsx:MensajeError",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/QuizAttempt.jsx",
+      "target": "function:web/src/components/QuizAttempt.jsx:ResumenIntento",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/QuizAttempt.jsx",
+      "target": "function:web/src/components/QuizAttempt.jsx:ResumenIntento",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/QuizAttempt.jsx",
+      "target": "function:web/src/components/QuizAttempt.jsx:QuizResultado",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/QuizAttempt.jsx",
+      "target": "function:web/src/components/QuizAttempt.jsx:QuizResultado",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/QuizAttempt.jsx",
+      "target": "function:web/src/components/QuizAttempt.jsx:QuizPreguntas",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/QuizAttempt.jsx",
+      "target": "function:web/src/components/QuizAttempt.jsx:QuizPreguntas",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/QuizAttempt.jsx",
+      "target": "function:web/src/components/QuizAttempt.jsx:QuizAttempt",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/QuizAttempt.jsx",
+      "target": "function:web/src/components/QuizAttempt.jsx:QuizAttempt",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/QuizAttempt.jsx",
+      "target": "file:web/src/components/Alert.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/QuizAttempt.jsx",
+      "target": "file:web/src/components/Button.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/QuizAttempt.jsx",
+      "target": "file:web/src/components/Icon.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/QuizAttempt.jsx",
+      "target": "file:web/src/services/leccion.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/QuizAttempt.jsx",
+      "target": "file:web/src/utils/lessonState.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/components/QuizAttempt.jsx",
+      "target": "file:web/src/utils/quizState.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "function:web/src/config/http.js:setAccessToken",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "function:web/src/config/http.js:setAccessToken",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "function:web/src/config/http.js:setUnauthorizedHandler",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "function:web/src/config/http.js:setUnauthorizedHandler",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "function:web/src/config/http.js:notifyUnauthorized",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "function:web/src/config/http.js:readPayload",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "function:web/src/config/http.js:apiRequest",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "class:web/src/config/http.js:ApiError",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "class:web/src/config/http.js:ApiError",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/CourseDetailPage.jsx",
+      "target": "function:web/src/pages/CourseDetailPage.jsx:CourseDetailPage",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/CourseDetailPage.jsx",
+      "target": "function:web/src/pages/CourseDetailPage.jsx:CourseDetailPage",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/CourseDetailPage.jsx",
+      "target": "file:web/src/components/Alert.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/CourseDetailPage.jsx",
+      "target": "file:web/src/components/Button.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/CourseDetailPage.jsx",
+      "target": "file:web/src/components/CourseCover.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/CourseDetailPage.jsx",
+      "target": "file:web/src/components/Icon.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/CourseDetailPage.jsx",
+      "target": "file:web/src/components/LessonOutline.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/CourseDetailPage.jsx",
+      "target": "file:web/src/hooks/useAuth.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/CourseDetailPage.jsx",
+      "target": "file:web/src/services/curso.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/CourseDetailPage.jsx",
+      "target": "file:web/src/services/inscripcion.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/CourseDetailPage.jsx",
+      "target": "file:web/src/services/leccion.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/CourseDetailPage.jsx",
+      "target": "file:web/src/utils/courseError.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/CourseDetailPage.jsx",
+      "target": "file:web/src/utils/initials.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/CourseDetailPage.jsx",
+      "target": "file:web/src/utils/lessonState.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/StudentsList.jsx",
+      "target": "function:web/src/pages/instructor/StudentsList.jsx:formatearFechaInscripcion",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/StudentsList.jsx",
+      "target": "function:web/src/pages/instructor/StudentsList.jsx:formatearFechaInscripcion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/StudentsList.jsx",
+      "target": "function:web/src/pages/instructor/StudentsList.jsx:StudentsList",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/StudentsList.jsx",
+      "target": "function:web/src/pages/instructor/StudentsList.jsx:StudentsList",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/StudentsList.jsx",
+      "target": "file:web/src/utils/initials.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/lessonForm.js",
+      "target": "function:web/src/pages/instructor/lessonForm.js:esUrlValida",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/lessonForm.js",
+      "target": "function:web/src/pages/instructor/lessonForm.js:esUrlValida",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/lessonForm.js",
+      "target": "function:web/src/pages/instructor/lessonForm.js:validarLeccion",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/lessonForm.js",
+      "target": "function:web/src/pages/instructor/lessonForm.js:validarLeccion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/lessonForm.js",
+      "target": "function:web/src/pages/instructor/lessonForm.js:reordenarLista",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/lessonForm.js",
+      "target": "function:web/src/pages/instructor/lessonForm.js:reordenarLista",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/lessonForm.js",
+      "target": "function:web/src/pages/instructor/lessonForm.js:moverLeccion",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/lessonForm.js",
+      "target": "function:web/src/pages/instructor/lessonForm.js:moverLeccion",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/LessonPage.jsx",
+      "target": "function:web/src/pages/student/LessonPage.jsx:LessonPage",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/LessonPage.jsx",
+      "target": "function:web/src/pages/student/LessonPage.jsx:LessonPage",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/LessonPage.jsx",
+      "target": "file:web/src/components/Alert.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/LessonPage.jsx",
+      "target": "file:web/src/components/Button.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/LessonPage.jsx",
+      "target": "file:web/src/components/CourseProgress.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/LessonPage.jsx",
+      "target": "file:web/src/components/Icon.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/LessonPage.jsx",
+      "target": "file:web/src/components/LessonOutline.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/LessonPage.jsx",
+      "target": "file:web/src/components/LessonVideo.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/LessonPage.jsx",
+      "target": "file:web/src/components/QuizAttempt.jsx",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/LessonPage.jsx",
+      "target": "file:web/src/services/leccion.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/LessonPage.jsx",
+      "target": "file:web/src/utils/lessonState.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/dashboardStats.js",
+      "target": "function:web/src/pages/student/dashboardStats.js:calcularResumenAprendizaje",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/dashboardStats.js",
+      "target": "function:web/src/pages/student/dashboardStats.js:calcularResumenAprendizaje",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/dashboardStats.js",
+      "target": "file:web/src/services/inscripcion.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "file:web/test/auth-api.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "file:web/test/catalog-suggestions.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "file:web/test/course-students.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/student/dashboardStats.js",
+      "target": "file:web/test/dashboard-stats.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "file:web/test/inscripciones-frontend.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "file:web/test/instructor-lessons.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/lessonForm.js",
+      "target": "file:web/test/instructor-lessons.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "file:web/test/instructor-questions.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "file:web/test/lesson-view.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "file:web/test/quiz-attempt.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/components/LessonOutline.jsx:LessonOutline",
+      "target": "function:web/src/utils/lessonState.js:normalizarEstadoLeccion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/components/LessonOutline.jsx:LessonOutline",
+      "target": "function:web/src/utils/lessonState.js:puedeAbrirLeccion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/components/LessonOutline.jsx:LessonOutline",
+      "target": "function:web/src/utils/lessonState.js:rutaLeccion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/components/LessonVideo.jsx:LessonVideo",
+      "target": "function:web/src/utils/media.js:obtenerFuenteVideo",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/components/QuizAttempt.jsx:ResumenIntento",
+      "target": "function:web/src/utils/quizState.js:totalIntentos",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/components/QuizAttempt.jsx:ResumenIntento",
+      "target": "function:web/src/utils/lessonState.js:rutaLeccion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/components/QuizAttempt.jsx:QuizResultado",
+      "target": "function:web/src/utils/quizState.js:totalIntentos",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/components/QuizAttempt.jsx:QuizResultado",
+      "target": "function:web/src/utils/lessonState.js:rutaLeccion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/components/QuizAttempt.jsx:QuizPreguntas",
+      "target": "function:web/src/utils/quizState.js:respuestaSeleccionada",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/components/QuizAttempt.jsx:QuizAttempt",
+      "target": "function:web/src/services/leccion.service.js:obtenerCuestionarioEstudiante",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/components/QuizAttempt.jsx:QuizAttempt",
+      "target": "function:web/src/utils/quizState.js:normalizarIntento",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/components/QuizAttempt.jsx:QuizAttempt",
+      "target": "function:web/src/utils/quizState.js:crearSeleccionInicial",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/components/QuizAttempt.jsx:QuizAttempt",
+      "target": "function:web/src/utils/quizState.js:respuestasPendientes",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/components/QuizAttempt.jsx:QuizAttempt",
+      "target": "function:web/src/utils/quizState.js:totalIntentos",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/components/QuizAttempt.jsx:QuizAttempt",
+      "target": "function:web/src/utils/lessonState.js:siguienteLeccionDespuesDe",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/config/http.js:apiRequest",
+      "target": "function:web/src/config/http.js:readPayload",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/config/http.js:apiRequest",
+      "target": "function:web/src/config/http.js:notifyUnauthorized",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/CourseDetailPage.jsx:CourseDetailPage",
+      "target": "function:web/src/hooks/useAuth.jsx:useAuth",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/CourseDetailPage.jsx:CourseDetailPage",
+      "target": "function:web/src/services/curso.service.js:obtenerCurso",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/CourseDetailPage.jsx:CourseDetailPage",
+      "target": "function:web/src/services/inscripcion.service.js:listarMisInscripciones",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/CourseDetailPage.jsx:CourseDetailPage",
+      "target": "function:web/src/services/inscripcion.service.js:estaInscritoEn",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/CourseDetailPage.jsx:CourseDetailPage",
+      "target": "function:web/src/services/leccion.service.js:obtenerTemarioEstudiante",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/CourseDetailPage.jsx:CourseDetailPage",
+      "target": "function:web/src/utils/lessonState.js:siguienteLeccion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/CourseDetailPage.jsx:CourseDetailPage",
+      "target": "function:web/src/utils/courseError.js:mensajeErrorCurso",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/CourseDetailPage.jsx:CourseDetailPage",
+      "target": "function:web/src/utils/initials.js:getInitials",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/instructor/StudentsList.jsx:StudentsList",
+      "target": "function:web/src/pages/instructor/StudentsList.jsx:formatearFechaInscripcion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/instructor/StudentsList.jsx:StudentsList",
+      "target": "function:web/src/utils/initials.js:getInitials",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/instructor/lessonForm.js:validarLeccion",
+      "target": "function:web/src/pages/instructor/lessonForm.js:esUrlValida",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/instructor/lessonForm.js:moverLeccion",
+      "target": "function:web/src/pages/instructor/lessonForm.js:reordenarLista",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/LessonPage.jsx:LessonPage",
+      "target": "function:web/src/services/leccion.service.js:obtenerTemarioEstudiante",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/LessonPage.jsx:LessonPage",
+      "target": "function:web/src/services/leccion.service.js:completarLeccion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/LessonPage.jsx:LessonPage",
+      "target": "function:web/src/services/leccion.service.js:obtenerLeccion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/LessonPage.jsx:LessonPage",
+      "target": "function:web/src/utils/lessonState.js:clasificarErrorLeccion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/LessonPage.jsx:LessonPage",
+      "target": "function:web/src/utils/lessonState.js:normalizarEstadoLeccion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/LessonPage.jsx:LessonPage",
+      "target": "function:web/src/utils/lessonState.js:siguienteLeccionDespuesDe",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/LessonPage.jsx:LessonPage",
+      "target": "function:web/src/utils/lessonState.js:rutaLeccion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/pages/student/dashboardStats.js:calcularResumenAprendizaje",
+      "target": "function:web/src/services/inscripcion.service.js:porcentajeAvanceInscripcion",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    }
+  ]
+}

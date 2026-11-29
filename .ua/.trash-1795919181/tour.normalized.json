@@ -1,0 +1,83 @@
+[
+  {
+    "order": 1,
+    "title": "Get oriented",
+    "description": "Start with the README to see how students and instructors use MiniAula. Instructors publish courses, and enrolled students work through ordered lessons and quizzes.",
+    "nodeIds": [
+      "document:README.md"
+    ]
+  },
+  {
+    "order": 2,
+    "title": "Enter the React application",
+    "description": "Follow the browser entry point into the routes that organize public pages, the student workspace, and the instructor workspace. Trace a lesson URL to the student route branch and compare it with the public catalog.",
+    "nodeIds": [
+      "file:web/src/main.jsx",
+      "file:web/src/routes/AppRoutes.jsx"
+    ]
+  },
+  {
+    "order": 3,
+    "title": "Follow a request into Express",
+    "description": "The browser API client turns calls from the React application into HTTP requests and attaches the access token to authenticated calls. The Express application mounts the API routers and centralizes HTTP error handling.",
+    "nodeIds": [
+      "file:web/src/config/http.js",
+      "file:api/app.js"
+    ]
+  },
+  {
+    "order": 4,
+    "title": "Check identity and resource access",
+    "description": "The authentication middleware verifies the bearer token, loads the user, and checks the role required by the route. Resource guards separately verify instructor ownership or student enrollment before the handler processes the request.",
+    "nodeIds": [
+      "file:api/middlewares/auth.js",
+      "file:api/middlewares/recurso.js"
+    ]
+  },
+  {
+    "order": 5,
+    "title": "Search published courses",
+    "description": "The catalog stores its active filters and page in the URL, and it can cancel stale title suggestions when the student types again. The course service combines those filters with the published status and performs pagination in the database.",
+    "nodeIds": [
+      "file:web/src/pages/CatalogPage.jsx",
+      "file:api/services/curso.service.js"
+    ]
+  },
+  {
+    "order": 6,
+    "title": "Complete lessons and grade quizzes",
+    "description": "The lesson router directs enrolled students to content, completion, and quiz-attempt handlers. The progress service checks the preceding lesson and updates course completion. The attempt service grades the submitted choices, enforces the attempt cap, and retains the highest score.",
+    "nodeIds": [
+      "file:api/routes/lecciones.js",
+      "file:api/services/progreso.service.js",
+      "file:api/services/intento.service.js"
+    ]
+  },
+  {
+    "order": 7,
+    "title": "From MySQL records to instructor analytics",
+    "description": "The Sequelize model registry connects instructors and courses with lessons, enrollments, and progress records in MySQL. The analytics service aggregates these records into course-level progress, retention, and quiz-performance views for the owning instructor.",
+    "nodeIds": [
+      "file:api/models/index.js",
+      "file:api/services/metrica.service.js"
+    ]
+  },
+  {
+    "order": 8,
+    "title": "Start the full stack with Docker",
+    "description": "Compose connects the web, API, and MySQL containers and uses health checks to control their startup order. The API startup script prepares the database and applies pending migrations and seeds before starting Express.",
+    "nodeIds": [
+      "service:docker-compose.yml",
+      "file:api/scripts/docker-start.js"
+    ]
+  },
+  {
+    "order": 9,
+    "title": "Verify the API contract",
+    "description": "Read the lesson-access tests for examples of the enrollment and sequential progress rules exercised from the API. Use the Postman collection to locate the matching requests and compare their documented responses with those tests.",
+    "nodeIds": [
+      "file:api/test/lecciones-acceso.test.js",
+      "config:docs/postman/MiniAula.postman_collection.json"
+    ]
+  }
+]
