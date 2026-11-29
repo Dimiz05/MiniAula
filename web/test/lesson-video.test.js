@@ -26,7 +26,8 @@ test('a direct video file plays with the native player inside the page', () => {
   assert.match(html, /controls/);
   assert.match(html, /preload="metadata"/);
   assert.match(html, /src="https:\/\/videos\.example\.com\/leccion\.mp4"/);
-  assert.match(html, /Video de la lección/);
+  assert.match(html, /aria-label="Video de la lección"/);
+  assert.doesNotMatch(html, /<h2|Reproduce el video aquí mismo/);
   assert.doesNotMatch(html, /Abrir video/);
   assert.doesNotMatch(html, /target="_blank"/);
 });

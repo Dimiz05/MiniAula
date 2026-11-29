@@ -9,7 +9,7 @@ import {
   actualizarPregunta,
   crearPregunta,
   eliminarPregunta,
-} from '../src/services/pregunta.service.js';
+} from '../src/services/PreguntaService.js';
 import {
   NOTA_MINIMA_POR_DEFECTO,
   quitarOpcion,

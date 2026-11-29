@@ -6,7 +6,7 @@ import {
   crearLeccion,
   eliminarLeccion,
   reordenarLecciones,
-} from '../src/services/leccion.service.js';
+} from '../src/services/LeccionService.js';
 import {
   esUrlValida,
   moverLeccion,

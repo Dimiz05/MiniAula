@@ -4,7 +4,7 @@ import {
   nombreSchema,
   passwordSchema,
   rolSchema,
-} from './usuario.js';
+} from './usuarioSchema.js';
 
 export const registroSchema = z
   .object({

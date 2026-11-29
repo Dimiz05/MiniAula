@@ -5,7 +5,7 @@ import app from '../app.js';
 import {
   actualizarCursoSchema,
   crearCursoSchema,
-} from '../schemas/curso.js';
+} from '../schemas/cursoSchema.js';
 import {
   asegurarPropiedadCurso,
   toInstructorCurso,

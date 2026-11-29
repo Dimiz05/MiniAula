@@ -8,7 +8,7 @@ import {
   crearLeccionSchema,
   leccionIdParamsSchema,
   reordenarLeccionesSchema,
-} from '../schemas/leccion.js';
+} from '../schemas/leccionSchema.js';
 import {
   actualizarLeccionPropia,
   crearLeccionPropia,

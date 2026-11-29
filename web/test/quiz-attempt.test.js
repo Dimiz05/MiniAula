@@ -7,7 +7,7 @@ import { API_URL, setAccessToken } from '../src/config/http.js';
 import {
   enviarIntento,
   obtenerCuestionarioEstudiante,
-} from '../src/services/leccion.service.js';
+} from '../src/services/LeccionService.js';
 import {
   aRespuestas,
   crearSeleccionInicial,

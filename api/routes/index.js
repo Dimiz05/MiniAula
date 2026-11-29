@@ -1,12 +1,12 @@
 import { Router } from 'express';
-import { getHealth } from '../controllers/health.js';
-import authRoutes from './auth.js';
-import cursoRoutes from './cursos.js';
-import inscripcionRoutes from './inscripciones.js';
-import instructorRoutes from './instructor.js';
-import leccionRoutes from './lecciones.js';
-import preguntaRoutes from './preguntas.js';
-import usuarioRoutes from './usuarios.js';
+import { getHealth } from '../controllers/health.controller.js';
+import authRoutes from './auth.routes.js';
+import cursoRoutes from './curso.routes.js';
+import inscripcionRoutes from './inscripcion.routes.js';
+import instructorRoutes from './instructor.routes.js';
+import leccionRoutes from './leccion.routes.js';
+import preguntaRoutes from './pregunta.routes.js';
+import usuarioRoutes from './usuario.routes.js';
 
 const router = Router();
 

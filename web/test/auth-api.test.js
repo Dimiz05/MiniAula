@@ -11,7 +11,7 @@ import {
   loginRequest,
   registerRequest,
   updateCurrentUser,
-} from '../src/services/auth.service.js';
+} from '../src/services/AuthService.js';
 
 const originalFetch = globalThis.fetch;
 let unauthorizedCalls = 0;

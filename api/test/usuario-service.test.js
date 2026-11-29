@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { Usuario } from '../models/usuario.js';
+import { Usuario } from '../models/usuario.model.js';
 import { registrarUsuario, iniciarSesion } from '../services/auth.service.js';
 import { actualizarPerfil, toPublicUsuario } from '../services/usuario.service.js';
 import { verifyAccessToken } from '../utils/jwt.js';

@@ -4,8 +4,8 @@ import helmet from 'helmet';
 import morgan from 'morgan';
 import { corsOrigins, env } from './config/env.js';
 import { UPLOADS_ROOT } from './config/uploads.js';
-import { errorHandler } from './middlewares/errorHandler.js';
-import { notFoundHandler } from './middlewares/notFound.js';
+import { errorHandler } from './middlewares/errorHandler.middleware.js';
+import { notFoundHandler } from './middlewares/notFound.middleware.js';
 import apiRouter from './routes/index.js';
 
 const app = express();

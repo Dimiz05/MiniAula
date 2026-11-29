@@ -12,7 +12,7 @@ import {
   listarCursosPropios,
   obtenerMetricasPanel,
   publicarCurso,
-} from '../../services/curso.service.js';
+} from '../../services/CursoService.js';
 import { paginarCursos } from '../../utils/coursePagination.js';
 import { accionesCurso, estados, niveles } from './courseForm.js';
 import { ResumenMetricas } from './InstructorMetrics.jsx';

@@ -3,9 +3,9 @@ import { once } from 'node:events';
 import { test } from 'node:test';
 import express from 'express';
 import { z } from 'zod';
-import { errorHandler } from '../middlewares/errorHandler.js';
-import { validate } from '../middlewares/validate.js';
-import { registroSchema } from '../schemas/auth.js';
+import { errorHandler } from '../middlewares/errorHandler.middleware.js';
+import { validate } from '../middlewares/validate.middleware.js';
+import { registroSchema } from '../schemas/authSchema.js';
 
 async function withServer(app, callback) {
   const server = app.listen(0, '127.0.0.1');

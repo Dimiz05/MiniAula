@@ -5,7 +5,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { createServer } from 'vite';
 import { MemoryRouter } from 'react-router';
 import { API_URL, setAccessToken } from '../src/config/http.js';
-import { obtenerMetricasPanel } from '../src/services/curso.service.js';
+import { obtenerMetricasPanel } from '../src/services/CursoService.js';
 import {
   describirDesercion,
   formatearEntero,

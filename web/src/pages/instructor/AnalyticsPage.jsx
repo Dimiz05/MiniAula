@@ -7,8 +7,8 @@ import { useFetch } from '../../hooks/useFetch.js';
 import {
   listarCursosPropios,
   obtenerAnaliticasCurso,
-} from '../../services/curso.service.js';
-import { listarEstudiantesCurso } from '../../services/inscripcion.service.js';
+} from '../../services/CursoService.js';
+import { listarEstudiantesCurso } from '../../services/InscripcionService.js';
 import {
   DesempenoCuestionario,
   DistribucionProgreso,

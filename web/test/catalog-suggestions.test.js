@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { API_URL } from '../src/config/http.js';
-import { sugerirCursos } from '../src/services/curso.service.js';
+import { sugerirCursos } from '../src/services/CursoService.js';
 
 test('catalog suggestions request published courses by title and category and forward cancellation', async (t) => {
   const controller = new AbortController();

@@ -6,7 +6,7 @@ import {
   sequelize,
 } from '../models/index.js';
 import { AppError } from '../utils/errors.js';
-import { ACCESO_CUESTIONARIO, ACCESO_LECCION, obtenerAccesoLeccion } from './acceso-leccion.service.js';
+import { ACCESO_CUESTIONARIO, ACCESO_LECCION, obtenerAccesoLeccion } from './accesoLeccion.service.js';
 import {
   asegurarPropiedadCurso,
   obtenerCursoBloqueado,

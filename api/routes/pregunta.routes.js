@@ -1,12 +1,12 @@
 import { Router } from 'express';
-import { actualizar, eliminar } from '../controllers/pregunta.js';
-import { authenticate, authorize } from '../middlewares/auth.js';
-import { exigirPreguntaPropia } from '../middlewares/recurso.js';
-import { validate } from '../middlewares/validate.js';
+import { actualizar, eliminar } from '../controllers/pregunta.controller.js';
+import { authenticate, authorize } from '../middlewares/auth.middleware.js';
+import { exigirPreguntaPropia } from '../middlewares/recurso.middleware.js';
+import { validate } from '../middlewares/validate.middleware.js';
 import {
   actualizarPreguntaSchema,
   preguntaIdParamsSchema,
-} from '../schemas/pregunta.js';
+} from '../schemas/preguntaSchema.js';
 
 const router = Router();
 

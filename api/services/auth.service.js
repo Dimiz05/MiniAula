@@ -1,4 +1,4 @@
-import { Usuario } from '../models/usuario.js';
+import { Usuario } from '../models/usuario.model.js';
 import { AppError } from '../utils/errors.js';
 import { signAccessToken } from '../utils/jwt.js';
 import { hashPassword, verifyPassword } from '../utils/password.js';

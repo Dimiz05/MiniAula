@@ -12,8 +12,8 @@ import {
   loginRequest,
   registerRequest,
   updateCurrentUser,
-} from '../services/auth.service.js';
-import { clearSession, readSession, writeSession } from '../services/session.js';
+} from '../services/AuthService.js';
+import { clearSession, readSession, writeSession } from '../services/SessionService.js';
 import {
   setAccessToken,
   setUnauthorizedHandler,

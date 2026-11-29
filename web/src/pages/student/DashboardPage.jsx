@@ -5,11 +5,11 @@ import Icon from '../../components/Icon.jsx';
 import StatCard from '../../components/StatCard.jsx';
 import { useAuth } from '../../hooks/useAuth.jsx';
 import { useFetch } from '../../hooks/useFetch.js';
-import { listarCursos } from '../../services/curso.service.js';
+import { listarCursos } from '../../services/CursoService.js';
 import {
   listarMisInscripciones,
   normalizarInscripciones,
-} from '../../services/inscripcion.service.js';
+} from '../../services/InscripcionService.js';
 import { calcularResumenAprendizaje } from './dashboardStats.js';
 import RecommendedCourses from './RecommendedCourses.jsx';
 

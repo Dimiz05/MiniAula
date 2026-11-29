@@ -1,5 +1,5 @@
 import { Curso } from '../models/index.js';
-import { obtenerAccesoLeccion } from '../services/acceso-leccion.service.js';
+import { obtenerAccesoLeccion } from '../services/accesoLeccion.service.js';
 import { asegurarPropiedadCurso } from '../services/curso.service.js';
 import { obtenerLeccionPropia, obtenerPreguntaPropia } from '../services/pregunta.service.js';
 import { validarFormatoPortada } from '../services/portada.service.js';

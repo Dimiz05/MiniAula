@@ -8,12 +8,12 @@ import CourseProgressRing from '../../components/CourseProgressRing.jsx';
 import Icon from '../../components/Icon.jsx';
 import StatCard from '../../components/StatCard.jsx';
 import { useFetch } from '../../hooks/useFetch.js';
-import { obtenerCurso } from '../../services/curso.service.js';
+import { obtenerCurso } from '../../services/CursoService.js';
 import {
   listarMisInscripciones,
   normalizarInscripciones,
   porcentajeAvanceInscripcion,
-} from '../../services/inscripcion.service.js';
+} from '../../services/InscripcionService.js';
 import { paginarCursos } from '../../utils/coursePagination.js';
 
 const niveles = {

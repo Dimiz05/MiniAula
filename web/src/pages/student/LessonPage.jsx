@@ -11,7 +11,7 @@ import {
   completarLeccion,
   obtenerLeccion,
   obtenerTemarioEstudiante,
-} from '../../services/leccion.service.js';
+} from '../../services/LeccionService.js';
 import {
   clasificarErrorLeccion,
   ESTADOS_LECCION,
@@ -303,16 +303,11 @@ export default function LessonPage() {
                 </section>
               )}
 
-              <div className="flex flex-wrap items-center justify-between gap-3">
-                <Link to={volverAlCurso} className="inline-flex">
-                  <Button variant="secondary" icon="arrow_back">
-                    Volver al curso
-                  </Button>
-                </Link>
-                <p className="text-label-sm text-on-surface-variant">
-                  El avance se valida en el servidor.
-                </p>
-              </div>
+              <Link to={volverAlCurso} className="inline-flex">
+                <Button variant="secondary" icon="arrow_back">
+                  Volver al curso
+                </Button>
+              </Link>
             </>
           )}
         </section>

@@ -1,4 +1,4 @@
-import { porcentajeAvanceInscripcion } from '../../services/inscripcion.service.js';
+import { porcentajeAvanceInscripcion } from '../../services/InscripcionService.js';
 
 function normalizarConteo(valor) {
   const numero = Number(valor);
