@@ -1,0 +1,126 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 1,
+  "filesSkipped": [
+    "web/.dockerignore"
+  ],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 1,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 1
+    }
+  },
+  "results": [
+    {
+      "path": "web/Dockerfile",
+      "language": "dockerfile",
+      "fileCategory": "infra",
+      "totalLines": 24,
+      "nonEmptyLines": 15,
+      "services": [
+        {
+          "name": "build",
+          "image": "node:24-bookworm-slim",
+          "ports": [],
+          "startLine": 1,
+          "endLine": 13
+        },
+        {
+          "name": "nginx",
+          "image": "nginx:1.27-alpine",
+          "ports": [
+            80
+          ],
+          "startLine": 14,
+          "endLine": 25
+        }
+      ],
+      "steps": [
+        {
+          "name": "FROM node:24-bookworm-slim AS build",
+          "startLine": 1,
+          "endLine": 1
+        },
+        {
+          "name": "WORKDIR /app",
+          "startLine": 3,
+          "endLine": 3
+        },
+        {
+          "name": "ARG VITE_API_URL=http://localhost:3000/api",
+          "startLine": 5,
+          "endLine": 5
+        },
+        {
+          "name": "ENV VITE_API_URL=$VITE_API_URL",
+          "startLine": 6,
+          "endLine": 6
+        },
+        {
+          "name": "COPY package.json package-lock.json ./",
+          "startLine": 8,
+          "endLine": 8
+        },
+        {
+          "name": "RUN npm ci",
+          "startLine": 9,
+          "endLine": 9
+        },
+        {
+          "name": "COPY . .",
+          "startLine": 11,
+          "endLine": 11
+        },
+        {
+          "name": "RUN npm run build",
+          "startLine": 12,
+          "endLine": 12
+        },
+        {
+          "name": "FROM nginx:1.27-alpine",
+          "startLine": 14,
+          "endLine": 14
+        },
+        {
+          "name": "COPY nginx.conf /etc/nginx/conf.d/default.conf",
+          "startLine": 16,
+          "endLine": 16
+        },
+        {
+          "name": "COPY --from=build /app/dist /usr/share/nginx/html",
+          "startLine": 17,
+          "endLine": 17
+        },
+        {
+          "name": "EXPOSE 80",
+          "startLine": 19,
+          "endLine": 19
+        },
+        {
+          "name": "HEALTHCHECK --interval=10s --timeout=3s --start-period=5s --retries=5 \\",
+          "startLine": 21,
+          "endLine": 21
+        },
+        {
+          "name": "CMD [\"nginx\", \"-g\", \"daemon off;\"]",
+          "startLine": 24,
+          "endLine": 24
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "serviceCount": 2,
+        "stepCount": 14
+      }
+    }
+  ]
+}

@@ -1,0 +1,1339 @@
+{
+  "nodes": [
+    {
+      "id": "file:api/app.js",
+      "type": "file",
+      "name": "app.js",
+      "filePath": "api/app.js",
+      "summary": "Assembles the Express API, shared middleware, static cover serving, route mounts, and terminal error handling.",
+      "tags": [
+        "api",
+        "nodejs",
+        "runtime"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/config/uploads.js",
+      "type": "file",
+      "name": "uploads.js",
+      "filePath": "api/config/uploads.js",
+      "summary": "Resolves the API upload directory, the cover-image storage location, and its public URL prefix.",
+      "tags": [
+        "api",
+        "configuration",
+        "runtime"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/controllers/curso.js",
+      "type": "file",
+      "name": "curso.js",
+      "filePath": "api/controllers/curso.js",
+      "summary": "Adapts course requests to catalog, ownership, lifecycle, and analytics service calls.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/controllers/curso.js:listar",
+      "type": "function",
+      "name": "listar",
+      "filePath": "api/controllers/curso.js",
+      "lineRange": [
+        20,
+        23
+      ],
+      "summary": "Lists published courses with catalog filters and pagination.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/curso.js:detalle",
+      "type": "function",
+      "name": "detalle",
+      "filePath": "api/controllers/curso.js",
+      "lineRange": [
+        25,
+        37
+      ],
+      "summary": "Returns public course metadata and the outline.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/curso.js:misCursos",
+      "type": "function",
+      "name": "misCursos",
+      "filePath": "api/controllers/curso.js",
+      "lineRange": [
+        39,
+        42
+      ],
+      "summary": "Lists courses owned by the authenticated instructor.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/curso.js:metricas",
+      "type": "function",
+      "name": "metricas",
+      "filePath": "api/controllers/curso.js",
+      "lineRange": [
+        44,
+        47
+      ],
+      "summary": "Returns metrics across the instructor’s own courses.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/curso.js:analiticas",
+      "type": "function",
+      "name": "analiticas",
+      "filePath": "api/controllers/curso.js",
+      "lineRange": [
+        49,
+        55
+      ],
+      "summary": "Returns analytics for a specific instructor-owned course.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/curso.js:resumen",
+      "type": "function",
+      "name": "resumen",
+      "filePath": "api/controllers/curso.js",
+      "lineRange": [
+        58,
+        64
+      ],
+      "summary": "Returns the summarized metrics for an instructor-owned course.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/curso.js:detallePropio",
+      "type": "function",
+      "name": "detallePropio",
+      "filePath": "api/controllers/curso.js",
+      "lineRange": [
+        66,
+        76
+      ],
+      "summary": "Returns an owned course with its editable lessons.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/curso.js:crear",
+      "type": "function",
+      "name": "crear",
+      "filePath": "api/controllers/curso.js",
+      "lineRange": [
+        78,
+        81
+      ],
+      "summary": "Creates the requested course.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/curso.js:actualizar",
+      "type": "function",
+      "name": "actualizar",
+      "filePath": "api/controllers/curso.js",
+      "lineRange": [
+        83,
+        90
+      ],
+      "summary": "Updates the requested course.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/curso.js:publicar",
+      "type": "function",
+      "name": "publicar",
+      "filePath": "api/controllers/curso.js",
+      "lineRange": [
+        92,
+        98
+      ],
+      "summary": "Publishes an eligible owned course.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/curso.js:archivar",
+      "type": "function",
+      "name": "archivar",
+      "filePath": "api/controllers/curso.js",
+      "lineRange": [
+        100,
+        106
+      ],
+      "summary": "Archives an owned course.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/curso.js:actualizarEstado",
+      "type": "function",
+      "name": "actualizarEstado",
+      "filePath": "api/controllers/curso.js",
+      "lineRange": [
+        109,
+        116
+      ],
+      "summary": "Dispatches the requested course publication or archive state.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/curso.js:eliminar",
+      "type": "function",
+      "name": "eliminar",
+      "filePath": "api/controllers/curso.js",
+      "lineRange": [
+        118,
+        124
+      ],
+      "summary": "Removes the requested course.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/controllers/health.js",
+      "type": "file",
+      "name": "health.js",
+      "filePath": "api/controllers/health.js",
+      "summary": "Reports a lightweight HTTP health status for deployment probes.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/health.js:getHealth",
+      "type": "function",
+      "name": "getHealth",
+      "filePath": "api/controllers/health.js",
+      "lineRange": [
+        1,
+        3
+      ],
+      "summary": "Returns the HTTP health status payload.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/controllers/inscripcion.js",
+      "type": "file",
+      "name": "inscripcion.js",
+      "filePath": "api/controllers/inscripcion.js",
+      "summary": "Adapts enrollment, roster, outline, and progress requests to the enrollment service.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/inscripcion.js:inscribir",
+      "type": "function",
+      "name": "inscribir",
+      "filePath": "api/controllers/inscripcion.js",
+      "lineRange": [
+        8,
+        14
+      ],
+      "summary": "Creates a student enrollment from validated request data.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/inscripcion.js:listarMias",
+      "type": "function",
+      "name": "listarMias",
+      "filePath": "api/controllers/inscripcion.js",
+      "lineRange": [
+        16,
+        19
+      ],
+      "summary": "Lists the authenticated student’s enrollments and completion.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/inscripcion.js:estudiantesCurso",
+      "type": "function",
+      "name": "estudiantesCurso",
+      "filePath": "api/controllers/inscripcion.js",
+      "lineRange": [
+        21,
+        27
+      ],
+      "summary": "Lists the students enrolled in an owned course.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/inscripcion.js:obtenerTemario",
+      "type": "function",
+      "name": "obtenerTemario",
+      "filePath": "api/controllers/inscripcion.js",
+      "lineRange": [
+        29,
+        35
+      ],
+      "summary": "Returns the enrolled student’s course outline.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/inscripcion.js:obtenerProgreso",
+      "type": "function",
+      "name": "obtenerProgreso",
+      "filePath": "api/controllers/inscripcion.js",
+      "lineRange": [
+        38,
+        44
+      ],
+      "summary": "Returns the enrolled student’s course progress and outline.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/controllers/intento.js",
+      "type": "file",
+      "name": "intento.js",
+      "filePath": "api/controllers/intento.js",
+      "summary": "Submits validated quiz answers to the grading service and returns the resulting attempt.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/intento.js:registrar",
+      "type": "function",
+      "name": "registrar",
+      "filePath": "api/controllers/intento.js",
+      "lineRange": [
+        3,
+        11
+      ],
+      "summary": "Grades an authenticated student quiz submission.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/controllers/leccion.js",
+      "type": "file",
+      "name": "leccion.js",
+      "filePath": "api/controllers/leccion.js",
+      "summary": "Adapts student lesson reads and instructor lesson editing to the lesson service.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/controllers/leccion.js:obtener",
+      "type": "function",
+      "name": "obtener",
+      "filePath": "api/controllers/leccion.js",
+      "lineRange": [
+        11,
+        17
+      ],
+      "summary": "Returns a student-accessible lesson.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/leccion.js:obtenerCuestionario",
+      "type": "function",
+      "name": "obtenerCuestionario",
+      "filePath": "api/controllers/leccion.js",
+      "lineRange": [
+        19,
+        25
+      ],
+      "summary": "Returns an accessible quiz and hides answer keys from the student.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/leccion.js:crear",
+      "type": "function",
+      "name": "crear",
+      "filePath": "api/controllers/leccion.js",
+      "lineRange": [
+        27,
+        34
+      ],
+      "summary": "Creates the requested lesson.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/leccion.js:actualizar",
+      "type": "function",
+      "name": "actualizar",
+      "filePath": "api/controllers/leccion.js",
+      "lineRange": [
+        36,
+        43
+      ],
+      "summary": "Updates the requested lesson.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/leccion.js:actualizarCuestionario",
+      "type": "function",
+      "name": "actualizarCuestionario",
+      "filePath": "api/controllers/leccion.js",
+      "lineRange": [
+        45,
+        52
+      ],
+      "summary": "Updates settings on an instructor-owned quiz.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/leccion.js:eliminar",
+      "type": "function",
+      "name": "eliminar",
+      "filePath": "api/controllers/leccion.js",
+      "lineRange": [
+        54,
+        60
+      ],
+      "summary": "Removes the requested lesson.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/leccion.js:reordenar",
+      "type": "function",
+      "name": "reordenar",
+      "filePath": "api/controllers/leccion.js",
+      "lineRange": [
+        62,
+        69
+      ],
+      "summary": "Persists the requested order of owned course lessons.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/controllers/portada.js",
+      "type": "file",
+      "name": "portada.js",
+      "filePath": "api/controllers/portada.js",
+      "summary": "Accepts raw cover uploads and dispatches authorized cover replacement or removal.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/portada.js:subir",
+      "type": "function",
+      "name": "subir",
+      "filePath": "api/controllers/portada.js",
+      "lineRange": [
+        6,
+        13
+      ],
+      "summary": "Stores the uploaded cover for an owned course.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/portada.js:eliminar",
+      "type": "function",
+      "name": "eliminar",
+      "filePath": "api/controllers/portada.js",
+      "lineRange": [
+        15,
+        21
+      ],
+      "summary": "Removes the requested cover image.",
+      "tags": [
+        "express",
+        "controller",
+        "api-handler",
+        "function"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/config/env.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/config/uploads.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/middlewares/errorHandler.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/middlewares/notFound.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/app.js",
+      "target": "file:api/routes/index.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "file:api/services/curso.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "file:api/services/leccion.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "file:api/services/metrica.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "file:api/utils/errors.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:listar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:listar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:detalle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:detalle",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:misCursos",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:misCursos",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:metricas",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:metricas",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:analiticas",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:analiticas",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:resumen",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:resumen",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:detallePropio",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:detallePropio",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:crear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:crear",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:actualizar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:actualizar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:publicar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:publicar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:archivar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:archivar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:actualizarEstado",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:actualizarEstado",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:eliminar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/curso.js",
+      "target": "function:api/controllers/curso.js:eliminar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/curso.js:listar",
+      "target": "function:api/services/curso.service.js:listarCursosPublicados",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/curso.js:detalle",
+      "target": "function:api/services/curso.service.js:obtenerCursoPublicado",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/curso.js:misCursos",
+      "target": "function:api/services/curso.service.js:listarCursosPropios",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/curso.js:metricas",
+      "target": "function:api/services/metrica.service.js:obtenerMetricasCursos",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/curso.js:analiticas",
+      "target": "function:api/services/metrica.service.js:obtenerAnaliticasCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/curso.js:resumen",
+      "target": "function:api/services/metrica.service.js:obtenerMetricaCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/curso.js:detallePropio",
+      "target": "function:api/services/curso.service.js:obtenerCursoPropio",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/curso.js:detallePropio",
+      "target": "function:api/services/leccion.service.js:listarLeccionesPropias",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/curso.js:crear",
+      "target": "function:api/services/curso.service.js:crearCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/curso.js:actualizar",
+      "target": "function:api/services/curso.service.js:actualizarCursoPropio",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/curso.js:publicar",
+      "target": "function:api/services/curso.service.js:publicarCursoPropio",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/curso.js:archivar",
+      "target": "function:api/services/curso.service.js:archivarCursoPropio",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/curso.js:actualizarEstado",
+      "target": "function:api/services/curso.service.js:publicarCursoPropio",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/curso.js:actualizarEstado",
+      "target": "function:api/services/curso.service.js:archivarCursoPropio",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/curso.js:eliminar",
+      "target": "function:api/services/curso.service.js:eliminarCursoPropio",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/health.js",
+      "target": "function:api/controllers/health.js:getHealth",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/health.js",
+      "target": "function:api/controllers/health.js:getHealth",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/inscripcion.js",
+      "target": "file:api/services/inscripcion.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/controllers/inscripcion.js",
+      "target": "function:api/controllers/inscripcion.js:inscribir",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/inscripcion.js",
+      "target": "function:api/controllers/inscripcion.js:inscribir",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/inscripcion.js",
+      "target": "function:api/controllers/inscripcion.js:listarMias",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/inscripcion.js",
+      "target": "function:api/controllers/inscripcion.js:listarMias",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/inscripcion.js",
+      "target": "function:api/controllers/inscripcion.js:estudiantesCurso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/inscripcion.js",
+      "target": "function:api/controllers/inscripcion.js:estudiantesCurso",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/inscripcion.js",
+      "target": "function:api/controllers/inscripcion.js:obtenerTemario",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/inscripcion.js",
+      "target": "function:api/controllers/inscripcion.js:obtenerTemario",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/inscripcion.js",
+      "target": "function:api/controllers/inscripcion.js:obtenerProgreso",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/inscripcion.js",
+      "target": "function:api/controllers/inscripcion.js:obtenerProgreso",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/inscripcion.js:inscribir",
+      "target": "function:api/services/inscripcion.service.js:inscribirEstudiante",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/inscripcion.js:listarMias",
+      "target": "function:api/services/inscripcion.service.js:listarInscripcionesEstudiante",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/inscripcion.js:estudiantesCurso",
+      "target": "function:api/services/inscripcion.service.js:listarEstudiantesCurso",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/inscripcion.js:obtenerTemario",
+      "target": "function:api/services/inscripcion.service.js:obtenerTemarioEstudiante",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/inscripcion.js:obtenerProgreso",
+      "target": "function:api/services/inscripcion.service.js:obtenerTemarioEstudiante",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/intento.js",
+      "target": "file:api/services/intento.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/controllers/intento.js",
+      "target": "function:api/controllers/intento.js:registrar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/intento.js",
+      "target": "function:api/controllers/intento.js:registrar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/intento.js:registrar",
+      "target": "function:api/services/intento.service.js:registrarIntento",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/leccion.js",
+      "target": "file:api/services/leccion.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/controllers/leccion.js",
+      "target": "function:api/controllers/leccion.js:obtener",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/leccion.js",
+      "target": "function:api/controllers/leccion.js:obtener",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/leccion.js",
+      "target": "function:api/controllers/leccion.js:obtenerCuestionario",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/leccion.js",
+      "target": "function:api/controllers/leccion.js:obtenerCuestionario",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/leccion.js",
+      "target": "function:api/controllers/leccion.js:crear",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/leccion.js",
+      "target": "function:api/controllers/leccion.js:crear",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/leccion.js",
+      "target": "function:api/controllers/leccion.js:actualizar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/leccion.js",
+      "target": "function:api/controllers/leccion.js:actualizar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/leccion.js",
+      "target": "function:api/controllers/leccion.js:actualizarCuestionario",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/leccion.js",
+      "target": "function:api/controllers/leccion.js:actualizarCuestionario",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/leccion.js",
+      "target": "function:api/controllers/leccion.js:eliminar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/leccion.js",
+      "target": "function:api/controllers/leccion.js:eliminar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/leccion.js",
+      "target": "function:api/controllers/leccion.js:reordenar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/leccion.js",
+      "target": "function:api/controllers/leccion.js:reordenar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/leccion.js:obtener",
+      "target": "function:api/services/leccion.service.js:obtenerLeccionEstudiante",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/leccion.js:obtenerCuestionario",
+      "target": "function:api/services/leccion.service.js:obtenerCuestionarioEstudiante",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/leccion.js:crear",
+      "target": "function:api/services/leccion.service.js:crearLeccionPropia",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/leccion.js:actualizar",
+      "target": "function:api/services/leccion.service.js:actualizarLeccionPropia",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/leccion.js:actualizarCuestionario",
+      "target": "function:api/services/leccion.service.js:actualizarCuestionarioPropia",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/leccion.js:eliminar",
+      "target": "function:api/services/leccion.service.js:eliminarLeccionPropia",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/leccion.js:reordenar",
+      "target": "function:api/services/leccion.service.js:reordenarLeccionesPropias",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/portada.js",
+      "target": "file:api/services/portada.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/controllers/portada.js",
+      "target": "function:api/controllers/portada.js:subir",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/portada.js",
+      "target": "function:api/controllers/portada.js:subir",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/portada.js",
+      "target": "function:api/controllers/portada.js:eliminar",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/portada.js",
+      "target": "function:api/controllers/portada.js:eliminar",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/portada.js:subir",
+      "target": "function:api/services/portada.service.js:guardarPortadaPropia",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/portada.js:eliminar",
+      "target": "function:api/services/portada.service.js:eliminarPortadaPropia",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

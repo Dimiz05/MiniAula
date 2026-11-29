@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "config:api/.env.example",
+      "type": "config",
+      "name": ".env.example",
+      "filePath": "api/.env.example",
+      "summary": "Lists sample settings for local API configuration, including database connectivity, authentication, and rate limits.",
+      "tags": [
+        "configuration",
+        "api",
+        "development"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:api/AGENTS.md",
+      "type": "document",
+      "name": "AGENTS.md",
+      "filePath": "api/AGENTS.md",
+      "summary": "Describes the API’s folder responsibilities, business rules, configuration, and verification conventions.",
+      "tags": [
+        "documentation",
+        "api",
+        "architecture"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:api/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "api/package.json",
+      "summary": "Declares core API packages and scripts for startup, tests, database migrations, and demo data.",
+      "tags": [
+        "configuration",
+        "api",
+        "development"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "config:api/.env.example",
+      "target": "file:api/config/env.js",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:api/AGENTS.md",
+      "target": "file:api/app.js",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "config:api/package.json",
+      "target": "file:api/index.js",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

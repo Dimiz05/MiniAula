@@ -1,0 +1,453 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/src/utils/catalogParams.test.js",
+      "type": "file",
+      "name": "catalogParams.test.js",
+      "filePath": "web/src/utils/catalogParams.test.js",
+      "summary": "Tests catalog parameter serialization and page bounds.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "testing",
+        "verification"
+      ]
+    },
+    {
+      "id": "file:web/src/utils/coursePagination.js",
+      "type": "file",
+      "name": "coursePagination.js",
+      "filePath": "web/src/utils/coursePagination.js",
+      "summary": "Slices course listings into pages and clamps navigation to the available range.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/coursePagination.js:paginarCursos",
+      "type": "function",
+      "name": "paginarCursos",
+      "filePath": "web/src/utils/coursePagination.js",
+      "lineRange": [
+        5,
+        15
+      ],
+      "summary": "Slices course listings into pages and clamps navigation to the available range.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "file:web/src/utils/validation.js",
+      "type": "file",
+      "name": "validation.js",
+      "filePath": "web/src/utils/validation.js",
+      "summary": "Validates profile and authentication fields and converts backend issues into field errors.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/validation.js:normalizeEmail",
+      "type": "function",
+      "name": "normalizeEmail",
+      "filePath": "web/src/utils/validation.js",
+      "lineRange": [
+        3,
+        5
+      ],
+      "summary": "normalizeEmail supports this workflow. Validates profile and authentication fields and converts backend issues into field errors.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/validation.js:validateEmail",
+      "type": "function",
+      "name": "validateEmail",
+      "filePath": "web/src/utils/validation.js",
+      "lineRange": [
+        11,
+        27
+      ],
+      "summary": "validateEmail supports this workflow. Validates profile and authentication fields and converts backend issues into field errors.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/validation.js:validatePassword",
+      "type": "function",
+      "name": "validatePassword",
+      "filePath": "web/src/utils/validation.js",
+      "lineRange": [
+        29,
+        43
+      ],
+      "summary": "validatePassword supports this workflow. Validates profile and authentication fields and converts backend issues into field errors.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/validation.js:validateName",
+      "type": "function",
+      "name": "validateName",
+      "filePath": "web/src/utils/validation.js",
+      "lineRange": [
+        45,
+        61
+      ],
+      "summary": "validateName supports this workflow. Validates profile and authentication fields and converts backend issues into field errors.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "function:web/src/utils/validation.js:toFieldErrors",
+      "type": "function",
+      "name": "toFieldErrors",
+      "filePath": "web/src/utils/validation.js",
+      "lineRange": [
+        63,
+        83
+      ],
+      "summary": "toFieldErrors supports this workflow. Validates profile and authentication fields and converts backend issues into field errors.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "shared",
+        "utility"
+      ]
+    },
+    {
+      "id": "file:web/test/course-cover-field.test.js",
+      "type": "file",
+      "name": "course-cover-field.test.js",
+      "filePath": "web/test/course-cover-field.test.js",
+      "summary": "Checks cover selection UX and image preview rendering.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "testing",
+        "verification"
+      ]
+    },
+    {
+      "id": "function:web/test/course-cover-field.test.js:render",
+      "type": "function",
+      "name": "render",
+      "filePath": "web/test/course-cover-field.test.js",
+      "lineRange": [
+        24,
+        37
+      ],
+      "summary": "render supports this workflow. Checks cover selection UX and image preview rendering.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "testing",
+        "verification"
+      ]
+    },
+    {
+      "id": "file:web/test/instructor-analytics.test.js",
+      "type": "file",
+      "name": "instructor-analytics.test.js",
+      "filePath": "web/test/instructor-analytics.test.js",
+      "summary": "Checks instructor course analytics rendering, chart summaries, and student drop-off messaging.",
+      "complexity": "complex",
+      "tags": [
+        "frontend",
+        "testing",
+        "instructor"
+      ]
+    },
+    {
+      "id": "file:web/test/instructor-courses.test.js",
+      "type": "file",
+      "name": "instructor-courses.test.js",
+      "filePath": "web/test/instructor-courses.test.js",
+      "summary": "Checks private instructor course requests, lifecycle actions, and form rules.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "testing",
+        "instructor"
+      ]
+    },
+    {
+      "id": "file:web/test/instructor-panel.test.js",
+      "type": "file",
+      "name": "instructor-panel.test.js",
+      "filePath": "web/test/instructor-panel.test.js",
+      "summary": "Checks dashboard summary presentation and instructor metrics requests.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "testing",
+        "instructor"
+      ]
+    },
+    {
+      "id": "file:web/test/ui-components.test.js",
+      "type": "file",
+      "name": "ui-components.test.js",
+      "filePath": "web/test/ui-components.test.js",
+      "summary": "Checks reusable course cards, feedback dialogs, buttons, and pagination controls.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "testing",
+        "verification"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/src/utils/catalogParams.test.js",
+      "target": "file:web/src/utils/catalogParams.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/coursePagination.js",
+      "target": "function:web/src/utils/coursePagination.js:paginarCursos",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/coursePagination.js",
+      "target": "function:web/src/utils/coursePagination.js:paginarCursos",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/coursePagination.js",
+      "target": "file:web/src/utils/catalogParams.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/validation.js",
+      "target": "function:web/src/utils/validation.js:normalizeEmail",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/validation.js",
+      "target": "function:web/src/utils/validation.js:normalizeEmail",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/validation.js",
+      "target": "function:web/src/utils/validation.js:validateEmail",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/validation.js",
+      "target": "function:web/src/utils/validation.js:validateEmail",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/validation.js",
+      "target": "function:web/src/utils/validation.js:validatePassword",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/validation.js",
+      "target": "function:web/src/utils/validation.js:validatePassword",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/validation.js",
+      "target": "function:web/src/utils/validation.js:validateName",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/validation.js",
+      "target": "function:web/src/utils/validation.js:validateName",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/validation.js",
+      "target": "function:web/src/utils/validation.js:toFieldErrors",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/validation.js",
+      "target": "function:web/src/utils/validation.js:toFieldErrors",
+      "type": "exports",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/course-cover-field.test.js",
+      "target": "function:web/test/course-cover-field.test.js:render",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/course-cover-field.test.js",
+      "target": "file:web/src/pages/instructor/courseForm.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/instructor-analytics.test.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "file:web/test/instructor-analytics.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/instructor-analytics.test.js",
+      "target": "file:web/src/pages/instructor/analytics.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/instructor-analytics.test.js",
+      "target": "file:web/src/services/curso.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/instructor-courses.test.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "file:web/test/instructor-courses.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/instructor-courses.test.js",
+      "target": "file:web/src/pages/instructor/courseForm.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/instructor-courses.test.js",
+      "target": "file:web/src/services/curso.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/instructor-panel.test.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/config/http.js",
+      "target": "file:web/test/instructor-panel.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/instructor-panel.test.js",
+      "target": "file:web/src/pages/instructor/panelMetrics.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/instructor-panel.test.js",
+      "target": "file:web/src/services/curso.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/ui-components.test.js",
+      "target": "file:web/src/utils/coursePagination.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/utils/coursePagination.js",
+      "target": "file:web/test/ui-components.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/utils/coursePagination.js:paginarCursos",
+      "target": "function:web/src/utils/catalogParams.js:paginaDentroDeRango",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    },
+    {
+      "source": "function:web/src/utils/validation.js:validateEmail",
+      "target": "function:web/src/utils/validation.js:normalizeEmail",
+      "type": "calls",
+      "weight": 0.8,
+      "direction": "forward"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "filePath": "README.md",
+    "tourOrder": 1
+  },
+  {
+    "filePath": "web/src/main.jsx",
+    "tourOrder": 2
+  },
+  {
+    "filePath": "web/src/routes/AppRoutes.jsx",
+    "tourOrder": 2
+  },
+  {
+    "filePath": "web/src/config/http.js",
+    "tourOrder": 3
+  },
+  {
+    "filePath": "api/app.js",
+    "tourOrder": 3
+  },
+  {
+    "filePath": "api/middlewares/auth.js",
+    "tourOrder": 4
+  },
+  {
+    "filePath": "api/middlewares/recurso.js",
+    "tourOrder": 4
+  },
+  {
+    "filePath": "web/src/pages/CatalogPage.jsx",
+    "tourOrder": 5
+  },
+  {
+    "filePath": "api/services/curso.service.js",
+    "tourOrder": 5
+  },
+  {
+    "filePath": "api/routes/lecciones.js",
+    "tourOrder": 6
+  },
+  {
+    "filePath": "api/services/progreso.service.js",
+    "tourOrder": 6
+  },
+  {
+    "filePath": "api/services/intento.service.js",
+    "tourOrder": 6
+  }
+]

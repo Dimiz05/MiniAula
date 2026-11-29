@@ -1,0 +1,301 @@
+{
+  "nodes": [
+    {
+      "id": "file:web/test/catalog-suggestions.test.js",
+      "type": "file",
+      "name": "catalog-suggestions.test.js",
+      "filePath": "web/test/catalog-suggestions.test.js",
+      "summary": "Checks the suggestion request query, public access, and cancellation behavior.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "testing",
+        "verification"
+      ]
+    },
+    {
+      "id": "file:web/test/course-error.test.js",
+      "type": "file",
+      "name": "course-error.test.js",
+      "filePath": "web/test/course-error.test.js",
+      "summary": "Checks display message selection for course API errors.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "testing",
+        "verification"
+      ]
+    },
+    {
+      "id": "file:web/test/course-students.test.js",
+      "type": "file",
+      "name": "course-students.test.js",
+      "filePath": "web/test/course-students.test.js",
+      "summary": "Checks instructor roster requests and roster rendering.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "testing",
+        "verification"
+      ]
+    },
+    {
+      "id": "file:web/test/dashboard-stats.test.js",
+      "type": "file",
+      "name": "dashboard-stats.test.js",
+      "filePath": "web/test/dashboard-stats.test.js",
+      "summary": "Checks student learning metrics derived from enrollment progress.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "testing",
+        "verification"
+      ]
+    },
+    {
+      "id": "file:web/test/inscripciones-frontend.test.js",
+      "type": "file",
+      "name": "inscripciones-frontend.test.js",
+      "filePath": "web/test/inscripciones-frontend.test.js",
+      "summary": "Checks enrollment requests, duplicate enrollment handling, and progress normalization.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "testing",
+        "verification"
+      ]
+    },
+    {
+      "id": "file:web/test/instructor-lessons.test.js",
+      "type": "file",
+      "name": "instructor-lessons.test.js",
+      "filePath": "web/test/instructor-lessons.test.js",
+      "summary": "Checks instructor lesson services and validation and ordering helpers.",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "testing",
+        "instructor"
+      ]
+    },
+    {
+      "id": "file:web/test/instructor-questions.test.js",
+      "type": "file",
+      "name": "instructor-questions.test.js",
+      "filePath": "web/test/instructor-questions.test.js",
+      "summary": "Checks instructor question services and quiz form validation.",
+      "complexity": "complex",
+      "tags": [
+        "frontend",
+        "testing",
+        "instructor"
+      ]
+    },
+    {
+      "id": "file:web/test/lesson-view.test.js",
+      "type": "file",
+      "name": "lesson-view.test.js",
+      "filePath": "web/test/lesson-view.test.js",
+      "summary": "Checks student lesson access presentation, navigation, and outline states.",
+      "complexity": "complex",
+      "tags": [
+        "frontend",
+        "testing",
+        "verification"
+      ]
+    },
+    {
+      "id": "function:web/test/lesson-view.test.js:createMemoryStorage",
+      "type": "function",
+      "name": "createMemoryStorage",
+      "filePath": "web/test/lesson-view.test.js",
+      "lineRange": [
+        35,
+        54
+      ],
+      "summary": "createMemoryStorage supports this workflow. Checks student lesson access presentation, navigation, and outline states.",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "testing",
+        "verification"
+      ]
+    },
+    {
+      "id": "file:web/test/quiz-attempt.test.js",
+      "type": "file",
+      "name": "quiz-attempt.test.js",
+      "filePath": "web/test/quiz-attempt.test.js",
+      "summary": "Checks quiz operation requests and feedback, including failed retries after a passing grade.",
+      "complexity": "complex",
+      "tags": [
+        "frontend",
+        "testing",
+        "verification"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:web/test/catalog-suggestions.test.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/catalog-suggestions.test.js",
+      "target": "file:web/src/services/curso.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/services/curso.service.js",
+      "target": "file:web/test/catalog-suggestions.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/course-error.test.js",
+      "target": "file:web/src/utils/courseError.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/course-students.test.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/course-students.test.js",
+      "target": "file:web/src/services/inscripcion.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/dashboard-stats.test.js",
+      "target": "file:web/src/pages/student/dashboardStats.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/inscripciones-frontend.test.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/inscripciones-frontend.test.js",
+      "target": "file:web/src/services/inscripcion.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/instructor-lessons.test.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/instructor-lessons.test.js",
+      "target": "file:web/src/pages/instructor/lessonForm.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/instructor-lessons.test.js",
+      "target": "file:web/src/services/leccion.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/instructor-questions.test.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/instructor-questions.test.js",
+      "target": "file:web/src/pages/instructor/quizForm.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/src/pages/instructor/quizForm.js",
+      "target": "file:web/test/instructor-questions.test.js",
+      "type": "tested_by",
+      "weight": 0.5,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/instructor-questions.test.js",
+      "target": "file:web/src/services/pregunta.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/lesson-view.test.js",
+      "target": "function:web/test/lesson-view.test.js:createMemoryStorage",
+      "type": "contains",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/lesson-view.test.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/lesson-view.test.js",
+      "target": "file:web/src/services/leccion.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/lesson-view.test.js",
+      "target": "file:web/src/utils/lessonState.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/quiz-attempt.test.js",
+      "target": "file:web/src/config/http.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/quiz-attempt.test.js",
+      "target": "file:web/src/services/leccion.service.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:web/test/quiz-attempt.test.js",
+      "target": "file:web/src/utils/quizState.js",
+      "type": "imports",
+      "weight": 0.7,
+      "direction": "forward"
+    }
+  ]
+}

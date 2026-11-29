@@ -1,0 +1,147 @@
+{
+  "nodes": [
+    {
+      "id": "config:.env.example",
+      "type": "config",
+      "name": ".env.example",
+      "filePath": ".env.example",
+      "summary": "Lists safe Docker Compose configuration examples for HTTP ports, browser origin, and database setup.",
+      "tags": [
+        "configuration",
+        "docker",
+        "environment"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "Explains the learning platform, Docker and local setup, demo data, application routes, APIs, and verification workflows.",
+      "tags": [
+        "documentation",
+        "setup",
+        "mini-lms"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "service:docker-compose.yml",
+      "type": "service",
+      "name": "docker-compose.yml",
+      "filePath": "docker-compose.yml",
+      "summary": "Orchestrates the API, web frontend, and MySQL containers with health dependencies, persistent volumes, and local port bindings.",
+      "tags": [
+        "docker",
+        "infrastructure",
+        "containerization"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "service:docker-compose.yml:api",
+      "type": "service",
+      "name": "api",
+      "filePath": "docker-compose.yml",
+      "summary": "Starts and probes the Express backend after MySQL becomes healthy.",
+      "tags": [
+        "docker",
+        "containerization",
+        "runtime"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:docker-compose.yml:web",
+      "type": "service",
+      "name": "web",
+      "filePath": "docker-compose.yml",
+      "summary": "Builds and serves the React application after the API becomes healthy.",
+      "tags": [
+        "docker",
+        "containerization",
+        "runtime"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:docker-compose.yml:mysql",
+      "type": "service",
+      "name": "mysql",
+      "filePath": "docker-compose.yml",
+      "summary": "Runs MySQL 8.4 with persistent data and initial credential setup.",
+      "tags": [
+        "docker",
+        "containerization",
+        "runtime"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "config:.env.example",
+      "target": "service:docker-compose.yml",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "service:docker-compose.yml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:api/routes/index.js",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:web/src/routes/AppRoutes.jsx",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "service:docker-compose.yml",
+      "target": "service:docker-compose.yml:api",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "service:docker-compose.yml:api",
+      "target": "service:api/Dockerfile",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "service:docker-compose.yml",
+      "target": "service:docker-compose.yml:web",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "service:docker-compose.yml:web",
+      "target": "service:web/Dockerfile",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "service:docker-compose.yml",
+      "target": "service:docker-compose.yml:mysql",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    }
+  ]
+}

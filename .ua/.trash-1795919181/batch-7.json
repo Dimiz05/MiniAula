@@ -1,0 +1,766 @@
+{
+  "nodes": [
+    {
+      "id": "file:api/controllers/auth.js",
+      "type": "file",
+      "name": "auth.js",
+      "filePath": "api/controllers/auth.js",
+      "summary": "Adapts validated registration and login requests to the authentication service and sends the result as JSON.",
+      "tags": [
+        "api",
+        "api-handler",
+        "accounts"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/auth.js:register",
+      "type": "function",
+      "name": "register",
+      "filePath": "api/controllers/auth.js",
+      "summary": "Passes the validated email, role, and account data to registration and returns the created account session.",
+      "tags": [
+        "api",
+        "api-handler",
+        "accounts"
+      ],
+      "lineRange": [
+        3,
+        6
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/auth.js:login",
+      "type": "function",
+      "name": "login",
+      "filePath": "api/controllers/auth.js",
+      "summary": "Passes validated credentials to the authentication service and returns the authenticated session.",
+      "tags": [
+        "api",
+        "api-handler",
+        "accounts"
+      ],
+      "lineRange": [
+        8,
+        11
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/controllers/usuarios.js",
+      "type": "file",
+      "name": "usuarios.js",
+      "filePath": "api/controllers/usuarios.js",
+      "summary": "Returns the authenticated user profile and forwards valid profile updates to the user service.",
+      "tags": [
+        "api",
+        "api-handler",
+        "accounts"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/usuarios.js:getMe",
+      "type": "function",
+      "name": "getMe",
+      "filePath": "api/controllers/usuarios.js",
+      "summary": "Returns the current user resolved by the authentication middleware.",
+      "tags": [
+        "api",
+        "api-handler",
+        "accounts"
+      ],
+      "lineRange": [
+        3,
+        5
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/controllers/usuarios.js:updateMe",
+      "type": "function",
+      "name": "updateMe",
+      "filePath": "api/controllers/usuarios.js",
+      "summary": "Applies validated changes to the authenticated user profile.",
+      "tags": [
+        "api",
+        "api-handler",
+        "accounts"
+      ],
+      "lineRange": [
+        7,
+        10
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/middlewares/errorHandler.js",
+      "type": "file",
+      "name": "errorHandler.js",
+      "filePath": "api/middlewares/errorHandler.js",
+      "summary": "Normalizes errors from Express and application services into a consistent HTTP error response.",
+      "tags": [
+        "api",
+        "middleware",
+        "error-handling"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/middlewares/errorHandler.js:normalizeError",
+      "type": "function",
+      "name": "normalizeError",
+      "filePath": "api/middlewares/errorHandler.js",
+      "summary": "Maps application and request processing failures to the public HTTP error format.",
+      "tags": [
+        "api",
+        "middleware",
+        "error-handling"
+      ],
+      "lineRange": [
+        28,
+        58
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/middlewares/errorHandler.js:errorHandler",
+      "type": "function",
+      "name": "errorHandler",
+      "filePath": "api/middlewares/errorHandler.js",
+      "summary": "Writes a normalized error response from the centralized Express error handler.",
+      "tags": [
+        "api",
+        "middleware",
+        "error-handling"
+      ],
+      "lineRange": [
+        60,
+        78
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/middlewares/rateLimit.js",
+      "type": "file",
+      "name": "rateLimit.js",
+      "filePath": "api/middlewares/rateLimit.js",
+      "summary": "Builds separate rate limiters for login and registration using configured request limits.",
+      "tags": [
+        "api",
+        "middleware",
+        "rate-limiting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/middlewares/rateLimit.js:createRateLimiter",
+      "type": "function",
+      "name": "createRateLimiter",
+      "filePath": "api/middlewares/rateLimit.js",
+      "summary": "Configures request throttling and the corresponding API rejection response.",
+      "tags": [
+        "api",
+        "middleware",
+        "rate-limiting"
+      ],
+      "lineRange": [
+        5,
+        14
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/middlewares/validate.js",
+      "type": "file",
+      "name": "validate.js",
+      "filePath": "api/middlewares/validate.js",
+      "summary": "Runs Zod request schemas, stores normalized input, and reports field validation failures.",
+      "tags": [
+        "api",
+        "middleware",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/middlewares/validate.js:validate",
+      "type": "function",
+      "name": "validate",
+      "filePath": "api/middlewares/validate.js",
+      "summary": "Creates middleware that validates and normalizes body, path, or query input.",
+      "tags": [
+        "api",
+        "middleware",
+        "validation"
+      ],
+      "lineRange": [
+        6,
+        37
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/routes/auth.js",
+      "type": "file",
+      "name": "auth.js",
+      "filePath": "api/routes/auth.js",
+      "summary": "Registers the public login and registration endpoints with rate limits and request body validation.",
+      "tags": [
+        "api",
+        "routing",
+        "http"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "endpoint:api/routes/auth.js:POST-/api/auth/register",
+      "type": "endpoint",
+      "name": "POST /api/auth/register",
+      "filePath": "api/routes/auth.js",
+      "summary": "Creates an account and issues a session for the newly registered user.",
+      "tags": [
+        "api",
+        "endpoint",
+        "accounts"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "endpoint:api/routes/auth.js:POST-/api/auth/login",
+      "type": "endpoint",
+      "name": "POST /api/auth/login",
+      "filePath": "api/routes/auth.js",
+      "summary": "Authenticates an existing user and issues an access token.",
+      "tags": [
+        "api",
+        "endpoint",
+        "accounts"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/routes/usuarios.js",
+      "type": "file",
+      "name": "usuarios.js",
+      "filePath": "api/routes/usuarios.js",
+      "summary": "Registers current-user profile reads and updates behind authentication, including update payload validation.",
+      "tags": [
+        "api",
+        "routing",
+        "http"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "endpoint:api/routes/usuarios.js:GET-/api/users/me",
+      "type": "endpoint",
+      "name": "GET /api/users/me",
+      "filePath": "api/routes/usuarios.js",
+      "summary": "Returns the authenticated user’s profile.",
+      "tags": [
+        "api",
+        "endpoint",
+        "accounts"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "endpoint:api/routes/usuarios.js:PUT-/api/users/me",
+      "type": "endpoint",
+      "name": "PUT /api/users/me",
+      "filePath": "api/routes/usuarios.js",
+      "summary": "Updates permitted profile fields for the authenticated user.",
+      "tags": [
+        "api",
+        "endpoint",
+        "accounts"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/schemas/auth.js",
+      "type": "file",
+      "name": "auth.js",
+      "filePath": "api/schemas/auth.js",
+      "summary": "Composes the registration and login payload schemas from the reusable user field validators.",
+      "tags": [
+        "api",
+        "validation",
+        "zod"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/schemas/usuario.js",
+      "type": "file",
+      "name": "usuario.js",
+      "filePath": "api/schemas/usuario.js",
+      "summary": "Defines user field requirements and the rules for editing the signed-in user profile.",
+      "tags": [
+        "api",
+        "validation",
+        "zod"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/test/validation.test.js",
+      "type": "file",
+      "name": "validation.test.js",
+      "filePath": "api/test/validation.test.js",
+      "summary": "Checks how request middleware accepts, normalizes, and rejects schema-constrained user input.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/test/validation.test.js:withServer",
+      "type": "function",
+      "name": "withServer",
+      "filePath": "api/test/validation.test.js",
+      "summary": "Starts and closes the test HTTP server around the supplied request scenario.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        10,
+        21
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/test/validation.test.js:buildApp",
+      "type": "function",
+      "name": "buildApp",
+      "filePath": "api/test/validation.test.js",
+      "summary": "Creates a small Express app for integration checks against the target middleware.",
+      "tags": [
+        "test",
+        "api",
+        "verification"
+      ],
+      "lineRange": [
+        23,
+        47
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/utils/zod.js",
+      "type": "file",
+      "name": "zod.js",
+      "filePath": "api/utils/zod.js",
+      "summary": "Converts Zod issues into the API’s public validation detail shape.",
+      "tags": [
+        "api",
+        "utility",
+        "validation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/utils/zod.js:formatZodIssues",
+      "type": "function",
+      "name": "formatZodIssues",
+      "filePath": "api/utils/zod.js",
+      "summary": "Formats Zod issues as public field and message pairs.",
+      "tags": [
+        "api",
+        "utility",
+        "validation"
+      ],
+      "lineRange": [
+        1,
+        15
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:api/controllers/auth.js",
+      "target": "file:api/services/auth.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/controllers/auth.js",
+      "target": "function:api/controllers/auth.js:register",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/auth.js",
+      "target": "function:api/controllers/auth.js:register",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/auth.js",
+      "target": "function:api/controllers/auth.js:login",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/auth.js",
+      "target": "function:api/controllers/auth.js:login",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/usuarios.js",
+      "target": "file:api/services/usuario.service.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/controllers/usuarios.js",
+      "target": "function:api/controllers/usuarios.js:getMe",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/usuarios.js",
+      "target": "function:api/controllers/usuarios.js:getMe",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/controllers/usuarios.js",
+      "target": "function:api/controllers/usuarios.js:updateMe",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/controllers/usuarios.js",
+      "target": "function:api/controllers/usuarios.js:updateMe",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/middlewares/errorHandler.js",
+      "target": "file:api/utils/errors.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/middlewares/errorHandler.js",
+      "target": "file:api/utils/zod.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/middlewares/errorHandler.js",
+      "target": "function:api/middlewares/errorHandler.js:normalizeError",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/middlewares/errorHandler.js",
+      "target": "function:api/middlewares/errorHandler.js:normalizeError",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/middlewares/errorHandler.js",
+      "target": "function:api/middlewares/errorHandler.js:errorHandler",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/middlewares/errorHandler.js",
+      "target": "function:api/middlewares/errorHandler.js:errorHandler",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/middlewares/errorHandler.js:errorHandler",
+      "target": "function:api/middlewares/errorHandler.js:normalizeError",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/middlewares/rateLimit.js",
+      "target": "file:api/config/env.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/middlewares/rateLimit.js",
+      "target": "file:api/utils/errors.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/middlewares/rateLimit.js",
+      "target": "function:api/middlewares/rateLimit.js:createRateLimiter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/middlewares/validate.js",
+      "target": "file:api/utils/errors.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/middlewares/validate.js",
+      "target": "file:api/utils/zod.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/middlewares/validate.js",
+      "target": "function:api/middlewares/validate.js:validate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/middlewares/validate.js",
+      "target": "function:api/middlewares/validate.js:validate",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/routes/auth.js",
+      "target": "file:api/controllers/auth.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/routes/auth.js",
+      "target": "file:api/middlewares/rateLimit.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/routes/auth.js",
+      "target": "file:api/middlewares/validate.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/routes/auth.js",
+      "target": "file:api/schemas/auth.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/routes/auth.js",
+      "target": "endpoint:api/routes/auth.js:POST-/api/auth/register",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "endpoint:api/routes/auth.js:POST-/api/auth/register",
+      "target": "function:api/controllers/auth.js:register",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/routes/auth.js",
+      "target": "endpoint:api/routes/auth.js:POST-/api/auth/login",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "endpoint:api/routes/auth.js:POST-/api/auth/login",
+      "target": "function:api/controllers/auth.js:login",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/routes/usuarios.js",
+      "target": "file:api/controllers/usuarios.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/routes/usuarios.js",
+      "target": "file:api/middlewares/auth.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/routes/usuarios.js",
+      "target": "file:api/middlewares/validate.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/routes/usuarios.js",
+      "target": "file:api/schemas/usuario.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/routes/usuarios.js",
+      "target": "endpoint:api/routes/usuarios.js:GET-/api/users/me",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "endpoint:api/routes/usuarios.js:GET-/api/users/me",
+      "target": "function:api/controllers/usuarios.js:getMe",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/routes/usuarios.js",
+      "target": "endpoint:api/routes/usuarios.js:PUT-/api/users/me",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "endpoint:api/routes/usuarios.js:PUT-/api/users/me",
+      "target": "function:api/controllers/usuarios.js:updateMe",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/schemas/auth.js",
+      "target": "file:api/schemas/usuario.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/test/validation.test.js",
+      "target": "file:api/middlewares/errorHandler.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/middlewares/errorHandler.js",
+      "target": "file:api/test/validation.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/test/validation.test.js",
+      "target": "file:api/middlewares/validate.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/middlewares/validate.js",
+      "target": "file:api/test/validation.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/test/validation.test.js",
+      "target": "file:api/schemas/auth.js",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/schemas/auth.js",
+      "target": "file:api/test/validation.test.js",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:api/test/validation.test.js",
+      "target": "function:api/test/validation.test.js:withServer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/test/validation.test.js",
+      "target": "function:api/test/validation.test.js:buildApp",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/utils/zod.js",
+      "target": "function:api/utils/zod.js:formatZodIssues",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/utils/zod.js",
+      "target": "function:api/utils/zod.js:formatZodIssues",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/auth.js:register",
+      "target": "function:api/services/auth.service.js:registrarUsuario",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/auth.js:login",
+      "target": "function:api/services/auth.service.js:iniciarSesion",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:api/controllers/usuarios.js:updateMe",
+      "target": "function:api/services/usuario.service.js:actualizarPerfil",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

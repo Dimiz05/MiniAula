@@ -1,0 +1,257 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 3,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 0,
+      "failed": 0,
+      "skipped": 3
+    }
+  },
+  "results": [
+    {
+      "path": ".env.example",
+      "language": "config",
+      "fileCategory": "config",
+      "totalLines": 20,
+      "nonEmptyLines": 17,
+      "definitions": [
+        {
+          "name": "MYSQL_DATABASE",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 2,
+          "endLine": 2
+        },
+        {
+          "name": "MYSQL_USER",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 3,
+          "endLine": 3
+        },
+        {
+          "name": "MYSQL_PASSWORD",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 6,
+          "endLine": 6
+        },
+        {
+          "name": "MYSQL_ROOT_PASSWORD",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 7,
+          "endLine": 7
+        },
+        {
+          "name": "API_PORT",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 10,
+          "endLine": 10
+        },
+        {
+          "name": "WEB_PORT",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 11,
+          "endLine": 11
+        },
+        {
+          "name": "JWT_SECRET",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 15,
+          "endLine": 15
+        },
+        {
+          "name": "JWT_EXPIRES_IN",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 16,
+          "endLine": 16
+        },
+        {
+          "name": "CORS_ORIGIN",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 17,
+          "endLine": 17
+        },
+        {
+          "name": "VITE_API_URL",
+          "kind": "variable",
+          "fields": [],
+          "startLine": 20,
+          "endLine": 20
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "definitionCount": 10
+      }
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 644,
+      "nonEmptyLines": 539,
+      "sections": [
+        {
+          "heading": "MiniAula",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Estructura del repositorio",
+          "level": 2,
+          "line": 33
+        },
+        {
+          "heading": "Modelo de datos",
+          "level": 2,
+          "line": 41
+        },
+        {
+          "heading": "Cómo funciona el avance del curso",
+          "level": 2,
+          "line": 57
+        },
+        {
+          "heading": "Desarrollo local de la API",
+          "level": 2,
+          "line": 79
+        },
+        {
+          "heading": "Scripts de base de datos",
+          "level": 3,
+          "line": 100
+        },
+        {
+          "heading": "Cuentas de demostración",
+          "level": 3,
+          "line": 113
+        },
+        {
+          "heading": "Formato de respuesta de la API",
+          "level": 2,
+          "line": 145
+        },
+        {
+          "heading": "API de autenticación",
+          "level": 2,
+          "line": 180
+        },
+        {
+          "heading": "API de gestión de cursos (instructor)",
+          "level": 2,
+          "line": 203
+        },
+        {
+          "heading": "Alias de compatibilidad",
+          "level": 3,
+          "line": 224
+        },
+        {
+          "heading": "API de métricas del panel (instructor)",
+          "level": 2,
+          "line": 254
+        },
+        {
+          "heading": "Analíticas detalladas por curso",
+          "level": 3,
+          "line": 322
+        },
+        {
+          "heading": "Estudiantes inscritos por curso",
+          "level": 3,
+          "line": 401
+        },
+        {
+          "heading": "API de gestión de lecciones (instructor)",
+          "level": 2,
+          "line": 412
+        },
+        {
+          "heading": "API de preguntas de cuestionario (instructor)",
+          "level": 2,
+          "line": 434
+        },
+        {
+          "heading": "API de inscripción, acceso a lecciones y progreso del estudiante",
+          "level": 2,
+          "line": 460
+        },
+        {
+          "heading": "Autenticación del frontend",
+          "level": 2,
+          "line": 488
+        },
+        {
+          "heading": "Colección de Postman",
+          "level": 2,
+          "line": 526
+        },
+        {
+          "heading": "Pila completa con Docker",
+          "level": 2,
+          "line": 560
+        },
+        {
+          "heading": "Desarrollo local del frontend",
+          "level": 3,
+          "line": 619
+        },
+        {
+          "heading": "Configuración y seguridad",
+          "level": 2,
+          "line": 632
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 22
+      }
+    },
+    {
+      "path": "docker-compose.yml",
+      "language": "yaml",
+      "fileCategory": "infra",
+      "totalLines": 96,
+      "nonEmptyLines": 93,
+      "sections": [
+        {
+          "heading": "services",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "volumes",
+          "level": 1,
+          "line": 93
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    }
+  ]
+}

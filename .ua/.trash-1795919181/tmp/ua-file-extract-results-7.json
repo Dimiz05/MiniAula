@@ -1,0 +1,709 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 11,
+  "filesSkipped": [],
+  "filesUnreadable": [],
+  "analysisOutcomes": {
+    "structure": {
+      "succeeded": 11,
+      "failed": 0
+    },
+    "callGraph": {
+      "succeeded": 11,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "results": [
+    {
+      "path": "api/controllers/auth.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 11,
+      "nonEmptyLines": 9,
+      "functions": [
+        {
+          "name": "register",
+          "startLine": 3,
+          "endLine": 6,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "login",
+          "startLine": 8,
+          "endLine": 11,
+          "params": [
+            "request",
+            "response"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "register",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "login",
+          "line": 8,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "register",
+          "callee": "registrarUsuario",
+          "lineNumber": 4
+        },
+        {
+          "caller": "register",
+          "callee": "response.status(201).json",
+          "lineNumber": 5
+        },
+        {
+          "caller": "register",
+          "callee": "response.status",
+          "lineNumber": 5
+        },
+        {
+          "caller": "login",
+          "callee": "iniciarSesion",
+          "lineNumber": 9
+        },
+        {
+          "caller": "login",
+          "callee": "response.status(200).json",
+          "lineNumber": 10
+        },
+        {
+          "caller": "login",
+          "callee": "response.status",
+          "lineNumber": 10
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/controllers/usuarios.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 10,
+      "nonEmptyLines": 8,
+      "functions": [
+        {
+          "name": "getMe",
+          "startLine": 3,
+          "endLine": 5,
+          "params": [
+            "request",
+            "response"
+          ]
+        },
+        {
+          "name": "updateMe",
+          "startLine": 7,
+          "endLine": 10,
+          "params": [
+            "request",
+            "response"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "getMe",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "updateMe",
+          "line": 7,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "getMe",
+          "callee": "response.status(200).json",
+          "lineNumber": 4
+        },
+        {
+          "caller": "getMe",
+          "callee": "response.status",
+          "lineNumber": 4
+        },
+        {
+          "caller": "getMe",
+          "callee": "toPublicUsuario",
+          "lineNumber": 4
+        },
+        {
+          "caller": "updateMe",
+          "callee": "actualizarPerfil",
+          "lineNumber": 8
+        },
+        {
+          "caller": "updateMe",
+          "callee": "response.status(200).json",
+          "lineNumber": 9
+        },
+        {
+          "caller": "updateMe",
+          "callee": "response.status",
+          "lineNumber": 9
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/middlewares/errorHandler.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 78,
+      "nonEmptyLines": 62,
+      "functions": [
+        {
+          "name": "normalizeSequelizeValidationError",
+          "startLine": 10,
+          "endLine": 17,
+          "params": [
+            "error"
+          ]
+        },
+        {
+          "name": "normalizeUniqueConstraintError",
+          "startLine": 19,
+          "endLine": 26,
+          "params": [
+            "error"
+          ]
+        },
+        {
+          "name": "normalizeError",
+          "startLine": 28,
+          "endLine": 58,
+          "params": [
+            "error"
+          ]
+        },
+        {
+          "name": "errorHandler",
+          "startLine": 60,
+          "endLine": 78,
+          "params": [
+            "error",
+            "request",
+            "response",
+            "_next"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "normalizeError",
+          "line": 28,
+          "isDefault": false
+        },
+        {
+          "name": "errorHandler",
+          "line": 60,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "normalizeSequelizeValidationError",
+          "callee": "(error.errors ?? []).map",
+          "lineNumber": 11
+        },
+        {
+          "caller": "normalizeUniqueConstraintError",
+          "callee": "Object.keys(error.fields ?? {}).map",
+          "lineNumber": 20
+        },
+        {
+          "caller": "normalizeUniqueConstraintError",
+          "callee": "Object.keys",
+          "lineNumber": 20
+        },
+        {
+          "caller": "normalizeError",
+          "callee": "formatZodIssues",
+          "lineNumber": 34
+        },
+        {
+          "caller": "normalizeError",
+          "callee": "normalizeUniqueConstraintError",
+          "lineNumber": 38
+        },
+        {
+          "caller": "normalizeError",
+          "callee": "normalizeSequelizeValidationError",
+          "lineNumber": 42
+        },
+        {
+          "caller": "errorHandler",
+          "callee": "normalizeError",
+          "lineNumber": 65
+        },
+        {
+          "caller": "errorHandler",
+          "callee": "console.error",
+          "lineNumber": 68
+        },
+        {
+          "caller": "errorHandler",
+          "callee": "response.status(normalized.statusCode).json",
+          "lineNumber": 71
+        },
+        {
+          "caller": "errorHandler",
+          "callee": "response.status",
+          "lineNumber": 71
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 2,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/middlewares/rateLimit.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 28,
+      "nonEmptyLines": 25,
+      "functions": [
+        {
+          "name": "createRateLimiter",
+          "startLine": 5,
+          "endLine": 14,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "loginRateLimiter",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "registerRateLimiter",
+          "line": 23,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "createRateLimiter",
+          "callee": "rateLimit",
+          "lineNumber": 6
+        },
+        {
+          "caller": "createRateLimiter",
+          "callee": "next",
+          "lineNumber": 12
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/middlewares/validate.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 37,
+      "nonEmptyLines": 31,
+      "functions": [
+        {
+          "name": "validate",
+          "startLine": 6,
+          "endLine": 37,
+          "params": [
+            "schemas"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "validate",
+          "line": 6,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "validate",
+          "callee": "schema.safeParse",
+          "lineNumber": 17
+        },
+        {
+          "caller": "validate",
+          "callee": "details.push",
+          "lineNumber": 21
+        },
+        {
+          "caller": "validate",
+          "callee": "formatZodIssues",
+          "lineNumber": 21
+        },
+        {
+          "caller": "validate",
+          "callee": "next",
+          "lineNumber": 26
+        },
+        {
+          "caller": "validate",
+          "callee": "next",
+          "lineNumber": 35
+        }
+      ],
+      "metrics": {
+        "importCount": 2,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/routes/auth.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 12,
+      "nonEmptyLines": 9,
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/routes/usuarios.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 12,
+      "nonEmptyLines": 9,
+      "metrics": {
+        "importCount": 4,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/schemas/auth.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 23,
+      "nonEmptyLines": 21,
+      "exports": [
+        {
+          "name": "registroSchema",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "loginSchema",
+          "line": 18,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 2,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/schemas/usuario.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 40,
+      "nonEmptyLines": 35,
+      "exports": [
+        {
+          "name": "nombreSchema",
+          "line": 3,
+          "isDefault": false
+        },
+        {
+          "name": "emailSchema",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "passwordSchema",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "rolSchema",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "actualizarPerfilSchema",
+          "line": 30,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/test/validation.test.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 134,
+      "nonEmptyLines": 119,
+      "functions": [
+        {
+          "name": "withServer",
+          "startLine": 10,
+          "endLine": 21,
+          "params": [
+            "app",
+            "callback"
+          ]
+        },
+        {
+          "name": "buildApp",
+          "startLine": 23,
+          "endLine": 47,
+          "params": []
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "withServer",
+          "callee": "app.listen",
+          "lineNumber": 11
+        },
+        {
+          "caller": "withServer",
+          "callee": "once",
+          "lineNumber": 12
+        },
+        {
+          "caller": "withServer",
+          "callee": "callback",
+          "lineNumber": 15
+        },
+        {
+          "caller": "withServer",
+          "callee": "server.address",
+          "lineNumber": 15
+        },
+        {
+          "caller": "withServer",
+          "callee": "server.close",
+          "lineNumber": 18
+        },
+        {
+          "caller": "withServer",
+          "callee": "reject",
+          "lineNumber": 18
+        },
+        {
+          "caller": "withServer",
+          "callee": "resolve",
+          "lineNumber": 18
+        },
+        {
+          "caller": "buildApp",
+          "callee": "express",
+          "lineNumber": 24
+        },
+        {
+          "caller": "buildApp",
+          "callee": "app.use",
+          "lineNumber": 25
+        },
+        {
+          "caller": "buildApp",
+          "callee": "express.json",
+          "lineNumber": 25
+        },
+        {
+          "caller": "buildApp",
+          "callee": "app.post",
+          "lineNumber": 27
+        },
+        {
+          "caller": "buildApp",
+          "callee": "validate",
+          "lineNumber": 27
+        },
+        {
+          "caller": "buildApp",
+          "callee": "response.json",
+          "lineNumber": 28
+        },
+        {
+          "caller": "buildApp",
+          "callee": "app.get",
+          "lineNumber": 31
+        },
+        {
+          "caller": "buildApp",
+          "callee": "validate",
+          "lineNumber": 33
+        },
+        {
+          "caller": "buildApp",
+          "callee": "z.object",
+          "lineNumber": 34
+        },
+        {
+          "caller": "buildApp",
+          "callee": "z.coerce.number().int().positive",
+          "lineNumber": 34
+        },
+        {
+          "caller": "buildApp",
+          "callee": "z.coerce.number().int",
+          "lineNumber": 34
+        },
+        {
+          "caller": "buildApp",
+          "callee": "z.coerce.number",
+          "lineNumber": 34
+        },
+        {
+          "caller": "buildApp",
+          "callee": "z.object",
+          "lineNumber": 35
+        },
+        {
+          "caller": "buildApp",
+          "callee": "z.coerce.number().int().min(1).default",
+          "lineNumber": 36
+        },
+        {
+          "caller": "buildApp",
+          "callee": "z.coerce.number().int().min",
+          "lineNumber": 36
+        },
+        {
+          "caller": "buildApp",
+          "callee": "z.coerce.number().int",
+          "lineNumber": 36
+        },
+        {
+          "caller": "buildApp",
+          "callee": "z.coerce.number",
+          "lineNumber": 36
+        },
+        {
+          "caller": "buildApp",
+          "callee": "z.string().trim().max(20).optional",
+          "lineNumber": 37
+        },
+        {
+          "caller": "buildApp",
+          "callee": "z.string().trim().max",
+          "lineNumber": 37
+        },
+        {
+          "caller": "buildApp",
+          "callee": "z.string().trim",
+          "lineNumber": 37
+        },
+        {
+          "caller": "buildApp",
+          "callee": "z.string",
+          "lineNumber": 37
+        },
+        {
+          "caller": "buildApp",
+          "callee": "response.json",
+          "lineNumber": 41
+        },
+        {
+          "caller": "buildApp",
+          "callee": "app.use",
+          "lineNumber": 45
+        }
+      ],
+      "metrics": {
+        "importCount": 3,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "api/utils/zod.js",
+      "language": "javascript",
+      "fileCategory": "code",
+      "totalLines": 15,
+      "nonEmptyLines": 14,
+      "functions": [
+        {
+          "name": "formatZodIssues",
+          "startLine": 1,
+          "endLine": 15,
+          "params": [
+            "error"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "formatZodIssues",
+          "line": 1,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "formatZodIssues",
+          "callee": "error.issues.flatMap",
+          "lineNumber": 2
+        },
+        {
+          "caller": "formatZodIssues",
+          "callee": "issue.keys.map",
+          "lineNumber": 4
+        },
+        {
+          "caller": "formatZodIssues",
+          "callee": "issue.path.join",
+          "lineNumber": 11
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 1,
+        "classCount": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,920 @@
+{
+  "nodes": [
+    {
+      "id": "config:.atl/.skill-registry.cache.json",
+      "type": "config",
+      "name": ".skill-registry.cache.json",
+      "filePath": ".atl/.skill-registry.cache.json",
+      "summary": "Stores a cached revision for the project’s local skill registry.",
+      "tags": [
+        "configuration",
+        "tooling",
+        "registry"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.atl/skill-registry.md",
+      "type": "document",
+      "name": "skill-registry.md",
+      "filePath": ".atl/skill-registry.md",
+      "summary": "Lists local tooling skills and their available workflow entry points.",
+      "tags": [
+        "documentation",
+        "tooling",
+        "registry"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/config/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "api/config/.gitkeep",
+      "summary": "Preserves the config directory in version control.",
+      "tags": [
+        "repository",
+        "placeholder",
+        "structure"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/controllers/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "api/controllers/.gitkeep",
+      "summary": "Preserves the controllers directory in version control.",
+      "tags": [
+        "repository",
+        "placeholder",
+        "structure"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/middlewares/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "api/middlewares/.gitkeep",
+      "summary": "Preserves the middlewares directory in version control.",
+      "tags": [
+        "repository",
+        "placeholder",
+        "structure"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/migrations/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "api/migrations/.gitkeep",
+      "summary": "Preserves the migrations directory in version control.",
+      "tags": [
+        "repository",
+        "placeholder",
+        "structure"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/migrations/20261118000000-create-usuarios.js",
+      "type": "file",
+      "name": "20261118000000-create-usuarios.js",
+      "filePath": "api/migrations/20261118000000-create-usuarios.js",
+      "summary": "Creates user accounts with unique email addresses, password hashes, and a student or instructor role.",
+      "tags": [
+        "database",
+        "migration",
+        "authentication"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/migrations/20261118000000-create-usuarios.js:up",
+      "type": "function",
+      "name": "up",
+      "filePath": "api/migrations/20261118000000-create-usuarios.js",
+      "lineRange": [
+        3,
+        40
+      ],
+      "summary": "Creates user accounts with unique email addresses, password hashes, and a student or instructor role.",
+      "tags": [
+        "database",
+        "migration",
+        "authentication"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/migrations/20261118000000-create-usuarios.js:down",
+      "type": "function",
+      "name": "down",
+      "filePath": "api/migrations/20261118000000-create-usuarios.js",
+      "lineRange": [
+        42,
+        44
+      ],
+      "summary": "Reverses the schema changes for this migration.",
+      "tags": [
+        "database",
+        "migration",
+        "authentication"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "table:api/migrations/20261118000000-create-usuarios.js:usuarios",
+      "type": "table",
+      "name": "usuarios",
+      "filePath": "api/migrations/20261118000000-create-usuarios.js",
+      "summary": "Creates user accounts with unique email addresses, password hashes, and a student or instructor role.",
+      "tags": [
+        "database",
+        "migration",
+        "authentication"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/migrations/20261118000200-create-cursos.js",
+      "type": "file",
+      "name": "20261118000200-create-cursos.js",
+      "filePath": "api/migrations/20261118000200-create-cursos.js",
+      "summary": "Creates the course catalog table with an instructor relationship and publication status.",
+      "tags": [
+        "database",
+        "migration",
+        "courses"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/migrations/20261118000200-create-cursos.js:up",
+      "type": "function",
+      "name": "up",
+      "filePath": "api/migrations/20261118000200-create-cursos.js",
+      "lineRange": [
+        3,
+        50
+      ],
+      "summary": "Creates the course catalog table with an instructor relationship and publication status.",
+      "tags": [
+        "database",
+        "migration",
+        "courses"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/migrations/20261118000200-create-cursos.js:down",
+      "type": "function",
+      "name": "down",
+      "filePath": "api/migrations/20261118000200-create-cursos.js",
+      "lineRange": [
+        52,
+        54
+      ],
+      "summary": "Reverses the schema changes for this migration.",
+      "tags": [
+        "database",
+        "migration",
+        "courses"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "table:api/migrations/20261118000200-create-cursos.js:cursos",
+      "type": "table",
+      "name": "cursos",
+      "filePath": "api/migrations/20261118000200-create-cursos.js",
+      "summary": "Creates the course catalog table with an instructor relationship and publication status.",
+      "tags": [
+        "database",
+        "migration",
+        "courses"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/migrations/20261118000300-create-lecciones.js",
+      "type": "file",
+      "name": "20261118000300-create-lecciones.js",
+      "filePath": "api/migrations/20261118000300-create-lecciones.js",
+      "summary": "Creates ordered course lessons with content and video fields or a quiz pass mark.",
+      "tags": [
+        "database",
+        "migration",
+        "lessons"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/migrations/20261118000300-create-lecciones.js:up",
+      "type": "function",
+      "name": "up",
+      "filePath": "api/migrations/20261118000300-create-lecciones.js",
+      "lineRange": [
+        3,
+        48
+      ],
+      "summary": "Creates ordered course lessons with content and video fields or a quiz pass mark.",
+      "tags": [
+        "database",
+        "migration",
+        "lessons"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/migrations/20261118000300-create-lecciones.js:down",
+      "type": "function",
+      "name": "down",
+      "filePath": "api/migrations/20261118000300-create-lecciones.js",
+      "lineRange": [
+        50,
+        52
+      ],
+      "summary": "Reverses the schema changes for this migration.",
+      "tags": [
+        "database",
+        "migration",
+        "lessons"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "table:api/migrations/20261118000300-create-lecciones.js:lecciones",
+      "type": "table",
+      "name": "lecciones",
+      "filePath": "api/migrations/20261118000300-create-lecciones.js",
+      "summary": "Creates ordered course lessons with content and video fields or a quiz pass mark.",
+      "tags": [
+        "database",
+        "migration",
+        "lessons"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/migrations/20261118000400-create-preguntas.js",
+      "type": "file",
+      "name": "20261118000400-create-preguntas.js",
+      "filePath": "api/migrations/20261118000400-create-preguntas.js",
+      "summary": "Creates multiple-choice questions with stored options and correct-option indexes linked to lessons.",
+      "tags": [
+        "database",
+        "migration",
+        "quizzes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/migrations/20261118000400-create-preguntas.js:up",
+      "type": "function",
+      "name": "up",
+      "filePath": "api/migrations/20261118000400-create-preguntas.js",
+      "lineRange": [
+        3,
+        33
+      ],
+      "summary": "Creates multiple-choice questions with stored options and correct-option indexes linked to lessons.",
+      "tags": [
+        "database",
+        "migration",
+        "quizzes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/migrations/20261118000400-create-preguntas.js:down",
+      "type": "function",
+      "name": "down",
+      "filePath": "api/migrations/20261118000400-create-preguntas.js",
+      "lineRange": [
+        35,
+        37
+      ],
+      "summary": "Reverses the schema changes for this migration.",
+      "tags": [
+        "database",
+        "migration",
+        "quizzes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "table:api/migrations/20261118000400-create-preguntas.js:preguntas",
+      "type": "table",
+      "name": "preguntas",
+      "filePath": "api/migrations/20261118000400-create-preguntas.js",
+      "summary": "Creates multiple-choice questions with stored options and correct-option indexes linked to lessons.",
+      "tags": [
+        "database",
+        "migration",
+        "quizzes"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/migrations/20261118000500-create-inscripciones.js",
+      "type": "file",
+      "name": "20261118000500-create-inscripciones.js",
+      "filePath": "api/migrations/20261118000500-create-inscripciones.js",
+      "summary": "Creates student-course enrollments with a uniqueness constraint for each student and course pair.",
+      "tags": [
+        "database",
+        "migration",
+        "enrollment"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/migrations/20261118000500-create-inscripciones.js:up",
+      "type": "function",
+      "name": "up",
+      "filePath": "api/migrations/20261118000500-create-inscripciones.js",
+      "lineRange": [
+        3,
+        46
+      ],
+      "summary": "Creates student-course enrollments with a uniqueness constraint for each student and course pair.",
+      "tags": [
+        "database",
+        "migration",
+        "enrollment"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/migrations/20261118000500-create-inscripciones.js:down",
+      "type": "function",
+      "name": "down",
+      "filePath": "api/migrations/20261118000500-create-inscripciones.js",
+      "lineRange": [
+        48,
+        50
+      ],
+      "summary": "Reverses the schema changes for this migration.",
+      "tags": [
+        "database",
+        "migration",
+        "enrollment"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "table:api/migrations/20261118000500-create-inscripciones.js:inscripciones",
+      "type": "table",
+      "name": "inscripciones",
+      "filePath": "api/migrations/20261118000500-create-inscripciones.js",
+      "summary": "Creates student-course enrollments with a uniqueness constraint for each student and course pair.",
+      "tags": [
+        "database",
+        "migration",
+        "enrollment"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/migrations/20261118000600-create-progresos.js",
+      "type": "file",
+      "name": "20261118000600-create-progresos.js",
+      "filePath": "api/migrations/20261118000600-create-progresos.js",
+      "summary": "Creates per-enrollment lesson completion and quiz-attempt records, with one record per lesson and enrollment.",
+      "tags": [
+        "database",
+        "migration",
+        "progress"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/migrations/20261118000600-create-progresos.js:up",
+      "type": "function",
+      "name": "up",
+      "filePath": "api/migrations/20261118000600-create-progresos.js",
+      "lineRange": [
+        3,
+        55
+      ],
+      "summary": "Creates per-enrollment lesson completion and quiz-attempt records, with one record per lesson and enrollment.",
+      "tags": [
+        "database",
+        "migration",
+        "progress"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:api/migrations/20261118000600-create-progresos.js:down",
+      "type": "function",
+      "name": "down",
+      "filePath": "api/migrations/20261118000600-create-progresos.js",
+      "lineRange": [
+        57,
+        59
+      ],
+      "summary": "Reverses the schema changes for this migration.",
+      "tags": [
+        "database",
+        "migration",
+        "progress"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "table:api/migrations/20261118000600-create-progresos.js:progresos",
+      "type": "table",
+      "name": "progresos",
+      "filePath": "api/migrations/20261118000600-create-progresos.js",
+      "summary": "Creates per-enrollment lesson completion and quiz-attempt records, with one record per lesson and enrollment.",
+      "tags": [
+        "database",
+        "migration",
+        "progress"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/migrations/20261123000000-add-portada-cursos.js",
+      "type": "file",
+      "name": "20261123000000-add-portada-cursos.js",
+      "filePath": "api/migrations/20261123000000-add-portada-cursos.js",
+      "summary": "Adds a course-cover field to the existing course catalog table.",
+      "tags": [
+        "database",
+        "migration",
+        "media"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/migrations/20261123000000-add-portada-cursos.js:up",
+      "type": "function",
+      "name": "up",
+      "filePath": "api/migrations/20261123000000-add-portada-cursos.js",
+      "lineRange": [
+        3,
+        9
+      ],
+      "summary": "Adds a course-cover field to the existing course catalog table.",
+      "tags": [
+        "database",
+        "migration",
+        "media"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:api/migrations/20261123000000-add-portada-cursos.js:down",
+      "type": "function",
+      "name": "down",
+      "filePath": "api/migrations/20261123000000-add-portada-cursos.js",
+      "lineRange": [
+        11,
+        13
+      ],
+      "summary": "Reverses the schema changes for this migration.",
+      "tags": [
+        "database",
+        "migration",
+        "media"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/models/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "api/models/.gitkeep",
+      "summary": "Preserves the models directory in version control.",
+      "tags": [
+        "repository",
+        "placeholder",
+        "structure"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/routes/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "api/routes/.gitkeep",
+      "summary": "Preserves the routes directory in version control.",
+      "tags": [
+        "repository",
+        "placeholder",
+        "structure"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/schemas/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "api/schemas/.gitkeep",
+      "summary": "Preserves the schemas directory in version control.",
+      "tags": [
+        "repository",
+        "placeholder",
+        "structure"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/seeders/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "api/seeders/.gitkeep",
+      "summary": "Preserves the seeders directory in version control.",
+      "tags": [
+        "repository",
+        "placeholder",
+        "structure"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/services/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "api/services/.gitkeep",
+      "summary": "Preserves the services directory in version control.",
+      "tags": [
+        "repository",
+        "placeholder",
+        "structure"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/test/setup.js",
+      "type": "file",
+      "name": "setup.js",
+      "filePath": "api/test/setup.js",
+      "summary": "Supplies isolated test defaults for database connection, JWT verification, hashing, and allowed origins.",
+      "tags": [
+        "test",
+        "configuration",
+        "isolation"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:api/utils/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "api/utils/.gitkeep",
+      "summary": "Preserves the utils directory in version control.",
+      "tags": [
+        "repository",
+        "placeholder",
+        "structure"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:docs/MiniAula_Disenos_Revisados/anal_ticas_del_curso/code.html",
+      "type": "file",
+      "name": "code.html",
+      "filePath": "docs/MiniAula_Disenos_Revisados/anal_ticas_del_curso/code.html",
+      "summary": "Static design reference for the instructor’s course analytics and completion views.",
+      "tags": [
+        "documentation",
+        "design-reference",
+        "markup"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:docs/MiniAula_Disenos_Revisados/cat_logo_de_cursos/code.html",
+      "type": "file",
+      "name": "code.html",
+      "filePath": "docs/MiniAula_Disenos_Revisados/cat_logo_de_cursos/code.html",
+      "summary": "Static design reference for filtering and browsing the public course catalog.",
+      "tags": [
+        "documentation",
+        "design-reference",
+        "markup"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:docs/MiniAula_Disenos_Revisados/cuestionario_y_resultados/code.html",
+      "type": "file",
+      "name": "code.html",
+      "filePath": "docs/MiniAula_Disenos_Revisados/cuestionario_y_resultados/code.html",
+      "summary": "Static design reference for answering a questionnaire and viewing the outcome.",
+      "tags": [
+        "documentation",
+        "design-reference",
+        "markup"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:docs/MiniAula_Disenos_Revisados/detalle_del_curso/code.html",
+      "type": "file",
+      "name": "code.html",
+      "filePath": "docs/MiniAula_Disenos_Revisados/detalle_del_curso/code.html",
+      "summary": "Static design reference for the course summary, lesson outline, and enrollment action.",
+      "tags": [
+        "documentation",
+        "design-reference",
+        "markup"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:docs/MiniAula_Disenos_Revisados/editor_de_curso_y_lecciones/code.html",
+      "type": "file",
+      "name": "code.html",
+      "filePath": "docs/MiniAula_Disenos_Revisados/editor_de_curso_y_lecciones/code.html",
+      "summary": "Static design reference for instructor course metadata and lesson editing.",
+      "tags": [
+        "documentation",
+        "design-reference",
+        "markup"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:api/migrations/20261118000000-create-usuarios.js",
+      "target": "function:api/migrations/20261118000000-create-usuarios.js:up",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/migrations/20261118000000-create-usuarios.js",
+      "target": "function:api/migrations/20261118000000-create-usuarios.js:up",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/migrations/20261118000000-create-usuarios.js",
+      "target": "function:api/migrations/20261118000000-create-usuarios.js:down",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/migrations/20261118000000-create-usuarios.js",
+      "target": "function:api/migrations/20261118000000-create-usuarios.js:down",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/migrations/20261118000000-create-usuarios.js",
+      "target": "table:api/migrations/20261118000000-create-usuarios.js:usuarios",
+      "type": "migrates",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/migrations/20261118000200-create-cursos.js",
+      "target": "function:api/migrations/20261118000200-create-cursos.js:up",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/migrations/20261118000200-create-cursos.js",
+      "target": "function:api/migrations/20261118000200-create-cursos.js:up",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/migrations/20261118000200-create-cursos.js",
+      "target": "function:api/migrations/20261118000200-create-cursos.js:down",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/migrations/20261118000200-create-cursos.js",
+      "target": "function:api/migrations/20261118000200-create-cursos.js:down",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/migrations/20261118000200-create-cursos.js",
+      "target": "table:api/migrations/20261118000200-create-cursos.js:cursos",
+      "type": "migrates",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/migrations/20261118000300-create-lecciones.js",
+      "target": "function:api/migrations/20261118000300-create-lecciones.js:up",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/migrations/20261118000300-create-lecciones.js",
+      "target": "function:api/migrations/20261118000300-create-lecciones.js:up",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/migrations/20261118000300-create-lecciones.js",
+      "target": "function:api/migrations/20261118000300-create-lecciones.js:down",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/migrations/20261118000300-create-lecciones.js",
+      "target": "function:api/migrations/20261118000300-create-lecciones.js:down",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/migrations/20261118000300-create-lecciones.js",
+      "target": "table:api/migrations/20261118000300-create-lecciones.js:lecciones",
+      "type": "migrates",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/migrations/20261118000400-create-preguntas.js",
+      "target": "function:api/migrations/20261118000400-create-preguntas.js:up",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/migrations/20261118000400-create-preguntas.js",
+      "target": "function:api/migrations/20261118000400-create-preguntas.js:up",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/migrations/20261118000400-create-preguntas.js",
+      "target": "function:api/migrations/20261118000400-create-preguntas.js:down",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/migrations/20261118000400-create-preguntas.js",
+      "target": "function:api/migrations/20261118000400-create-preguntas.js:down",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/migrations/20261118000400-create-preguntas.js",
+      "target": "table:api/migrations/20261118000400-create-preguntas.js:preguntas",
+      "type": "migrates",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/migrations/20261118000500-create-inscripciones.js",
+      "target": "function:api/migrations/20261118000500-create-inscripciones.js:up",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/migrations/20261118000500-create-inscripciones.js",
+      "target": "function:api/migrations/20261118000500-create-inscripciones.js:up",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/migrations/20261118000500-create-inscripciones.js",
+      "target": "function:api/migrations/20261118000500-create-inscripciones.js:down",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/migrations/20261118000500-create-inscripciones.js",
+      "target": "function:api/migrations/20261118000500-create-inscripciones.js:down",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/migrations/20261118000500-create-inscripciones.js",
+      "target": "table:api/migrations/20261118000500-create-inscripciones.js:inscripciones",
+      "type": "migrates",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/migrations/20261118000600-create-progresos.js",
+      "target": "function:api/migrations/20261118000600-create-progresos.js:up",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/migrations/20261118000600-create-progresos.js",
+      "target": "function:api/migrations/20261118000600-create-progresos.js:up",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/migrations/20261118000600-create-progresos.js",
+      "target": "function:api/migrations/20261118000600-create-progresos.js:down",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/migrations/20261118000600-create-progresos.js",
+      "target": "function:api/migrations/20261118000600-create-progresos.js:down",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/migrations/20261118000600-create-progresos.js",
+      "target": "table:api/migrations/20261118000600-create-progresos.js:progresos",
+      "type": "migrates",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:api/migrations/20261123000000-add-portada-cursos.js",
+      "target": "function:api/migrations/20261123000000-add-portada-cursos.js:up",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/migrations/20261123000000-add-portada-cursos.js",
+      "target": "function:api/migrations/20261123000000-add-portada-cursos.js:up",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/migrations/20261123000000-add-portada-cursos.js",
+      "target": "function:api/migrations/20261123000000-add-portada-cursos.js:down",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:api/migrations/20261123000000-add-portada-cursos.js",
+      "target": "function:api/migrations/20261123000000-add-portada-cursos.js:down",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:api/migrations/20261123000000-add-portada-cursos.js",
+      "target": "table:api/migrations/20261118000200-create-cursos.js:cursos",
+      "type": "migrates",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:docs/MiniAula_Disenos_Revisados/anal_ticas_del_curso/code.html",
+      "target": "file:web/src/pages/instructor/AnalyticsPage.jsx",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:docs/MiniAula_Disenos_Revisados/cat_logo_de_cursos/code.html",
+      "target": "file:web/src/pages/CatalogPage.jsx",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:docs/MiniAula_Disenos_Revisados/detalle_del_curso/code.html",
+      "target": "file:web/src/pages/CourseDetailPage.jsx",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:docs/MiniAula_Disenos_Revisados/editor_de_curso_y_lecciones/code.html",
+      "target": "file:web/src/pages/instructor/CourseEditorPage.jsx",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}
