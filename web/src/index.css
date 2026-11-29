@@ -4,31 +4,33 @@
   --font-sans: "Share Tech Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --font-mono: "Share Tech Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  --color-primary: #0a5c41;
-  --color-primary-dark: #084a34;
-  --color-on-primary: #ffffff;
+  --color-primary: #365454;
+  --color-primary-dark: #2e4747;
+  --color-on-primary: var(--color-background);
+  --color-brand-mint: #A1D1B1;
+  --color-brand-mint-soft: color-mix(in srgb, var(--color-brand-mint) 35%, var(--color-background));
   --color-secondary: #1a202c;
   --color-on-secondary: #ffffff;
   --color-surface: #ffffff;
   --color-on-surface: #1a202c;
-  --color-surface-variant: #f1f5f9;
+  --color-surface-variant: color-mix(in srgb, var(--color-brand-mint) 20%, var(--color-background));
   --color-on-surface-variant: #4a5568;
-  --color-background: #f8fafc;
+  --color-background: #F7F5EF;
   --color-on-background: #1a202c;
-  --color-paper: #ffffff;
-  --color-paper-line: #e2e8f0;
+  --color-paper: var(--color-background);
+  --color-paper-line: color-mix(in srgb, var(--color-primary) 18%, var(--color-background));
   --color-ink-muted: #5f6b7a;
   --color-success: #0d7a57;
   --color-on-success: #ffffff;
-  --color-success-light: #e6f4ea;
+  --color-success-light: color-mix(in srgb, var(--color-brand-mint) 35%, var(--color-background));
   --color-warning: #d97706;
   --color-on-warning: #1a202c;
   --color-warning-light: #fef3c7;
   --color-error: #dc2626;
   --color-on-error: #ffffff;
   --color-error-light: #fee2e2;
-  --color-outline: #e2e8f0;
-  --color-outline-light: #f1f5f9;
+  --color-outline: var(--color-paper-line);
+  --color-outline-light: var(--color-surface-variant);
 
   --text-display-lg: 2.25rem;
   --text-display-lg--line-height: 2.75rem;
@@ -99,7 +101,20 @@
   }
 
   body {
-    @apply bg-background font-sans text-on-surface antialiased;
+    @apply min-h-screen bg-background font-sans text-on-surface antialiased;
+    overflow-x: clip;
+  }
+
+  /* Mobile browsers zoom the whole page when a form control focuses with a
+     font size below 16px. Keep controls at the readable floor even though the
+     surrounding design tokens are denser. */
+  @media (max-width: 767px) {
+    input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not([type="color"]),
+    select,
+    textarea {
+      font-size: 16px !important;
+      line-height: 1.5rem !important;
+    }
   }
 
   /* Every clickable control shows the hand cursor on hover. Disabled
@@ -144,6 +159,79 @@
 }
 
 @layer components {
+  /* Page gutter that also keeps content clear of notches in landscape. */
+  .site-gutter {
+    padding-left: max(1rem, env(safe-area-inset-left));
+    padding-right: max(1rem, env(safe-area-inset-right));
+  }
+
+  @media (min-width: 640px) {
+    .site-gutter {
+      padding-left: max(1.5rem, env(safe-area-inset-left));
+      padding-right: max(1.5rem, env(safe-area-inset-right));
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .site-gutter {
+      padding-left: max(2rem, env(safe-area-inset-left));
+      padding-right: max(2rem, env(safe-area-inset-right));
+    }
+  }
+
+  .safe-top {
+    padding-top: env(safe-area-inset-top);
+  }
+
+  .safe-bottom {
+    padding-bottom: max(1.25rem, env(safe-area-inset-bottom));
+  }
+
+  .auth-shell {
+    padding: max(0.75rem, env(safe-area-inset-top)) max(0.75rem, env(safe-area-inset-right))
+      max(0.75rem, env(safe-area-inset-bottom)) max(0.75rem, env(safe-area-inset-left));
+  }
+
+  @media (min-width: 640px) {
+    .auth-shell {
+      padding: max(1rem, env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right))
+        max(1rem, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+    }
+  }
+
+  @media (min-width: 768px) {
+    .auth-shell {
+      padding: max(2rem, env(safe-area-inset-top)) max(2rem, env(safe-area-inset-right))
+        max(2rem, env(safe-area-inset-bottom)) max(2rem, env(safe-area-inset-left));
+    }
+  }
+
+  /* A phone held sideways has no height to spare: drop the illustration
+     column and let the form use a compact centered card. */
+  @media (max-height: 560px) and (orientation: landscape) {
+    .auth-shell {
+      padding: max(0.5rem, env(safe-area-inset-top)) max(0.5rem, env(safe-area-inset-right))
+        max(0.5rem, env(safe-area-inset-bottom)) max(0.5rem, env(safe-area-inset-left));
+    }
+
+    .auth-shell > main {
+      max-width: 34rem !important;
+      grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    .auth-aside {
+      display: none !important;
+    }
+
+    .auth-content {
+      padding: 1rem 1.25rem !important;
+    }
+
+    .auth-content header {
+      margin-bottom: 1rem !important;
+    }
+  }
+
   .material-symbols-outlined {
     display: inline-block;
     line-height: 1;

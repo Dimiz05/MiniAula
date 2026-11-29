@@ -1,0 +1,192 @@
+.mini-footer {
+  --footer-ink: #213f42;
+  --footer-mint: var(--color-brand-mint);
+  --footer-paper: var(--color-background);
+  padding-bottom: env(safe-area-inset-bottom);
+  background: var(--footer-ink);
+}
+
+.mini-footer-panel {
+  background: radial-gradient(ellipse at 49% 28%, #2c5050, var(--footer-ink) 72%);
+  color: var(--footer-paper);
+  font-family: system-ui, sans-serif;
+}
+
+.mini-footer-top {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  padding: 0.75rem 1rem 0.25rem;
+}
+
+.mini-footer-brand {
+  position: absolute;
+  top: clamp(1.5rem, 4vw, 3.25rem);
+  left: clamp(1.5rem, 4.4vw, 4.5rem);
+  z-index: 1;
+}
+
+.mini-footer-brand p {
+  margin: 0.4rem 0 0 0.85rem;
+  font-size: clamp(0.8rem, 1.1vw, 1rem);
+  line-height: 1.4;
+}
+
+.mini-footer-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: clamp(1.35rem, 2.35vw, 2rem);
+  font-weight: 750;
+  line-height: 1;
+}
+
+.mini-footer-wordmark .material-symbols-outlined {
+  color: var(--footer-mint);
+  font-size: 1.3em;
+}
+
+.mini-footer-note {
+  position: relative;
+  width: min(44%, 31rem);
+  aspect-ratio: 1402 / 1122;
+  align-self: start;
+}
+
+.mini-footer-note img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.mini-footer-message {
+  position: absolute;
+  top: 42%;
+  left: 36%;
+  width: 43%;
+  transform: rotate(-3deg);
+  color: #263335;
+  font-family: 'Segoe Print', 'Bradley Hand', cursive;
+  font-size: clamp(0.68rem, 1.2vw, 1.125rem);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.mini-footer-message span {
+  display: block;
+}
+
+.mini-footer-message span:first-child {
+  padding-bottom: 0.35em;
+  margin-bottom: 0.65em;
+  border-bottom: 2px solid #57bb8e;
+}
+
+.mini-footer-divider {
+  display: flex;
+  height: clamp(3rem, 6.5vw, 5.5rem);
+  align-items: flex-end;
+  color: var(--footer-mint);
+}
+
+.mini-footer-divider::before,
+.mini-footer-divider::after {
+  flex: 1;
+  height: 50%;
+  border-bottom: 2px solid currentColor;
+  content: '';
+}
+
+.mini-footer-divider::before {
+  border-right: 2px solid currentColor;
+  border-bottom-right-radius: 5rem;
+}
+
+.mini-footer-divider::after {
+  border-left: 2px solid currentColor;
+  border-bottom-left-radius: 5rem;
+}
+
+.mini-footer-arch {
+  position: relative;
+  display: grid;
+  width: clamp(10rem, 24vw, 21rem);
+  height: 50%;
+  align-self: flex-start;
+  justify-items: center;
+  border: 2px solid currentColor;
+  border-bottom: 0;
+  border-radius: 5rem 5rem 0 0;
+  margin-inline: -2px;
+}
+
+.mini-footer-stickers {
+  position: absolute;
+  top: 30%;
+  display: flex;
+  align-items: center;
+  padding-inline: 0.4rem;
+}
+
+.mini-footer-stickers > span {
+  display: grid;
+  width: clamp(2.5rem, 6vw, 5rem);
+  aspect-ratio: 1;
+  place-items: center;
+  transform: rotate(18deg);
+  border: clamp(3px, 0.5vw, 7px) solid var(--footer-mint);
+  border-radius: 29%;
+  background: #28494a;
+  color: var(--footer-paper);
+  box-shadow: 0 0.2rem 0.6rem #132e30aa;
+}
+
+.mini-footer-stickers > span + span { margin-left: -0.4rem; }
+.mini-footer-stickers > span:nth-child(2) { transform: rotate(-20deg); }
+.mini-footer-stickers .material-symbols-outlined { font-size: clamp(1rem, 2.55vw, 2.1rem); }
+
+.mini-footer-links {
+  display: grid;
+  width: min(calc(100% - 3rem), 61rem);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem 1.25rem;
+  padding-top: clamp(1.75rem, 3.5vw, 2.75rem);
+  margin-inline: auto;
+}
+
+.mini-footer-links h2 {
+  margin-bottom: 0.35rem;
+  color: var(--footer-mint);
+  font-size: clamp(0.8rem, 1.2vw, 1.025rem);
+  font-weight: 750;
+  text-transform: uppercase;
+}
+
+.mini-footer-links a {
+  display: inline-flex;
+  min-height: 1.8rem;
+  align-items: center;
+  font-size: clamp(0.8rem, 1.1vw, 1rem);
+  text-underline-offset: 0.2em;
+}
+
+.mini-footer-links a:hover { color: var(--footer-mint); text-decoration: underline; }
+.mini-footer a:focus-visible { outline: 2px solid var(--footer-mint); outline-offset: 3px; }
+
+.mini-footer-copyright {
+  padding: clamp(1.15rem, 2.5vw, 2rem) 1rem 1.25rem;
+  text-align: center;
+  font-size: clamp(0.75rem, 1vw, 0.9rem);
+}
+
+@media (pointer: coarse) {
+  .mini-footer-links a { min-height: 2.75rem; }
+}
+
+@media (max-width: 767px) {
+  .mini-footer-brand { position: static; justify-self: start; padding: 0.75rem 0.5rem 0; }
+  .mini-footer-brand p { margin-left: 0; }
+  .mini-footer-note { width: min(87%, 20rem); }
+  .mini-footer-message { font-size: clamp(0.68rem, 3vw, 0.93rem); }
+  .mini-footer-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

@@ -39,11 +39,11 @@ const tarjetasResumen = (resumen) => [
 
 export function ResumenMetricas({ resumen, publicados = 0, borradores = 0 }) {
   return (
-    <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+    <div className="grid grid-cols-1 gap-4 min-[360px]:grid-cols-2 lg:grid-cols-4">
       {tarjetasResumen(resumen).map((tarjeta) => (
         <article
           key={tarjeta.label}
-          className="rounded-card border border-outline bg-surface p-5 shadow-card"
+          className="rounded-card border border-outline bg-surface p-4 shadow-card sm:p-5"
         >
           <div className="mb-2 flex items-center justify-between gap-2 text-on-surface-variant">
             <span className="text-label-sm">{tarjeta.label}</span>

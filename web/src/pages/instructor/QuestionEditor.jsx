@@ -53,18 +53,20 @@ export function QuestionFields({
           return (
             <div
               key={index}
-              className={`flex items-center gap-3 rounded-control border p-2 ${
+              className={`flex items-center gap-2 rounded-control border p-2 sm:gap-3 ${
                 esCorrecta ? 'border-success bg-success-light/40' : 'border-outline bg-surface'
               }`}
             >
-              <input
-                type="radio"
-                name="opcion-correcta"
-                checked={esCorrecta}
-                onChange={() => onChange('indiceCorrecto', index)}
-                aria-label={`Marcar opción ${index + 1} como correcta`}
-                className="h-4 w-4 shrink-0 accent-primary"
-              />
+              <label className="flex min-h-11 min-w-11 shrink-0 cursor-pointer items-center justify-center">
+                <input
+                  type="radio"
+                  name="opcion-correcta"
+                  checked={esCorrecta}
+                  onChange={() => onChange('indiceCorrecto', index)}
+                  aria-label={`Marcar opción ${index + 1} como correcta`}
+                  className="h-5 w-5 accent-primary"
+                />
+              </label>
               <input
                 type="text"
                 value={opcion}
@@ -79,7 +81,7 @@ export function QuestionFields({
                 disabled={values.opciones.length <= 2}
                 aria-label={`Eliminar opción ${index + 1}`}
                 title="Eliminar opción"
-                className="shrink-0 rounded p-1.5 text-error transition-colors hover:bg-error-light disabled:cursor-not-allowed disabled:opacity-40"
+                className="flex h-11 w-11 shrink-0 items-center justify-center rounded-control text-error transition-colors hover:bg-error-light disabled:cursor-not-allowed disabled:opacity-40"
               >
                 <Icon name="delete" className="text-[18px]" />
               </button>
@@ -101,7 +103,7 @@ export function QuestionFields({
         <button
           type="button"
           onClick={onAddOpcion}
-          className="flex items-center gap-1 text-label-sm font-semibold text-primary hover:underline"
+          className="inline-flex min-h-11 items-center gap-1 text-label-sm font-semibold text-primary hover:underline"
         >
           <Icon name="add" className="text-[16px]" />
           Añadir otra opción

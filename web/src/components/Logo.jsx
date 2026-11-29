@@ -10,7 +10,7 @@ export default function Logo({ to = '/', size = 'md', instructor = false }) {
     <Link
       to={to}
       aria-label={instructor ? 'MiniAula para instructores' : 'MiniAula, ir al inicio'}
-      className="inline-flex shrink-0 flex-col rounded-lg"
+      className="inline-flex min-h-11 shrink-0 flex-col justify-center rounded-lg"
     >
       <img
         src="/miniaula-wordmark-green.png"

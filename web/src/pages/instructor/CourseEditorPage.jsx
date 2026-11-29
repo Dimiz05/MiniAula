@@ -407,7 +407,7 @@ export default function CourseEditorPage() {
         <Link
           to="/instructor/cursos"
           aria-label="Volver a mis cursos"
-          className="rounded-control p-1.5 text-on-surface-variant transition-colors hover:bg-surface-variant hover:text-secondary"
+          className="flex min-h-11 min-w-11 items-center justify-center rounded-control text-on-surface-variant transition-colors hover:bg-surface-variant hover:text-secondary"
         >
           <Icon name="arrow_back" className="text-[20px]" />
         </Link>

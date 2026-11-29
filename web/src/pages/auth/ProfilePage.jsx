@@ -243,7 +243,7 @@ export default function ProfilePage() {
         </div>
         <Link
           to={panelPrincipal}
-          className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+          className="inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-primary hover:underline"
         >
           <Icon name="arrow_back" className="text-[18px]" />
           Ir al panel principal

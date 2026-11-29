@@ -140,13 +140,15 @@ export default function RegisterPage() {
   return (
     <AuthShell variant={form.rol} illustrationVariant={form.rol}>
       <div>
-        <header className="mb-6 flex items-center justify-between gap-4">
+        <header className="mb-6 flex items-center justify-between gap-3">
           <Logo />
           <Link
             to="/"
-            className="rounded-control px-2 py-1 text-label-md text-on-surface-variant transition-colors hover:bg-surface-variant hover:text-secondary"
+            className="inline-flex min-h-11 shrink-0 items-center gap-1 whitespace-nowrap rounded-control px-2 text-label-md text-on-surface-variant transition-colors hover:bg-surface-variant hover:text-secondary"
           >
-            Volver al inicio
+            <Icon name="arrow_back" className="text-[18px] sm:hidden" />
+            <span className="sm:hidden">Volver</span>
+            <span className="hidden sm:inline">Volver al inicio</span>
           </Link>
         </header>
 

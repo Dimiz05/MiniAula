@@ -1,13 +1,14 @@
-import { Link } from 'react-router';
+import { useEffect } from 'react';
+import { Link, useLocation } from 'react-router';
 import Icon from '../components/Icon.jsx';
 import { useAuth } from '../hooks/useAuth.jsx';
-import heroBanner from '../assets/hero-banner.jpg';
-import learningCta from '../assets/learning-cta.png';
+import heroBanner from '../assets/hero-banner-petroleo.jpg';
+import learningCta from '../assets/learning-cta-silver.png';
 
 const primaryLink =
   'group inline-flex items-center justify-center gap-2 rounded-control bg-primary px-5 py-3 text-label-lg text-on-primary shadow-card transition-[background-color,box-shadow,transform] duration-200 ease-out-quint hover:bg-primary-dark hover:shadow-hover active:scale-[0.98] motion-reduce:active:scale-100';
 const secondaryLink =
-  'group inline-flex items-center justify-center gap-2 rounded-control border border-outline bg-surface px-5 py-3 text-label-lg text-secondary shadow-xs transition-[background-color,border-color,transform] duration-200 ease-out-quint hover:border-primary/30 hover:bg-surface-variant active:scale-[0.98] motion-reduce:active:scale-100';
+  'inline-flex items-center justify-center rounded-control border border-primary bg-transparent px-5 py-3 text-label-lg text-primary transition-colors duration-150 hover:bg-brand-mint-soft active:bg-brand-mint/50';
 const reassurances = [
   'Cursos estructurados',
   'Avance secuencial',
@@ -38,17 +39,17 @@ const values = [
     title: 'Ruta secuencial',
     description: 'Cada lección completada desbloquea la siguiente.',
     visual: (
-      <div aria-hidden="true" className="grid h-32 place-items-center overflow-hidden rounded-control bg-primary px-4">
+      <div aria-hidden="true" className="grid h-32 place-items-center overflow-hidden rounded-control bg-brand-mint px-4">
         <div className="flex w-full max-w-54 items-center">
           <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-success-light text-primary">
             <Icon name="check" className="text-[22px]" />
           </span>
-          <span className="h-px flex-1 bg-white/65" />
+          <span className="h-px flex-1 bg-primary/50" />
           <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-white text-primary ring-4 ring-white/20">
             <Icon name="play_arrow" filled className="text-[22px]" />
           </span>
           <span className="h-px flex-1 border-t border-dashed border-white/40" />
-          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-white/35 text-white">
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-primary/50 text-primary">
             <Icon name="lock" className="text-[18px]" />
           </span>
         </div>
@@ -91,15 +92,6 @@ const steps = [
   },
 ];
 
-function Arrow({ className = '' }) {
-  return (
-    <Icon
-      name="arrow_forward"
-      className={`text-[20px] transition-transform duration-200 ease-out-quint group-hover:translate-x-0.5 motion-reduce:group-hover:translate-x-0 ${className}`}
-    />
-  );
-}
-
 function SectionHeading({ eyebrow, title, description, id }) {
   return (
     <div className="max-w-2xl">
@@ -108,7 +100,7 @@ function SectionHeading({ eyebrow, title, description, id }) {
       </span>
       <h2
         id={id}
-        className="mt-2 text-[1.75rem] font-bold leading-tight tracking-[-0.02em] text-secondary text-balance sm:text-[2.125rem]"
+        className="mt-2 scroll-mt-28 text-[1.75rem] font-bold leading-tight tracking-[-0.02em] text-secondary text-balance sm:text-[2.125rem]"
       >
         {title}
       </h2>
@@ -263,7 +255,6 @@ function HeroCopy({ isAuthenticated, firstName }) {
           <>
             <Link to="/perfil" className={primaryLink}>
               Ir a mi perfil
-              <Arrow />
             </Link>
             <Link to="/catalog" className={secondaryLink}>
               Explorar catálogo
@@ -271,9 +262,8 @@ function HeroCopy({ isAuthenticated, firstName }) {
           </>
         ) : (
           <>
-            <Link to="/registro" className={primaryLink}>
+            <Link to="/registro" className={`${primaryLink} px-[calc(1.625rem+1.8ch)]`}>
               Crear cuenta
-              <Arrow />
             </Link>
             <Link to="/catalog" className={secondaryLink}>
               Explorar cursos
@@ -299,6 +289,16 @@ function HeroCopy({ isAuthenticated, firstName }) {
 }
 
 export default function HomePage() {
+  const { hash, key } = useLocation();
+
+  useEffect(() => {
+    if (hash === '#como-funciona' || hash === '#ventajas') {
+      const section = document.getElementById(hash.slice(1));
+      section?.focus({ preventScroll: true });
+      section?.scrollIntoView({ behavior: 'instant' });
+    }
+  }, [hash, key]);
+
   const { isAuthenticated, usuario } = useAuth();
   const firstName = usuario?.nombre?.trim().split(/\s+/)[0];
 
@@ -307,9 +307,9 @@ export default function HomePage() {
       <section
         id="home-hero"
         aria-label={isAuthenticated ? 'Tu espacio de aprendizaje' : 'Presentación de MiniAula'}
-        className="relative isolate flex min-h-svh flex-col overflow-hidden bg-surface-variant lg:justify-center"
+        className="relative isolate flex min-h-svh flex-col overflow-hidden bg-background md:min-h-0 lg:min-h-svh lg:justify-center"
       >
-        <div className={`hero-rise relative z-10 mx-auto grid w-full max-w-7xl items-center gap-7 px-4 pt-28 sm:px-6 sm:pt-32 lg:gap-12 lg:px-8 lg:py-28 ${
+        <div className={`hero-rise site-gutter relative z-10 mx-auto grid w-full max-w-7xl items-center gap-7 pt-[calc(7rem+env(safe-area-inset-top))] sm:pt-[calc(8rem+env(safe-area-inset-top))] md:grid-rows-[auto_auto] lg:gap-12 lg:py-28 ${
           isAuthenticated
             ? 'pb-6 lg:grid-cols-2'
             : 'grow grid-rows-[auto_1fr] lg:grow-0 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:grid-rows-1'
@@ -324,7 +324,7 @@ export default function HomePage() {
               <img
                 src={heroBanner}
                 alt="Mujer con lentes trabajando en su laptop durante una lección en línea"
-                width="1416"
+                width="1415"
                 height="1111"
                 fetchPriority="high"
                 className="block h-[31svh] min-h-40 w-full object-cover object-[center_43%] [mask-image:linear-gradient(to_bottom,transparent,black_24%)] lg:absolute lg:right-0 lg:bottom-0 lg:h-[110%] lg:min-h-0 lg:w-auto lg:max-w-none lg:[mask-image:linear-gradient(to_right,transparent,black_20%,black_90%,transparent),linear-gradient(to_bottom,transparent,black_8%,black_95%,transparent)] lg:[mask-composite:intersect]"
@@ -334,9 +334,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      <div className="mx-auto w-full max-w-7xl space-y-14 px-4 py-12 sm:space-y-16 sm:px-6 sm:py-16 lg:space-y-20 lg:px-8">
+      <div className="site-gutter mx-auto w-full max-w-7xl space-y-14 py-12 sm:space-y-16 sm:py-16 lg:space-y-20">
         <section
           id="ventajas"
+          tabIndex={-1}
           aria-label="Ventajas de MiniAula"
           className="scroll-mt-24 border-t border-paper-line pt-10 sm:pt-12"
         >
@@ -359,8 +360,10 @@ export default function HomePage() {
         </section>
 
         <section
+          id="como-funciona"
+          tabIndex={-1}
           aria-labelledby="how-heading"
-          className="border-t border-paper-line pt-10 sm:pt-12"
+          className="scroll-mt-24 border-t border-paper-line pt-10 sm:pt-12"
         >
           <SectionHeading
             id="how-heading"
@@ -377,7 +380,7 @@ export default function HomePage() {
               >
                 <span
                   aria-hidden="true"
-                  className="absolute inset-x-0 top-0 h-1 origin-left bg-gradient-to-r from-primary to-primary/20 transition-transform duration-300 ease-out-quint group-hover:scale-x-105 motion-reduce:group-hover:scale-x-100"
+                  className="absolute inset-x-0 top-0 h-1 origin-left bg-gradient-to-r from-brand-mint to-brand-mint/20 transition-transform duration-300 ease-out-quint group-hover:scale-x-105 motion-reduce:group-hover:scale-x-100"
                 />
                 <span className="text-label-sm font-semibold tabular-nums text-primary">
                   Paso {String(index + 1).padStart(2, '0')}
@@ -536,18 +539,17 @@ export default function HomePage() {
           </div>
         </section>
 
-        {(!isAuthenticated || usuario?.rol === 'instructor') && (
-          <section
-            id="empezar"
-            aria-labelledby="cta-heading"
-            className="grid scroll-mt-24 items-center gap-8 py-9 sm:px-6 sm:py-12 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-12"
-          >
+      </div>
+
+      {(!isAuthenticated || usuario?.rol === 'instructor') && (
+        <section id="empezar" aria-labelledby="cta-heading" className="scroll-mt-24 bg-brand-mint-soft">
+          <div className="site-gutter mx-auto grid w-full max-w-7xl items-center gap-8 py-9 sm:py-12 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-12">
             <div className="min-w-0">
               <h2
                 id="cta-heading"
                 className="max-w-[18ch] text-balance text-[1.9rem] font-bold leading-tight tracking-[-0.02em] text-secondary sm:text-[2.5rem] lg:text-[3rem]"
               >
-                Publica tu curso y <span className="bg-success-light text-primary">enseña a tu manera.</span>
+                Publica tu curso y enseña a tu manera.
               </h2>
               <p className="mt-4 max-w-[42ch] text-pretty text-body-lg leading-7 text-on-surface-variant">
                 Organiza tus lecciones, crea cuestionarios y sigue el avance de tus estudiantes desde un solo panel.
@@ -558,7 +560,6 @@ export default function HomePage() {
                   className={primaryLink}
                 >
                   {isAuthenticated ? 'Ir al panel de instructor' : 'Quiero enseñar'}
-                  <Arrow />
                 </Link>
               </div>
             </div>
@@ -566,15 +567,15 @@ export default function HomePage() {
             <img
               src={learningCta}
               alt=""
-              width="1671"
-              height="941"
+              width="1670"
+              height="942"
               loading="lazy"
               decoding="async"
               className="block h-auto w-full"
             />
-          </section>
-        )}
-      </div>
+          </div>
+        </section>
+      )}
     </>
   );
 }
