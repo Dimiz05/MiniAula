@@ -8,7 +8,7 @@ import {
   completarLeccion,
   obtenerLeccion,
   obtenerTemarioEstudiante,
-} from '../src/services/leccion.service.js';
+} from '../src/services/LeccionService.js';
 import {
   clasificarErrorLeccion,
   ESTADOS_LECCION,
@@ -27,9 +27,9 @@ after(() => vite.close());
 const { default: LessonOutline } = await vite.ssrLoadModule(
   '/src/components/LessonOutline.jsx',
 );
-const { default: AppRoutes } = await vite.ssrLoadModule('/src/routes/AppRoutes.jsx');
+const { default: RouterConfig } = await vite.ssrLoadModule('/src/routes/RouterConfig.jsx');
 const { AuthProvider } = await vite.ssrLoadModule('/src/hooks/useAuth.jsx');
-const session = await vite.ssrLoadModule('/src/services/session.js');
+const session = await vite.ssrLoadModule('/src/services/SessionService.js');
 const { MemoryRouter } = await import('react-router');
 
 function createMemoryStorage() {
@@ -73,7 +73,7 @@ function renderRoute(path) {
     createElement(
       MemoryRouter,
       { initialEntries: [path] },
-      createElement(AuthProvider, null, createElement(AppRoutes)),
+      createElement(AuthProvider, null, createElement(RouterConfig)),
     ),
   );
 }

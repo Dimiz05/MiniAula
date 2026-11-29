@@ -4,7 +4,7 @@ import {
   sequelize,
 } from '../models/index.js';
 import { AppError } from '../utils/errors.js';
-import { ACCESO_PROGRESO, obtenerAccesoLeccion } from './acceso-leccion.service.js';
+import { ACCESO_PROGRESO, obtenerAccesoLeccion } from './accesoLeccion.service.js';
 
 export function toProgreso(progreso) {
   const {

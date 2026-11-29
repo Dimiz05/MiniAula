@@ -3,8 +3,8 @@ import { once } from 'node:events';
 import { test } from 'node:test';
 import express from 'express';
 import { UniqueConstraintError } from 'sequelize';
-import { errorHandler } from '../middlewares/errorHandler.js';
-import { notFoundHandler } from '../middlewares/notFound.js';
+import { errorHandler } from '../middlewares/errorHandler.middleware.js';
+import { notFoundHandler } from '../middlewares/notFound.middleware.js';
 import { AppError } from '../utils/errors.js';
 
 async function withServer(app, callback) {

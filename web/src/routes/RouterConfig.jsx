@@ -1,10 +1,10 @@
 import { Route, Routes } from 'react-router';
 import ScrollToTop from '../components/ScrollToTop.jsx';
 import SiteLayout from '../components/SiteLayout.jsx';
-import CatalogPage from '../pages/CatalogPage.jsx';
-import CourseDetailPage from '../pages/CourseDetailPage.jsx';
-import HomePage from '../pages/HomePage.jsx';
-import NotFoundPage from '../pages/NotFoundPage.jsx';
+import CatalogPage from '../pages/catalog/CatalogPage.jsx';
+import CourseDetailPage from '../pages/catalog/CourseDetailPage.jsx';
+import HomePage from '../pages/home/HomePage.jsx';
+import NotFoundPage from '../pages/errors/NotFoundPage.jsx';
 import LoginPage from '../pages/auth/LoginPage.jsx';
 import ProfilePage from '../pages/auth/ProfilePage.jsx';
 import RegisterPage from '../pages/auth/RegisterPage.jsx';
@@ -14,9 +14,9 @@ import MyCoursesPage from '../pages/instructor/MyCoursesPage.jsx';
 import DashboardPage from '../pages/student/DashboardPage.jsx';
 import LessonPage from '../pages/student/LessonPage.jsx';
 import StudentMyCoursesPage from '../pages/student/MyCoursesPage.jsx';
-import { GuestOnly, RequireAuth, RequireInstructor, RequireStudent } from './guards.jsx';
+import { GuestOnly, RequireAuth, RequireInstructor, RequireStudent } from './RouteGuards.jsx';
 
-export default function AppRoutes() {
+export default function RouterConfig() {
   return (
     <>
       <ScrollToTop />

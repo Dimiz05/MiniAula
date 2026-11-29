@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import jwt from 'jsonwebtoken';
-import { authenticate, authorize } from '../middlewares/auth.js';
+import { authenticate, authorize } from '../middlewares/auth.middleware.js';
 import { env } from '../config/env.js';
 import { AppError } from '../utils/errors.js';
 import { signAccessToken, verifyAccessToken } from '../utils/jwt.js';

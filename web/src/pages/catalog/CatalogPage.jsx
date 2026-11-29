@@ -1,16 +1,16 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router';
-import Alert from '../components/Alert.jsx';
-import Button from '../components/Button.jsx';
-import CourseCover from '../components/CourseCover.jsx';
-import CoursePagination from '../components/CoursePagination.jsx';
-import Icon from '../components/Icon.jsx';
-import { listarCursos, sugerirCursos } from '../services/curso.service.js';
+import Alert from '../../components/Alert.jsx';
+import Button from '../../components/Button.jsx';
+import CourseCover from '../../components/CourseCover.jsx';
+import CoursePagination from '../../components/CoursePagination.jsx';
+import Icon from '../../components/Icon.jsx';
+import { listarCursos, sugerirCursos } from '../../services/CursoService.js';
 import {
   construirParamsCatalogo,
   paginaDentroDeRango,
-} from '../utils/catalogParams.js';
-import { COURSES_PER_PAGE } from '../utils/coursePagination.js';
+} from '../../utils/catalogParams.js';
+import { COURSES_PER_PAGE } from '../../utils/coursePagination.js';
 
 const courseGrid = 'grid gap-5 sm:gap-6 min-[560px]:grid-cols-2 lg:grid-cols-3';
 

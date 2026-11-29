@@ -14,7 +14,7 @@ import {
   obtenerCursoPropio,
   publicarCurso,
   subirPortada,
-} from '../../services/curso.service.js';
+} from '../../services/CursoService.js';
 import { toFieldErrors } from '../../utils/validation.js';
 import {
   estados,

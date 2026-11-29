@@ -1,6 +1,6 @@
 import { Router } from 'express';
-import { listarMias } from '../controllers/inscripcion.js';
-import { authenticate, authorize } from '../middlewares/auth.js';
+import { listarMias } from '../controllers/inscripcion.controller.js';
+import { authenticate, authorize } from '../middlewares/auth.middleware.js';
 
 const router = Router();
 

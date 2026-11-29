@@ -8,7 +8,7 @@ import {
   actualizarPreguntaSchema,
   crearPreguntaSchema,
   preguntaIdParamsSchema,
-} from '../schemas/pregunta.js';
+} from '../schemas/preguntaSchema.js';
 import {
   actualizarCuestionarioPropia,
   listarLeccionesPropias,

@@ -4,7 +4,7 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { createServer } from 'vite';
 import { API_URL, setAccessToken } from '../src/config/http.js';
-import { listarEstudiantesCurso } from '../src/services/inscripcion.service.js';
+import { listarEstudiantesCurso } from '../src/services/InscripcionService.js';
 
 const vite = await createServer({
   configFile: false,

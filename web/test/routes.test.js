@@ -11,9 +11,9 @@ const vite = await createServer({
 });
 after(() => vite.close());
 
-const { default: AppRoutes } = await vite.ssrLoadModule('/src/routes/AppRoutes.jsx');
+const { default: RouterConfig } = await vite.ssrLoadModule('/src/routes/RouterConfig.jsx');
 const { AuthProvider } = await vite.ssrLoadModule('/src/hooks/useAuth.jsx');
-const session = await vite.ssrLoadModule('/src/services/session.js');
+const session = await vite.ssrLoadModule('/src/services/SessionService.js');
 const { MemoryRouter } = await import('react-router');
 
 function createMemoryStorage() {
@@ -53,7 +53,7 @@ function render(path) {
     createElement(
       MemoryRouter,
       { initialEntries: [path] },
-      createElement(AuthProvider, null, createElement(AppRoutes)),
+      createElement(AuthProvider, null, createElement(RouterConfig)),
     ),
   );
 }

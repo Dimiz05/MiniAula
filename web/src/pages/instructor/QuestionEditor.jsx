@@ -11,7 +11,7 @@ import {
   actualizarPregunta,
   crearPregunta,
   eliminarPregunta,
-} from '../../services/pregunta.service.js';
+} from '../../services/PreguntaService.js';
 import { toFieldErrors } from '../../utils/validation.js';
 import {
   NOTA_MINIMA_POR_DEFECTO,

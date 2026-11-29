@@ -1,9 +1,9 @@
 import { useEffect } from 'react';
 import { Link, useLocation } from 'react-router';
-import Icon from '../components/Icon.jsx';
-import { useAuth } from '../hooks/useAuth.jsx';
-import heroBanner from '../assets/hero-banner-petroleo.jpg';
-import learningCta from '../assets/learning-cta-silver.png';
+import Icon from '../../components/Icon.jsx';
+import { useAuth } from '../../hooks/useAuth.jsx';
+import heroBanner from '../../assets/hero-banner-petroleo.jpg';
+import learningCta from '../../assets/learning-cta-silver.png';
 
 const primaryLink =
   'group inline-flex items-center justify-center gap-2 rounded-control bg-primary px-5 py-3 text-label-lg text-on-primary shadow-card transition-[background-color,box-shadow,transform] duration-200 ease-out-quint hover:bg-primary-dark hover:shadow-hover active:scale-[0.98] motion-reduce:active:scale-100';

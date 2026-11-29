@@ -6,7 +6,7 @@ import Icon from './Icon.jsx';
 import {
   enviarIntento,
   obtenerCuestionarioEstudiante,
-} from '../services/leccion.service.js';
+} from '../services/LeccionService.js';
 import {
   rutaLeccion,
   siguienteLeccionDespuesDe,

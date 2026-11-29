@@ -1,25 +1,25 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router';
-import Alert from '../components/Alert.jsx';
-import Button from '../components/Button.jsx';
-import CourseCover from '../components/CourseCover.jsx';
-import Icon from '../components/Icon.jsx';
-import LessonOutline from '../components/LessonOutline.jsx';
-import { useAuth } from '../hooks/useAuth.jsx';
-import { obtenerCurso } from '../services/curso.service.js';
+import Alert from '../../components/Alert.jsx';
+import Button from '../../components/Button.jsx';
+import CourseCover from '../../components/CourseCover.jsx';
+import Icon from '../../components/Icon.jsx';
+import LessonOutline from '../../components/LessonOutline.jsx';
+import { useAuth } from '../../hooks/useAuth.jsx';
+import { obtenerCurso } from '../../services/CursoService.js';
 import {
   esInscripcionDuplicada,
   estaInscritoEn,
   inscribirCurso,
   listarMisInscripciones,
-} from '../services/inscripcion.service.js';
-import { obtenerTemarioEstudiante } from '../services/leccion.service.js';
+} from '../../services/InscripcionService.js';
+import { obtenerTemarioEstudiante } from '../../services/LeccionService.js';
 import {
   MENSAJE_CURSO_NO_DISPONIBLE,
   mensajeErrorCurso,
-} from '../utils/courseError.js';
-import { getInitials } from '../utils/initials.js';
-import { rutaLeccion, siguienteLeccion } from '../utils/lessonState.js';
+} from '../../utils/courseError.js';
+import { getInitials } from '../../utils/initials.js';
+import { rutaLeccion, siguienteLeccion } from '../../utils/lessonState.js';
 
 function nivelLabel(nivel) {
   const labels = {

@@ -8,7 +8,7 @@ import {
   listarMisInscripciones,
   normalizarInscripciones,
   porcentajeAvanceInscripcion,
-} from '../src/services/inscripcion.service.js';
+} from '../src/services/InscripcionService.js';
 
 test('enrolling uses the published course endpoint with the student session', async (t) => {
   const calls = [];

@@ -12,35 +12,35 @@ import {
   metricas,
   misCursos,
   publicar,
-} from '../controllers/curso.js';
+} from '../controllers/curso.controller.js';
 import {
   estudiantesCurso,
   inscribir,
   obtenerProgreso,
   obtenerTemario,
-} from '../controllers/inscripcion.js';
+} from '../controllers/inscripcion.controller.js';
 import {
   crear as crearLeccion,
   reordenar as reordenarLecciones,
-} from '../controllers/leccion.js';
+} from '../controllers/leccion.controller.js';
 import {
   eliminar as eliminarPortada,
   subir as subirPortada,
-} from '../controllers/portada.js';
-import { authenticate, authorize } from '../middlewares/auth.js';
-import { exigirCursoPropio, validarImagenPortada } from '../middlewares/recurso.js';
-import { validate } from '../middlewares/validate.js';
+} from '../controllers/portada.controller.js';
+import { authenticate, authorize } from '../middlewares/auth.middleware.js';
+import { exigirCursoPropio, validarImagenPortada } from '../middlewares/recurso.middleware.js';
+import { validate } from '../middlewares/validate.middleware.js';
 import {
   actualizarCursoSchema,
   actualizarEstadoCursoSchema,
   catalogoQuerySchema,
   crearCursoSchema,
   cursoIdParamsSchema,
-} from '../schemas/curso.js';
+} from '../schemas/cursoSchema.js';
 import {
   crearLeccionSchema,
   reordenarLeccionesSchema,
-} from '../schemas/leccion.js';
+} from '../schemas/leccionSchema.js';
 
 const router = Router();
 

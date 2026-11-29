@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { API_URL, setAccessToken } from '../src/config/http.js';
-import * as cursos from '../src/services/curso.service.js';
+import * as cursos from '../src/services/CursoService.js';
 import {
   accionesCurso,
   validarArchivoPortada,

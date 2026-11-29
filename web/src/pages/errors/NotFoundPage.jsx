@@ -1,5 +1,5 @@
 import { Link } from 'react-router';
-import Icon from '../components/Icon.jsx';
+import Icon from '../../components/Icon.jsx';
 
 export default function NotFoundPage() {
   return (

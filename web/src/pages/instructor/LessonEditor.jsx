@@ -12,7 +12,7 @@ import {
   crearLeccion,
   eliminarLeccion,
   reordenarLecciones,
-} from '../../services/leccion.service.js';
+} from '../../services/LeccionService.js';
 import { toFieldErrors } from '../../utils/validation.js';
 import { moverLeccion, reordenarLista, validarLeccion } from './lessonForm.js';
 import {

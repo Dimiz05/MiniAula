@@ -1,10 +1,10 @@
 import { sequelize } from '../config/database.js';
-import { Curso } from './curso.js';
-import { Inscripcion } from './inscripcion.js';
-import { Leccion } from './leccion.js';
-import { Pregunta } from './pregunta.js';
-import { Progreso } from './progreso.js';
-import { Usuario } from './usuario.js';
+import { Curso } from './curso.model.js';
+import { Inscripcion } from './inscripcion.model.js';
+import { Leccion } from './leccion.model.js';
+import { Pregunta } from './pregunta.model.js';
+import { Progreso } from './progreso.model.js';
+import { Usuario } from './usuario.model.js';
 
 Curso.belongsTo(Usuario, { as: 'instructor', foreignKey: 'instructorId' });
 Usuario.hasMany(Curso, { as: 'cursos', foreignKey: 'instructorId' });

@@ -7,7 +7,7 @@ import { Curso } from '../models/index.js';
 import {
   catalogoQuerySchema,
   cursoIdParamsSchema,
-} from '../schemas/curso.js';
+} from '../schemas/cursoSchema.js';
 import { formatZodIssues } from '../utils/zod.js';
 import {
   construirFiltroCatalogo,

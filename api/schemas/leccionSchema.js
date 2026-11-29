@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { crearPreguntaSchema } from './pregunta.js';
+import { crearPreguntaSchema } from './preguntaSchema.js';
 
 export const leccionIdParamsSchema = z
   .object({

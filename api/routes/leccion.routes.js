@@ -1,28 +1,28 @@
 import { Router } from 'express';
-import { registrar as registrarIntento } from '../controllers/intento.js';
+import { registrar as registrarIntento } from '../controllers/intento.controller.js';
 import {
   actualizar,
   actualizarCuestionario,
   eliminar,
   obtener,
   obtenerCuestionario,
-} from '../controllers/leccion.js';
-import { crear as crearPregunta } from '../controllers/pregunta.js';
-import { completar } from '../controllers/progreso.js';
-import { authenticate, authorize } from '../middlewares/auth.js';
-import { exigirInscripcionEnLeccion, exigirLeccionPropia } from '../middlewares/recurso.js';
-import { validate } from '../middlewares/validate.js';
-import { crearIntentoBodySchema } from '../schemas/intento.js';
+} from '../controllers/leccion.controller.js';
+import { crear as crearPregunta } from '../controllers/pregunta.controller.js';
+import { completar } from '../controllers/progreso.controller.js';
+import { authenticate, authorize } from '../middlewares/auth.middleware.js';
+import { exigirInscripcionEnLeccion, exigirLeccionPropia } from '../middlewares/recurso.middleware.js';
+import { validate } from '../middlewares/validate.middleware.js';
+import { crearIntentoBodySchema } from '../schemas/intentoSchema.js';
 import {
   actualizarLeccionSchema,
   leccionIdParamsSchema,
-} from '../schemas/leccion.js';
+} from '../schemas/leccionSchema.js';
 import {
   actualizarCuestionarioSchema,
   crearPreguntaSchema,
-} from '../schemas/pregunta.js';
+} from '../schemas/preguntaSchema.js';
 
-import { ACCESO_CUESTIONARIO, ACCESO_LECCION, ACCESO_PROGRESO } from '../services/acceso-leccion.service.js';
+import { ACCESO_CUESTIONARIO, ACCESO_LECCION, ACCESO_PROGRESO } from '../services/accesoLeccion.service.js';
 
 const router = Router();
 
