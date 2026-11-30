@@ -47,7 +47,10 @@ function crearDatos(t, {
   });
   t.mock.method(Progreso, 'findAll', async (opciones) => {
     consultaProgresos = opciones;
-    return progresos;
+    // MySQL returns numeric booleans when Sequelize skips model hydration.
+    return opciones.raw
+      ? progresos.map((fila) => ({ ...fila, completada: Number(fila.completada) }))
+      : progresos;
   });
 
   return {

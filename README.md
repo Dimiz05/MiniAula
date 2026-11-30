@@ -1,5 +1,7 @@
 # MiniAula
 
+[Ver el video de demostración](https://youtu.be/IEbPPdveK9c)
+
 MiniAula es una plataforma de aprendizaje de cursos cortos para el proyecto
 final de Ingeniería Web 2. Los instructores crean y publican cursos, agregan
 lecciones y cuestionarios, y siguen el progreso de los estudiantes. Los
@@ -36,7 +38,7 @@ embebido, no un botón que saque al estudiante de MiniAula.
 | --- | --- |
 | [`api/`](api/) | API REST con Node.js, Express, módulos ES de JavaScript, Sequelize y MySQL. Consulta las [guías de la API](api/AGENTS.md). |
 | [`web/`](web/) | Aplicación de una sola página con React, Vite, JavaScript y JSX. Consulta las [guías del frontend](web/AGENTS.md). |
-| [`docs/`](docs/) | Documentación de la API, incluida la [colección de Postman](docs/postman/MiniAula.postman_collection.json). |
+| [`api/docs/`](api/docs/) | Documentación de la API, incluida la [colección de Postman](api/docs/postman/MiniAula.postman_collection.json). |
 
 ## Modelo de datos
 
@@ -525,7 +527,7 @@ registran en logs.
 
 ## Colección de Postman
 
-[`docs/postman/MiniAula.postman_collection.json`](docs/postman/MiniAula.postman_collection.json)
+[`api/docs/postman/MiniAula.postman_collection.json`](api/docs/postman/MiniAula.postman_collection.json)
 documenta todos los endpoints mínimos, incluidos catálogo, avance del
 estudiante y cuestionarios. Captura
 automáticamente tokens e IDs de cursos/lecciones y comprueba el código de estado
