@@ -24,3 +24,6 @@ Thumbs.db
 
 # Local agent task tracking
 /odd/
+
+# Local architecture analysis artifacts
+/.ua/

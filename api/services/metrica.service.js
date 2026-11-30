@@ -493,7 +493,6 @@ async function calcularMetricasDeCursos(cursos) {
     : await Progreso.findAll({
       where: { inscripcionId: { [Op.in]: inscripcionIds } },
       attributes: ATRIBUTOS_PROGRESO,
-      raw: true,
     });
 
   const leccionesPorCurso = agruparPor(lecciones, (leccion) => leccion.cursoId);
@@ -559,7 +558,6 @@ export async function obtenerAnaliticasCurso(instructorId, cursoId) {
     : await Progreso.findAll({
       where: { inscripcionId: { [Op.in]: inscripcionIds } },
       attributes: [...ATRIBUTOS_PROGRESO, 'intentos'],
-      raw: true,
     });
 
   return calcularAnaliticasDeCurso(
